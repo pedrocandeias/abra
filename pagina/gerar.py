@@ -4,7 +4,7 @@ Uso: python3 pagina/gerar.py"""
 import html, json, re
 from pathlib import Path
 AQUI = Path(__file__).resolve().parent
-SITE = 'https://pedrocandeias.github.io/party-bench/'
+SITE = 'https://pedrocandeias.github.io/abra/'
 PAGINAS = (('pt-PT', 'index.html', 'PT', 'Português'), ('en-GB', 'en.html', 'EN', 'English'))
 
 def txt(s):
