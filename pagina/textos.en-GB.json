@@ -47,6 +47,43 @@
       ]
     ]
   },
+  "mecanismo": {
+    "titulo": "The mechanism from the inside",
+    "paragrafos": [
+      "With the stool cut in half you can see how the parts connect. The spine has three pins: one for each wing and, lower down, one for the two leg carriers. In these images each part has its own colour, to tell them apart; the stool is printed in a single colour.",
+      "Under each wing there is a finger that curls round the hinge. Over the last 20 degrees of the movement, that finger meets a lever on the carrier and pushes the legs outwards. This mechanism has not yet been tested on a printed part."
+    ],
+    "legenda": {
+      "lombada": "Spine",
+      "abas": "Wings",
+      "suportes": "Leg carriers"
+    },
+    "zoom": {
+      "titulo": "The wings open the legs",
+      "texto": "Section near the front of the stool, at the height of the finger and the lever.",
+      "filme": "Close-up section animation: the finger under each wing pushes the lever on the leg carrier."
+    },
+    "geral": {
+      "titulo": "The whole stool, in section",
+      "texto": "The wings come down onto their stops and the carriers swing until they rest under the spine.",
+      "filme": "Section animation of the whole stool opening and closing."
+    },
+    "alt": "Three moments of the mechanism in section: wing still raised, finger pushing the lever, and wing horizontal with the legs open.",
+    "passos": [
+      [
+        "Wing coming down",
+        "The finger has not reached the lever yet and the legs are still folded."
+      ],
+      [
+        "The finger pushes",
+        "10 degrees from the end, the legs are already half open."
+      ],
+      [
+        "Wing horizontal",
+        "The legs are open and the finger sits behind the lever."
+      ]
+    ]
+  },
   "escala": {
     "titulo": "At the scale of a person",
     "paragrafos": [

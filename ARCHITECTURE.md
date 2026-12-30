@@ -432,6 +432,7 @@ cad/
   print/               bench_print.scad, coupon_hinge.scad, coupon_socket.scad
 scripts/check.py       collisions, sizes, bed fit, body count, overhangs
 scripts/render.sh      stills and the open/close animation, into docs/renders/
+scripts/render_mech.py section views of the mechanism (assembly.scad with cut_y)
 out/                   generated STL and PNG (not committed)
 docs/renders/          generated stills, sequence strip, open_close.mp4, frames/ for the page slider
 ```

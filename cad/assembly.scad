@@ -12,7 +12,10 @@ show_ground = false;
 show_bed = false;
 anim = false;
 // "all", or one material group for export to the renderer (scripts/render_hq.py)
-part = "all";   // "all" | "printed" | "legs" | "feet"
+part = "all";   // "all" | "printed" | "chassis" | "wings" | "trestles" | "legs" | "feet"
+// A number here cuts the model open: only what lies behind this Y is kept, so the
+// section is seen from the front (scripts/render_mech.py).
+cut_y = undef;
 
 function wing_angle(p) =
     p == "open" ? 0 : p == "closed" ? wing_up : p == "print" ? print_wing_a :
@@ -26,11 +29,23 @@ print_col = "#ff5a1f";
 wood_col  = "#c9a46c";
 foot_col  = "#22282b";
 
+module cutaway() {
+    if (is_num(cut_y)) intersection() {
+        children();
+        translate([-1000, cut_y, -1000]) cube([2000, 1000, 2000]);
+    } else children();
+}
+
 module stool(wa, ta) {
-    if (part == "all" || part == "printed") color(print_col) printed(wa, ta);
-    if (show_legs && (part == "all" || part == "legs")) color(wood_col) legs(wa, ta);
-    if (show_legs && show_feet && (part == "all" || part == "feet"))
-        color(foot_col) feet(wa, ta);
+    cutaway() {
+        if (part == "all" || part == "printed") color(print_col) printed(wa, ta);
+        if (part == "chassis") color(print_col) body(0, wa, ta);
+        if (part == "wings") color(print_col) for (i = [1, 2]) body(i, wa, ta);
+        if (part == "trestles") color(print_col) for (i = [3, 4]) body(i, wa, ta);
+        if (show_legs && (part == "all" || part == "legs")) color(wood_col) legs(wa, ta);
+        if (show_legs && show_feet && (part == "all" || part == "feet"))
+            color(foot_col) feet(wa, ta);
+    }
 }
 
 // Smooth open-and-close over one loop: 0 closed, 0.5 open, 1 closed again,

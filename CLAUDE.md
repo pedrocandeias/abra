@@ -25,6 +25,7 @@ degrees.
 python3 scripts/check.py                                    # run after every geometry change
 python3 scripts/render_hq.py [stills|anim|all] [--draft]    # Blender renders, docs/renders/, ~25 min
 scripts/render.sh stills                                    # quick OpenSCAD previews, same names
+python3 scripts/render_mech.py [--draft] [--test]            # section views of the mechanism, ~25 min
 python3 scripts/fem.py                                      # FEM estimate, ~2 min, out/fem/
 python3 pagina/gerar.py                                     # project page: index.html, en.html
 openscad -o out/open.png -D 'pose="open"' cad/assembly.scad # preview a pose
@@ -43,7 +44,8 @@ Add `--backend=manifold` for speed. Any parameter can be overridden with
 
 The project page (`index.html`, `en.html`) is generated from `pagina/modelo.html`
 and `pagina/textos.*.json`; edit those and rerun `pagina/gerar.py`. Its sizes and
-simulation figures are copied from `ARCHITECTURE.md` and must follow it.
+simulation figures are copied from `ARCHITECTURE.md` and must follow it. Its two
+typefaces are served from `docs/fonts/`; the page makes no outside requests.
 
 ## Rules for geometry work
 

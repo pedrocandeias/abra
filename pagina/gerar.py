@@ -21,6 +21,7 @@ for lingua, ficheiro, _, _ in PAGINAS:
         'idiomas': ''.join(f'<a href="{f}" lang="{l}" hreflang="{l}" aria-label="{n}"{" aria-current=\"page\"" if l == lingua else ""}>{s}</a>' for l, f, s, n in PAGINAS),
         'passos_abrir': passos(d['abrir']['passos']),
         'passos_construir': passos(d['construir']['passos']),
+        'passos_mecanismo': passos(d['mecanismo']['passos']),
         'factos_impressao': factos(d['impressao']['factos']),
         'factos_medidas': factos(d['medidas']['factos']),
         'tabela_cabecalho': ''.join(f'<th scope="col">{txt(c)}</th>' for c in d['resistencia']['cabecalho']),

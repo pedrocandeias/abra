@@ -166,6 +166,9 @@ def build(shot):
         "legs": material("wood", job["wood_col"], 0.55, wood=True),
         "feet": material("feet", job["foot_col"], 0.6),
     }
+    # section views give each printed body its own colour
+    for part, col in job.get("body_cols", {}).items():
+        mats[part] = material(part, col, 0.45, coat=0.1)
     for it in shot["items"]:
         obs = [load(f, mats[part], it.get("at", (0, 0, 0))) for part, f in it["files"].items()]
         if "hang_at" in it:   # hang the closed stool from its hand slot at this point

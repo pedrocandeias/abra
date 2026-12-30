@@ -47,6 +47,43 @@
       ]
     ]
   },
+  "mecanismo": {
+    "titulo": "O mecanismo por dentro",
+    "paragrafos": [
+      "Com o banco cortado ao meio vê-se como as peças se ligam. A lombada tem três pinos: um para cada aba e, mais abaixo, um para os dois suportes das pernas. Nestas imagens cada peça tem a sua cor, para se distinguirem; o banco é impresso numa só cor.",
+      "Por baixo de cada aba há um dedo que contorna a dobradiça. Nos últimos 20 graus do movimento, esse dedo encosta a uma alavanca do suporte e empurra as pernas para fora. Este mecanismo ainda não foi testado numa peça impressa."
+    ],
+    "legenda": {
+      "lombada": "Lombada",
+      "abas": "Abas",
+      "suportes": "Suportes das pernas"
+    },
+    "zoom": {
+      "titulo": "As abas abrem as pernas",
+      "texto": "Corte junto à frente do banco, à altura do dedo e da alavanca.",
+      "filme": "Animação em corte, ampliada: o dedo de cada aba empurra a alavanca do suporte das pernas."
+    },
+    "geral": {
+      "titulo": "O banco todo, em corte",
+      "texto": "As abas descem até aos batentes e os suportes rodam até encostarem por baixo da lombada.",
+      "filme": "Animação em corte do banco inteiro a abrir e a fechar."
+    },
+    "alt": "Três momentos do mecanismo em corte: aba ainda levantada, dedo a empurrar a alavanca, e aba na horizontal com as pernas abertas.",
+    "passos": [
+      [
+        "Aba a descer",
+        "O dedo ainda não chegou à alavanca e as pernas continuam recolhidas."
+      ],
+      [
+        "O dedo empurra",
+        "A 10 graus do fim, as pernas já vão a meio da abertura."
+      ],
+      [
+        "Aba na horizontal",
+        "As pernas estão abertas e o dedo fica atrás da alavanca."
+      ]
+    ]
+  },
   "escala": {
     "titulo": "À escala de uma pessoa",
     "paragrafos": [
