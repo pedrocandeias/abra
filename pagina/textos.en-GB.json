@@ -170,47 +170,6 @@
     ],
     "alt": "The stool closed: the two wings together on top, with the hand slot, and the four parallel legs in a single row below."
   },
-  "resistencia": {
-    "titulo": "What is still to be tested",
-    "paragrafos": [
-      "The first prototype has yet to be printed and put to the test. Only then will it be possible to watch the hinges working and to test how the stool behaves under load. So there is no confirmed load capacity yet.",
-      "There is already a finite element simulation of three parts under load. The values below show when each scenario reaches the strength assumed for PETG, under the model's conditions and with no safety factor applied."
-    ],
-    "cabecalho": [
-      "Simulated scenario",
-      "Estimated limit in the model"
-    ],
-    "linhas": [
-      [
-        "Weight centred, on the pins that join the wings to the spine",
-        "≈ 155 kg"
-      ],
-      [
-        "Half the weight in the scoop of one wing",
-        "≈ 265 kg"
-      ],
-      [
-        "Half the weight on the outer edge of one wing",
-        "≈ 130 kg"
-      ],
-      [
-        "A quarter of the weight on each leg",
-        "≈ 980 kg"
-      ],
-      [
-        "Half the weight on a single leg",
-        "≈ 540 kg"
-      ],
-      [
-        "Feet pushed forwards or backwards",
-        "≈ 880 N"
-      ]
-    ],
-    "aviso": {
-      "titulo": "How to read these values",
-      "texto": "The simulation treats the parts as solid and the material as uniform, with catalogue properties. Layer bonding and print quality will have to be assessed on the prototype. The most critical case is weight on the outer edge of one wing, which reaches the limit at about 130 kg, with no safety factor. The pins that join the wings to the spine, which gave way at 80 kg in an earlier version, have been reinforced and now pass 150 kg. The mechanism that opens the legs and the stability of the stool are not part of the simulation: the feet on one side stand 55 mm further back than on the other, and the support sits forward of the middle of the seat. ABRA's working capacity remains to be determined."
-    }
-  },
   "construir": {
     "titulo": "Building the first ABRA",
     "introducao": "The model was developed in OpenSCAD and its dimensions and clearances can be adjusted. Preparing the first prototype starts with a small test print, to settle the hinges before moving on to the whole stool.",
@@ -268,7 +227,6 @@
     ]
   },
   "rodape": {
-    "autoria": "ABRA by Pedro Candeias.",
-    "nota": "Images and animation produced from the digital model."
+    "autoria": "ABRA by Pedro Candeias."
   }
 }

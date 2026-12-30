@@ -24,8 +24,6 @@ for lingua, ficheiro, _, _ in PAGINAS:
         'passos_mecanismo': passos(d['mecanismo']['passos']),
         'factos_impressao': factos(d['impressao']['factos']),
         'factos_medidas': factos(d['medidas']['factos']),
-        'tabela_cabecalho': ''.join(f'<th scope="col">{txt(c)}</th>' for c in d['resistencia']['cabecalho']),
-        'tabela_linhas': ''.join('<tr>' + ''.join(f'<td>{txt(c)}</td>' for c in l) + '</tr>' for l in d['resistencia']['linhas']),
         'ficheiros': ''.join(f'<li><a href="{f["url"]}">{txt(f["texto"])}</a></li>' for f in d['construir']['ficheiros']),
     }
     def valor(m):

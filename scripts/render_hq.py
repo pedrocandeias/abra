@@ -121,7 +121,7 @@ def main():
     if what in ("anim", "all") and not only:
         n = 12 if draft else 40          # poses from closed to open
         ease = lambda x: x * x * (3 - 2 * x)
-        shots = [dict(name=f"f{i:03d}", res=[800, 900], samples=40, floor_z=-0.44,
+        shots = [dict(name=f"f{i:03d}", res=[1200, 1350], samples=40, floor_z=-0.44,
                       items=[{"files": {k: shutil.copy(v, v.replace(".stl", f"_{i}.stl"))
                                         for k, v in export(round(ease(i / (n - 1)), 4)).items()}}],
                       cam=cam(-35, 18, 1.75, [0, 0.122, -0.15])) for i in range(n)]

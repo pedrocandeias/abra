@@ -12,12 +12,12 @@
 <meta property="og:title" content="ABRA · A stool to take to the party">
 <meta property="og:description" content="ABRA is a portable stool for parties and festivals, with a hinged 3D-printed seat and four wooden legs. A project by Pedro Candeias.">
 <meta property="og:image" content="https://pedrocandeias.github.io/abra/docs/renders/open.png">
-<link rel="preload" href="docs/fonts/anybody.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="docs/fonts/fredoka.woff2" as="font" type="font/woff2" crossorigin>
 <style>
-@font-face{font-family:Anybody;src:url(docs/fonts/anybody.woff2) format("woff2");font-weight:100 900;font-stretch:50% 150%;font-display:swap}
+@font-face{font-family:Fredoka;src:url(docs/fonts/fredoka.woff2) format("woff2");font-weight:300 700;font-stretch:75% 125%;font-display:swap}
 @font-face{font-family:"Instrument Sans";src:url(docs/fonts/instrument-sans.woff2) format("woff2");font-weight:400 700;font-stretch:75% 100%;font-display:swap}
 :root{--papel:#f8f8f8;--branco:#fff;--laranja:#ff5a1f;--laranja-tinta:#c43a06;--grafite:#22282b;--grafite-fundo:#171b1d;--madeira:#c9a46c;--amarelo:#f2b84b;--tinta:#1c2326;--linha:#1c232626;
---titulo:Anybody,"Arial Narrow",Arial,sans-serif;--corpo:"Instrument Sans","Segoe UI",Ubuntu,"Helvetica Neue",Arial,sans-serif;
+--titulo:Fredoka,"Arial Rounded MT Bold","Varela Round",Arial,sans-serif;--corpo:"Instrument Sans","Segoe UI",Ubuntu,"Helvetica Neue",Arial,sans-serif;
 --margem:clamp(1.25rem,6vw,6rem)}
 *{box-sizing:border-box}
 html{scroll-behavior:smooth}
@@ -26,8 +26,8 @@ img,video{max-width:100%;height:auto;display:block}
 a{color:inherit;text-underline-offset:.2em}
 :focus-visible{outline:3px solid var(--laranja-tinta);outline-offset:3px}
 h1,h2,h3,p,ul,ol,dl,dd,figure{margin:0}
-h2{font:760 clamp(2rem,4.6vw,3.75rem)/1 var(--titulo);font-stretch:128%;letter-spacing:-.015em;max-width:16ch;text-wrap:balance}
-h3{font:600 1.15rem/1.3 var(--corpo)}
+h2{font:600 clamp(2.2rem,5vw,4.2rem)/.98 var(--titulo);font-stretch:112%;letter-spacing:-.01em;max-width:15ch;text-wrap:balance}
+h3{font:600 1.3rem/1.2 var(--titulo);font-stretch:108%}
 p{max-width:60ch}
 code{font-size:.95em}
 
@@ -59,7 +59,7 @@ code{font-size:.95em}
 .palco figure img{width:100%;max-width:40rem;margin-inline:auto;-webkit-mask-image:linear-gradient(#0000,#000 10%,#000 92%,#0000),linear-gradient(to right,#0000,#000 10%,#000 90%,#0000);-webkit-mask-composite:source-in;mask-image:linear-gradient(#0000,#000 10%,#000 92%,#0000),linear-gradient(to right,#0000,#000 10%,#000 90%,#0000);mask-composite:intersect}
 .comando{display:grid;grid-template-columns:auto auto 1fr auto;align-items:center;gap:clamp(.8rem,2vw,1.5rem);padding:1rem 0 1.6rem;border-top:2px solid var(--grafite)}
 .comando label{grid-column:1/-1;font-weight:600}
-.comando span{font:700 clamp(1rem,1.5vw,1.3rem)/1 var(--titulo);font-stretch:120%}
+.comando span{font:600 clamp(1.1rem,1.6vw,1.4rem)/1 var(--titulo);font-stretch:112%}
 .comando button{width:3rem;height:3rem;border-radius:.4rem 50% 50% .4rem;border:0;background:var(--grafite);color:#fff;display:grid;place-items:center;cursor:pointer}
 .comando button:hover{background:var(--laranja-tinta)}
 .comando input{-webkit-appearance:none;appearance:none;width:100%;min-width:0;height:3rem;margin:0;background:transparent;cursor:grab;touch-action:pan-y;--v:100%}
@@ -76,7 +76,7 @@ code{font-size:.95em}
 .abrir .tira{margin-top:clamp(2.5rem,5vw,4rem);border-radius:.5rem;overflow:hidden;background:var(--papel)}
 .passos{display:grid;grid-template-columns:repeat(4,1fr);gap:1.5rem clamp(1rem,3vw,3rem);list-style:none;padding:0;margin-top:2rem;counter-reset:p}
 .passos li{counter-increment:p}
-.passos li::before{content:counter(p);display:block;font:800 clamp(2.6rem,5vw,4rem)/1 var(--titulo);font-stretch:150%;color:var(--laranja);margin-bottom:.6rem}
+.passos li::before{content:counter(p);display:block;font:700 clamp(2.8rem,5.5vw,4.4rem)/1 var(--titulo);font-stretch:125%;color:var(--laranja);margin-bottom:.6rem}
 .passos p{margin-top:.4rem;color:#c9d2d0}
 
 /* mechanism */
@@ -94,7 +94,7 @@ code{font-size:.95em}
 /* scale */
 .escala{display:grid;grid-template-columns:5fr 4fr 4fr;gap:clamp(1.5rem,4vw,4rem);align-items:center}
 .escala img{border-radius:.5rem}
-.escala figcaption{margin-top:.8rem;font:700 1.15rem/1 var(--titulo);font-stretch:120%}
+.escala figcaption{margin-top:.8rem;font:600 1.3rem/1 var(--titulo);font-stretch:108%}
 
 /* facts */
 .factos{margin-top:2rem}
@@ -103,13 +103,6 @@ code{font-size:.95em}
 .medidas{background:var(--laranja);color:var(--grafite-fundo);--linha:#171b1d55}
 .medidas .factos div:last-child{border-bottom:1px solid var(--linha)}
 
-/* strength */
-table{border-collapse:collapse;width:100%;font-variant-numeric:tabular-nums}
-th,td{text-align:left;padding:.8rem .8rem .8rem 0;border-top:1px solid var(--linha);vertical-align:baseline}
-th{font-weight:600;border-top:2px solid var(--grafite)}
-td:last-child,th:last-child{text-align:right;padding-right:0;white-space:nowrap}
-td:last-child{font-weight:700;font-size:1.1rem}
-.tabela{overflow-x:auto;margin-top:2.5rem}
 .aviso{border-left:.4rem solid var(--madeira);padding:.2rem 0 .2rem 1.3rem;margin-top:2rem}
 .aviso p{margin-top:.4rem;max-width:70ch}
 
@@ -117,7 +110,7 @@ td:last-child{font-weight:700;font-size:1.1rem}
 .construir{display:grid;grid-template-columns:7fr 5fr;gap:clamp(2rem,6vw,6rem);margin-top:3rem}
 .construir ol{list-style:none;padding:0;margin:0;counter-reset:c}
 .construir ol li{counter-increment:c;display:grid;grid-template-columns:3.2rem 1fr;column-gap:1rem;padding:1.1rem 0;border-top:1px solid var(--linha)}
-.construir ol li::before{content:counter(c);grid-row:1/3;font:800 2rem/1 var(--titulo);font-stretch:150%;color:var(--laranja-tinta)}
+.construir ol li::before{content:counter(c);grid-row:1/3;font:700 2.2rem/1 var(--titulo);font-stretch:125%;color:var(--laranja-tinta)}
 .construir ol p{grid-column:2;margin-top:.3rem}
 .lado>*+*{margin-top:2.2rem}
 .lado .aviso{margin-top:0}
@@ -129,7 +122,6 @@ td:last-child{font-weight:700;font-size:1.1rem}
 footer{background:var(--grafite-fundo);color:#d5dedb}
 footer .dentro{display:flex;flex-wrap:wrap;gap:1.5rem 3rem;align-items:center}
 footer img{width:9rem}
-footer p+p{margin-top:.4rem}
 
 @media(max-width:860px){
 .palco,.duas,.cabeca,.construir,.escala,.filmes{grid-template-columns:1fr}
@@ -140,7 +132,6 @@ footer p+p{margin-top:.4rem}
 .abrir .filme{justify-self:start}
 .comando{grid-template-columns:auto 1fr auto}
 .comando button{grid-row:2;grid-column:1/-1;justify-self:start}
-th:last-child{white-space:normal}
 }
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 </style>
@@ -152,7 +143,7 @@ th:last-child{white-space:normal}
 <h1><svg class="logo" id="logo" viewBox="0 0 422 110" role="img" aria-label="ABRA"><g transform="translate(10,0)"><line class="pe" x1="25" y1="22" x2="0" y2="100"/><line class="pd" x1="61" y1="22" x2="86" y2="100"/><line class="assento" x1="35" y1="10" x2="51" y2="10"/><line class="assento ae" x1="35" y1="10" x2="4" y2="10"/><line class="assento ad" x1="51" y1="10" x2="82" y2="10"/></g><path transform="translate(132,0)" d="M0 10 V100 M0 10 H36 a22 22 0 0 1 0 44 H0 M36 54 H40 a23 23 0 0 1 0 46 H0"/><path transform="translate(233,0)" d="M0 10 V100 M0 10 H36 a22 22 0 0 1 0 44 H0 M30 54 L58 100"/><g transform="translate(326,0)"><line class="pe" x1="25" y1="22" x2="0" y2="100"/><line class="pd" x1="61" y1="22" x2="86" y2="100"/><line class="assento" x1="35" y1="10" x2="51" y2="10"/><line class="assento ae" x1="35" y1="10" x2="4" y2="10"/><line class="assento ad" x1="51" y1="10" x2="82" y2="10"/></g></svg></h1>
 <p class="lema">Sometimes having somewhere to sit is all it takes to stay a little longer. ABRA is a portable stool for parties and festivals, with a 3D-printed seat and four wooden legs.</p>
 </div>
-<figure><img id="banco" src="docs/renders/frames/f39.jpg" width="800" height="900" alt="Digital model of ABRA open: an orange D-shaped seat with a hand slot in each wing, on four wooden legs with black feet."></figure>
+<figure><img id="banco" src="docs/renders/frames/f39.jpg" width="1200" height="1350" alt="Digital model of ABRA open: an orange D-shaped seat with a hand slot in each wing, on four wooden legs with black feet."></figure>
 </div>
 <div class="comando"><label for="abre">Drag to open and close the stool</label><button type="button" id="toca" aria-label="Play the animation"><svg viewBox="0 0 16 16" width="18" height="18" aria-hidden="true"><path d="M4 2.5v11l9-5.5z" fill="currentColor"/></svg></button><span>Closed</span><input type="range" id="abre" min="0" max="39" value="39" step="1"><span>Open</span></div>
 </header>
@@ -208,13 +199,6 @@ th:last-child{white-space:normal}
 <p>The legs are cut from round wooden rod 30 mm in diameter. All four are the same length.</p>
 <dl class="factos"><div><dt>Open</dt><dd>320 × 245 × 440 mm</dd></div><div><dt>Closed</dt><dd>597 × 245 × 71 mm</dd></div><div><dt>Seat height</dt><dd>440 mm</dd></div><div><dt>Legs</dt><dd>4 × 395 mm</dd></div><div><dt>Feet on the ground</dt><dd>238 × 110 mm, a parallelogram</dd></div><div><dt>Wood needed</dt><dd>1.6 m of Ø30 mm rod</dd></div></dl></div>
 </div></section>
-<section class="faixa"><div class="dentro">
-<div class="cabeca"><h2>What is still to be tested</h2>
-<div class="corrido"><p>The first prototype has yet to be printed and put to the test. Only then will it be possible to watch the hinges working and to test how the stool behaves under load. So there is no confirmed load capacity yet.</p>
-<p>There is already a finite element simulation of three parts under load. The values below show when each scenario reaches the strength assumed for PETG, under the model&#x27;s conditions and with no safety factor applied.</p></div></div>
-<div class="tabela"><table><thead><tr><th scope="col">Simulated scenario</th><th scope="col">Estimated limit in the model</th></tr></thead><tbody><tr><td>Weight centred, on the pins that join the wings to the spine</td><td>≈ 155 kg</td></tr><tr><td>Half the weight in the scoop of one wing</td><td>≈ 265 kg</td></tr><tr><td>Half the weight on the outer edge of one wing</td><td>≈ 130 kg</td></tr><tr><td>A quarter of the weight on each leg</td><td>≈ 980 kg</td></tr><tr><td>Half the weight on a single leg</td><td>≈ 540 kg</td></tr><tr><td>Feet pushed forwards or backwards</td><td>≈ 880 N</td></tr></tbody></table></div>
-<div class="aviso"><h3>How to read these values</h3><p>The simulation treats the parts as solid and the material as uniform, with catalogue properties. Layer bonding and print quality will have to be assessed on the prototype. The most critical case is weight on the outer edge of one wing, which reaches the limit at about 130 kg, with no safety factor. The pins that join the wings to the spine, which gave way at 80 kg in an earlier version, have been reinforced and now pass 150 kg. The mechanism that opens the legs and the stability of the stool are not part of the simulation: the feet on one side stand 55 mm further back than on the other, and the support sits forward of the middle of the seat. ABRA&#x27;s working capacity remains to be determined.</p></div>
-</div></section>
 <section class="faixa branca"><div class="dentro">
 <div class="cabeca"><h2>Building the first ABRA</h2>
 <div class="corrido"><p>The model was developed in OpenSCAD and its dimensions and clearances can be adjusted. Preparing the first prototype starts with a small test print, to settle the hinges before moving on to the whole stool.</p></div></div>
@@ -232,8 +216,7 @@ th:last-child{white-space:normal}
 </main>
 <footer class="faixa"><div class="dentro">
 <img src="docs/logo/abra-claro.svg" width="422" height="110" alt="">
-<div><p>ABRA by Pedro Candeias.</p>
-<p>Images and animation produced from the digital model.</p></div>
+<p>ABRA by Pedro Candeias.</p>
 </div></footer>
 <script>
 (function(){

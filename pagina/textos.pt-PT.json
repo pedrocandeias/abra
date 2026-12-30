@@ -170,47 +170,6 @@
     ],
     "alt": "O banco fechado: as duas abas juntas em cima, com a pega, e as quatro pernas paralelas numa só fila por baixo."
   },
-  "resistencia": {
-    "titulo": "O que falta testar",
-    "paragrafos": [
-      "Ainda falta imprimir o primeiro protótipo e pô-lo à prova. É nessa fase que será possível observar as articulações em funcionamento e testar o comportamento do banco sob carga. Por isso, ainda não há uma capacidade de carga confirmada.",
-      "Há já uma simulação por elementos finitos de três peças sujeitas a carga. Os valores abaixo indicam quando cada cenário atinge a resistência assumida para o PETG, nas condições do modelo e sem aplicar um fator de segurança."
-    ],
-    "cabecalho": [
-      "Cenário simulado",
-      "Limite estimado no modelo"
-    ],
-    "linhas": [
-      [
-        "Peso ao centro, sobre os pinos que ligam as abas à lombada",
-        "≈ 155 kg"
-      ],
-      [
-        "Metade do peso na concavidade de uma aba",
-        "≈ 265 kg"
-      ],
-      [
-        "Metade do peso no bordo exterior de uma aba",
-        "≈ 130 kg"
-      ],
-      [
-        "Um quarto do peso em cada perna",
-        "≈ 980 kg"
-      ],
-      [
-        "Metade do peso numa só perna",
-        "≈ 540 kg"
-      ],
-      [
-        "Pés empurrados para a frente ou para trás",
-        "≈ 880 N"
-      ]
-    ],
-    "aviso": {
-      "titulo": "Como ler estes valores",
-      "texto": "A simulação considera peças maciças e um material uniforme, com propriedades de catálogo. A ligação entre camadas e a qualidade da impressão terão de ser avaliadas no protótipo. O caso mais crítico é o peso no bordo exterior de uma aba, que atinge o limite com cerca de 130 kg, sem fator de segurança. Os pinos que ligam as abas à lombada, que numa versão anterior cediam aos 80 kg, foram reforçados e passam agora dos 150 kg. O mecanismo que abre as pernas e a estabilidade do banco não entram na simulação: os pés de um lado ficam 55 mm mais atrás do que os do outro, e o apoio fica mais à frente do que o centro do assento. A capacidade de utilização do ABRA continua por determinar."
-    }
-  },
   "construir": {
     "titulo": "Construir o primeiro ABRA",
     "introducao": "O modelo foi desenvolvido em OpenSCAD e permite ajustar medidas e folgas. A preparação do primeiro protótipo começa por uma pequena impressão de teste, para acertar as articulações antes de avançar para o conjunto completo.",
@@ -268,7 +227,6 @@
     ]
   },
   "rodape": {
-    "autoria": "ABRA, de Pedro Candeias.",
-    "nota": "Imagens e animação produzidas a partir do modelo digital."
+    "autoria": "ABRA, de Pedro Candeias."
   }
 }

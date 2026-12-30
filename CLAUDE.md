@@ -43,8 +43,9 @@ Add `--backend=manifold` for speed. Any parameter can be overridden with
 `out/` holds generated files and is not committed.
 
 The project page (`index.html`, `en.html`) is generated from `pagina/modelo.html`
-and `pagina/textos.*.json`; edit those and rerun `pagina/gerar.py`. Its sizes and
-simulation figures are copied from `ARCHITECTURE.md` and must follow it. Its two
+and `pagina/textos.*.json`; edit those and rerun `pagina/gerar.py`. Its sizes are
+copied from `ARCHITECTURE.md` and must follow it. The page does not show the
+simulation figures or the prototype's status; the owner removed them. Its two
 typefaces are served from `docs/fonts/`; the page makes no outside requests.
 
 ## Rules for geometry work
