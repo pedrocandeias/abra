@@ -1,0 +1,238 @@
+{
+  "idioma": "pt-PT",
+  "pagina": {
+    "titulo": "ABRA · Um banco para levar à festa",
+    "descricao": "O ABRA é um banco portátil para festas e festivais, com assento articulado impresso em 3D e quatro pernas de madeira. Um projeto de Pedro Candeias."
+  },
+  "navegacao": {
+    "ficheiros": "Ficheiros do projeto",
+    "projetos": "Todos os projetos",
+    "projetos_url": "https://pedrocandeias.github.io/",
+    "idioma": "Idioma"
+  },
+  "abertura": {
+    "titulo": "ABRA",
+    "texto": "Às vezes, basta ter onde sentar para ficar mais um pouco. O ABRA é um banco portátil para festas e festivais, com assento impresso em 3D e quatro pernas de madeira.",
+    "estado": "Em desenvolvimento · modelo digital",
+    "alt": "Modelo digital do ABRA aberto: assento cor de laranja em forma de D, com uma pega em cada aba, sobre quatro pernas de madeira com pés pretos.",
+    "slider": "Arrasta para abrir e fechar o banco",
+    "tocar": "Reproduzir a animação",
+    "fechado": "Fechado",
+    "aberto": "Aberto"
+  },
+  "abrir": {
+    "titulo": "Um assento em duas abas",
+    "paragrafos": [
+      "As duas abas do assento abrem para os lados, rodando em torno de uma peça central, a lombada. Na parte final do movimento, cada aba empurra o seu par de pernas para fora. Quando as abas chegam à horizontal, apoiadas nos batentes, as pernas já estão abertas.",
+      "Ao fechar, as abas voltam a juntar-se por cima da lombada e, com o banco levantado, as pernas recolhem pelo próprio peso. Ficam as quatro paralelas, numa só fila por baixo da lombada, com os pés ao mesmo nível."
+    ],
+    "filme": "Animação do banco a abrir e a fechar",
+    "alt": "Quatro momentos da abertura: banco fechado, abas a descer, abas quase na horizontal com as pernas a abrir, e banco aberto.",
+    "passos": [
+      [
+        "Para transportar",
+        "Com as abas juntas e as pernas recolhidas numa só fila, agarras nas duas pegas para levar o banco."
+      ],
+      [
+        "Baixa as abas",
+        "Baixa cada aba para o seu lado. As pernas continuam recolhidas."
+      ],
+      [
+        "As pernas abrem",
+        "Nos últimos 20 graus, cada aba empurra o seu par de pernas para fora."
+      ],
+      [
+        "Banco aberto",
+        "Com as abas na horizontal, apoiadas nos batentes, as pernas ficam abertas, duas de cada lado."
+      ]
+    ]
+  },
+  "escala": {
+    "titulo": "À escala de uma pessoa",
+    "paragrafos": [
+      "O assento fica a 440 mm do chão, a altura de uma cadeira comum. Fechado, o ABRA leva-se numa mão, pelas pegas.",
+      "A figura é um manequim de 1,75 m, incluído nas imagens apenas para dar a escala."
+    ],
+    "sentado": "Aberto",
+    "transporte": "Fechado",
+    "alt_sentado": "Manequim sentado no banco aberto, com os pés assentes no chão e os joelhos a 90 graus.",
+    "alt_transporte": "Manequim de pé a segurar o banco fechado pela pega, com o braço estendido ao lado do corpo."
+  },
+  "assento": {
+    "titulo": "A forma do assento",
+    "paragrafos": [
+      "Visto de cima, o assento desenha um D, com 320 mm de largura e 245 mm de profundidade. O lado reto fica à frente de quem se senta.",
+      "Cada aba tem uma concavidade de 5 mm, mais funda na zona de apoio e aberta à frente para acomodar as coxas. Os bordos são arredondados por cima e por baixo, enquanto a lombada forma uma crista ao centro. As pegas fazem parte do próprio desenho do assento."
+    ],
+    "alt": "O assento visto de cima e de trás: duas abas com uma pega oval em cada uma, separadas pela lombada com as dobradiças."
+  },
+  "impressao": {
+    "titulo": "Da impressora, já articulado",
+    "paragrafos": [
+      "O assento, as dobradiças e os suportes das pernas foram desenhados para sair da impressora já ligados entre si. Nesta impressão print-in-place, os pinos ficam retidos dentro das articulações, dispensando a montagem desses elementos. No final, acrescentam-se as pernas de madeira e os pés.",
+      "Na posição prevista para a impressão, o conjunto fica de pé, apoiado na aresta dianteira do assento e com os eixos de articulação na vertical. Esta orientação foi escolhida para dispensar suportes."
+    ],
+    "factos": [
+      [
+        "Peças articuladas",
+        "5, numa impressão"
+      ],
+      [
+        "Pinos cativos",
+        "3"
+      ],
+      [
+        "Volume de impressão previsto",
+        "130 × 243 × 245 mm"
+      ],
+      [
+        "Impressora de referência",
+        "Bambu Lab A1"
+      ],
+      [
+        "Material e nozzle",
+        "PETG, 0,8 mm"
+      ],
+      [
+        "Suportes previstos",
+        "Nenhum"
+      ]
+    ],
+    "alt": "O banco na posição de impressão, de pé sobre a mesa da impressora, com as abas entreabertas."
+  },
+  "medidas": {
+    "titulo": "Para levar pela mão",
+    "paragrafos": [
+      "Fechado, o ABRA tem cerca de 60 cm de comprimento e 7,1 cm de espessura, com as quatro pernas alinhadas numa só fila. As duas pegas alinham-se no topo para poderes levar o banco pela mão.",
+      "As pernas são cortadas de varão redondo de madeira com 30 mm de diâmetro. As quatro têm o mesmo comprimento."
+    ],
+    "factos": [
+      [
+        "Aberto",
+        "320 × 245 × 440 mm"
+      ],
+      [
+        "Fechado",
+        "597 × 245 × 71 mm"
+      ],
+      [
+        "Altura do assento",
+        "440 mm"
+      ],
+      [
+        "Pernas",
+        "4 × 395 mm"
+      ],
+      [
+        "Pés no chão",
+        "238 × 110 mm, em paralelogramo"
+      ],
+      [
+        "Madeira necessária",
+        "1,6 m de varão Ø30 mm"
+      ]
+    ],
+    "alt": "O banco fechado: as duas abas juntas em cima, com a pega, e as quatro pernas paralelas numa só fila por baixo."
+  },
+  "resistencia": {
+    "titulo": "O que falta testar",
+    "paragrafos": [
+      "Ainda falta imprimir o primeiro protótipo e pô-lo à prova. É nessa fase que será possível observar as articulações em funcionamento e testar o comportamento do banco sob carga. Por isso, ainda não há uma capacidade de carga confirmada.",
+      "Há já uma simulação por elementos finitos de três peças sujeitas a carga. Os valores abaixo indicam quando cada cenário atinge a resistência assumida para o PETG, nas condições do modelo e sem aplicar um fator de segurança."
+    ],
+    "cabecalho": [
+      "Cenário simulado",
+      "Limite estimado no modelo"
+    ],
+    "linhas": [
+      [
+        "Peso ao centro, sobre os pinos que ligam as abas à lombada",
+        "≈ 155 kg"
+      ],
+      [
+        "Metade do peso na concavidade de uma aba",
+        "≈ 265 kg"
+      ],
+      [
+        "Metade do peso no bordo exterior de uma aba",
+        "≈ 130 kg"
+      ],
+      [
+        "Um quarto do peso em cada perna",
+        "≈ 980 kg"
+      ],
+      [
+        "Metade do peso numa só perna",
+        "≈ 540 kg"
+      ],
+      [
+        "Pés empurrados para a frente ou para trás",
+        "≈ 880 N"
+      ]
+    ],
+    "aviso": {
+      "titulo": "Como ler estes valores",
+      "texto": "A simulação considera peças maciças e um material uniforme, com propriedades de catálogo. A ligação entre camadas e a qualidade da impressão terão de ser avaliadas no protótipo. O caso mais crítico é o peso no bordo exterior de uma aba, que atinge o limite com cerca de 130 kg, sem fator de segurança. Os pinos que ligam as abas à lombada, que numa versão anterior cediam aos 80 kg, foram reforçados e passam agora dos 150 kg. O mecanismo que abre as pernas e a estabilidade do banco não entram na simulação: os pés de um lado ficam 55 mm mais atrás do que os do outro, e o apoio fica mais à frente do que o centro do assento. A capacidade de utilização do ABRA continua por determinar."
+    }
+  },
+  "construir": {
+    "titulo": "Construir o primeiro ABRA",
+    "introducao": "O modelo foi desenvolvido em OpenSCAD e permite ajustar medidas e folgas. A preparação do primeiro protótipo começa por uma pequena impressão de teste, para acertar as articulações antes de avançar para o conjunto completo.",
+    "passos": [
+      [
+        "Começa pelas dobradiças",
+        "Imprime o provete de 80 mm da lombada, que inclui as três dobradiças. É uma forma de verificar as folgas e a liberdade de movimento numa peça pequena."
+      ],
+      [
+        "Acerta as folgas",
+        "Se as dobradiças ficarem presas ou com demasiada folga, ajusta `hinge_clear_r` em `cad/params.scad` e volta a imprimir o provete."
+      ],
+      [
+        "Imprime o conjunto",
+        "A configuração prevista usa PETG e um nozzle de 0,8 mm, sem suportes. Confirma que tens espaço para os 245 mm de altura do conjunto."
+      ],
+      [
+        "Prepara os pés",
+        "Imprime separadamente os quatro pés, todos iguais. Estas peças entram à pressão nas extremidades das pernas de madeira."
+      ],
+      [
+        "Corta as pernas",
+        "Prepara quatro pernas de 395 mm, em varão redondo de 30 mm de diâmetro, com cortes a direito."
+      ],
+      [
+        "Junta as peças",
+        "Introduz cada perna no respetivo encaixe, fixa-a com um parafuso para madeira de 4 mm e coloca os pés."
+      ]
+    ],
+    "cuidados": {
+      "titulo": "Ensaiar antes de usar",
+      "texto": "O primeiro exemplar servirá para testar a impressão, as articulações e a montagem. Os ensaios de carga devem começar com pesos, sem ninguém sentado no banco."
+    },
+    "ficheiros": [
+      {
+        "texto": "Conjunto na posição de impressão (OpenSCAD)",
+        "url": "cad/print/bench_print.scad"
+      },
+      {
+        "texto": "Provete das dobradiças (OpenSCAD)",
+        "url": "cad/print/coupon_hinge.scad"
+      },
+      {
+        "texto": "Pé (OpenSCAD)",
+        "url": "cad/print/foot.scad"
+      },
+      {
+        "texto": "Parâmetros: medidas e folgas",
+        "url": "cad/params.scad"
+      },
+      {
+        "texto": "O mecanismo em detalhe (em inglês)",
+        "url": "ARCHITECTURE.md"
+      }
+    ]
+  },
+  "rodape": {
+    "autoria": "ABRA, de Pedro Candeias.",
+    "nota": "Imagens e animação produzidas a partir do modelo digital."
+  }
+}
