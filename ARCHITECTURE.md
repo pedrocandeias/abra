@@ -145,8 +145,11 @@ The printed part is meant to read as one soft object, not as a bracket:
 - Seat rim: rounded top and bottom (4 mm each) like a pebble, round the whole arc.
   The rounding follows the tapered underside of the wings, so the rim is the full
   thickness of the seat plate everywhere; only the ribs, knuckles and spine below
-  the plate are set back 4 mm. The straight front edge stands on the bed and
-  keeps a 45° chamfer.
+  the plate are set back 4 mm. The straight front edge stands on the bed, where a
+  true fillet would need support. Its edges are rounded with an arc of 6 mm radius
+  that leaves the bed at 45°: on top, following the scoop, and under each wing
+  outside the stop rib. That takes 1.8 mm off each side of the wings' footing on
+  the bed.
 - Trestles: the two plates are the same, mirrored, and a D like the seat: straight
   at the front, where they stand on the bed, and a quarter ellipse (28 × 58 mm)
   at the rear, behind the last socket. Only the sockets and the hinge knuckles
@@ -228,18 +231,19 @@ assumed strengths of 40 MPa in the layer plane, 20 MPa in tension across layers
 and 15 MPa in shear between layers. None of that has been measured. Figures are
 the 99.9 % stress level, which leaves out the peaks at support edges.
 
-Run of 2026-12-30, 100 kg user, four legs in one row, Ø10 wing pins:
+Run of 2026-12-31, 100 kg user, four legs in one row, Ø10 wing pins, C-shaped hand
+slots:
 
 | Case | In plane | Across layers | Between layers | Deflection | Reaches a limit at |
 |------|---------:|--------------:|---------------:|-----------:|-------------------:|
 | Chassis, the user on both wings (wing pins and skirts loaded, flanges held) | 17.0 MPa | 12.7 | 4.3 | 1.0 mm | ≈ 155 kg |
-| Wing, half the user on the scoop | 15.1 | 4.0 | 2.6 | 2.9 mm | ≈ 265 kg |
-| Wing, half the user on the outer rim | 31.0 | 9.7 | 8.6 | 14.3 mm | ≈ 130 kg |
-| Trestle, a quarter of the user on each leg | 4.1 | 1.9 | 1.1 | 0.3 mm | ≈ 980 kg |
+| Wing, half the user on the scoop | 15.3 | 4.2 | 2.7 | 3.1 mm | ≈ 260 kg |
+| Wing, half the user on the outer rim | 31.4 | 10.7 | 7.5 | 14.1 mm | ≈ 125 kg |
+| Trestle, a quarter of the user on each leg | 4.0 | 1.8 | 1.1 | 0.3 mm | ≈ 1000 kg |
 | Trestle, half the user on its rear leg alone | 6.8 | 3.7 | 2.0 | 0.6 mm | ≈ 540 kg |
 | Trestle, 100 N fore–aft at each foot | 3.4 | 2.2 | 1.7 | 0.2 mm | ≈ 880 N |
 
-Reading: the wing governs when the user sits on its outer rim, at about 130 kg
+Reading: the wing governs when the user sits on its outer rim, at about 125 kg
 with no safety factor, and the wing pins follow at about 155 kg. An earlier run
 with Ø8 pins and a stop rib 8 mm deep put the pins at about 80 kg: each wing
 levered on its pin with 2.9 kN. The pins are now Ø10 in Ø17 knuckles, the axis is
@@ -317,9 +321,11 @@ the seat beside the spine, away from where hands hold the wing tips.
 
 ### Carrying (R12)
 
-Each wing has a hand slot 28 mm wide and 96 mm long with half-round ends. The
-crown of that arch passes 45° over a span of about 20 mm and is printed without
-support, as an accepted exception. The two slots line up when the stool is closed, so a hand or a strap goes
+Each wing has a hand slot shaped like a C: 28 mm wide and 96 mm long on its
+centre line, with half-round ends, concentric with the seat's arc at 122 mm
+radius (24 mm in from the rim) and centred on the seat's depth. The crown of its
+upper end passes 45° over a span of about 20 mm and is printed without support,
+as an accepted exception. The two slots line up when the stool is closed, so a hand or a strap goes
 through both wings above the spine.
 
 ## 4. Dimensions
@@ -483,6 +489,6 @@ Rules that keep the model honest:
    may need reduced acceleration on the upper layers. Z margin on the A1 is 6 mm.
 8. Socket bores put hoop stress across layers, and each roof is a 12.7 mm bridge.
 9. Edges (R9): every extruded section has its outside corners rounded (1.5 mm) and
-   its inside corners filleted (2 mm), and the seat top edge is chamfered. Edges
+   its inside corners filleted (2 mm), and the seat's straight front edge is rounded as far as the bed allows. Edges
    that run across the print (ends of the flange and trestles, boss rims, the
    underside of the seat rim) are still sharp.

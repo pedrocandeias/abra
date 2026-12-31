@@ -39,7 +39,8 @@ saddle_x     = [28, 82, 152];   // scoop starts, is deepest, ends
 saddle_y     = [150, 228];      // deepest, ends (toward the back)
 saddle_front = 0.6;             // share of the depth left at the front edge
 saddle_min_t = 6;               // least wing thickness under the scoop
-edge_ch = 2.5;          // chamfer on the seat's top edges
+edge_r = 6;             // rounding of the seat's edges along the straight front, which
+                        // stands on the bed: an arc that leaves the bed at 45 degrees
 sec_rv = 1.5;           // radius on the outside corners of every section
 sec_rc = 2;             // fillet in the inside corners of every section
 rim_rt = 4;             // seat rim: radius of the top edge
@@ -125,8 +126,11 @@ cpl_tent_c   = [11.5, 2];   // point the lever window closes to, from A0
 cpl_foot_arc = [240, 300];  // sector of the pin's foot, under the hinge pin
 
 // --- Hand slot through each wing (aligned when closed) ---
-slot_x = [96, 124];
-slot_y = [78, 160];
+// A C that follows the seat's arc, centred on the seat's depth.
+slot_r   = 122;         // radius of its centre line, from the arc centre
+slot_w   = 28;
+slot_len = 96;          // overall, along the centre line
+slot_cy  = seat_d / 2;  // Y of its middle
 
 // --- Feet (four identical caps, printed separately) ---
 foot_clear = 0.15;      // radial; a push fit on the rod

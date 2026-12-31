@@ -38,17 +38,39 @@ module d_solid(r, cy, d, rt, rb, tb, top = 0) {
 // The seat clip for the chassis and the wings. The underside of the rim follows
 // the plane z = -tb - slope*(x - x0), so that the rounding reaches the underside
 // of a tapered wing all the way round (slope = 0 for a flat underside). The
-// straight edge stands on the bed and keeps a 45 degree chamfer ch on top.
-module d_clip(r, cy, d, ch, rt, rb, tb, slope = 0, x0 = 0) {
+// straight edge stands on the bed; its top edge is rounded with bed_round(er).
+module d_clip(r, cy, d, er, rt, rb, tb, slope = 0, x0 = 0) {
     difference() {
         intersection() {
             d_solid(r, cy, d, rt, 0, 0);
             multmatrix([[1, 0, 0, 0], [0, 1, 0, 0], [-slope, 0, 1, slope*x0], [0, 0, 0, 1]])
                 d_solid(r, cy, d, 0, rb, tb, 100);
         }
-        translate([-r, 0, 0]) rotate([0, 90, 0]) linear_extrude(2*r)
-            polygon([[-0.01, -0.01], [ch, -0.01], [-0.01, ch]]);
+        bed_round_cut(er, -r, 2*r, 0, 0, -1);
     }
+}
+
+// Rounding for an edge that stands on the bed (the plane Y = 0). A true fillet
+// would start flat and need support, so the arc starts at 45 degrees: it is the
+// upper half of a quarter round of radius r, tangent to the surface at height
+// bed_round_h(r). bed_round_drop is how far the surface is set back at height u.
+function bed_round_h(r) = r * sin(45);
+function bed_round_drop(r, u) = u >= bed_round_h(r) ? 0
+    : r - sqrt(r*r - pow(bed_round_h(r) - max(0, u), 2));
+
+module bed_round_2d(r, n = 12) {
+    h = bed_round_h(r);
+    polygon(concat([[-1, -1], [h, -1]],
+        [for (i = [0:n]) let (u = h*(1 - i/n)) [u, bed_round_drop(r, u)]],
+        [[-1, bed_round_drop(r, 0)]]));
+}
+
+// Cutter along X from x0 over len, for the edge where the bed meets the surface
+// z = z0 + slope*(x - x0). dir = -1 if the material is below the surface, +1 if
+// it is above.
+module bed_round_cut(r, x0, len, z0, slope, dir) {
+    multmatrix([[0, 0, 1, x0], [1, 0, 0, 0], [0, dir, slope, z0], [0, 0, 0, 1]])
+        linear_extrude(len) bed_round_2d(r);
 }
 
 // Round a 2D section: outside corners with radius rv, inside corners filled with

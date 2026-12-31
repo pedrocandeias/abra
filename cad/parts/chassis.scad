@@ -114,6 +114,6 @@ module chassis_solid() {
                     cylinder(d = wing_pin_d, h = wing_hinge_len);
             }
         }
-        d_clip(seat_r, seat_cy, seat_d, edge_ch, rim_rt, rim_rb, wing_t_root);
+        d_clip(seat_r, seat_cy, seat_d, edge_r, rim_rt, rim_rb, wing_t_root);
     }
 }

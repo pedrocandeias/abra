@@ -21,16 +21,33 @@ module wing_wk_2d() {
     translate(wing_ax) circle(r = wk_r);
 }
 
-// Hand slot: a hole through the wing with half-round ends. The one toward +Y is
-// the top in the print pose. The crown of that arch is steeper than 45 degrees
-// over about 20 mm; it is the one accepted overhang besides the socket roofs.
+// Hand slot: a C-shaped hole through the wing, concentric with the seat's arc,
+// with half-round ends. The end toward +Y is the top in the print pose. The crown
+// of that end is steeper than 45 degrees over about 20 mm; it is the one accepted
+// overhang besides the socket roofs.
 module hand_slot() {
-    xm = (slot_x[0] + slot_x[1]) / 2;
-    w = slot_x[1] - slot_x[0];
-    translate([0, 0, -50]) linear_extrude(100) hull() {
-        translate([xm, slot_y[0] + w/2]) circle(d = w);
-        translate([xm, slot_y[1]]) circle(d = w);
+    am = asin((slot_cy - seat_cy) / slot_r);
+    da = (slot_len - slot_w) / 2 / slot_r * 180 / PI;
+    n = 24;
+    translate([0, seat_cy, -50]) linear_extrude(100) {
+        polygon(concat(
+            [for (i = [0:n]) let (a = am - da + 2*da*i/n)
+                (slot_r + slot_w/2) * [cos(a), sin(a)]],
+            [for (i = [n:-1:0]) let (a = am - da + 2*da*i/n)
+                (slot_r - slot_w/2) * [cos(a), sin(a)]]));
+        for (a = [am - da, am + da])
+            translate(slot_r * [cos(a), sin(a)]) circle(d = slot_w);
     }
+}
+
+// The front edge stands on the bed. Its top edge is rounded by d_clip and, in the
+// scoop, by saddle_cut; this rounds the underside, outside the stop rib, along
+// the tapered underside of the wing.
+module wing_front_cut() {
+    xr = ch_half + stop_gap + wing_rib_w;
+    bed_round_cut(edge_r, xr + sec_rc, seat_r + 5 - xr - sec_rc, -wing_t_root
+            - (wing_t_tip - wing_t_root) / (seat_r + 5 - xr) * sec_rc,
+        (wing_t_root - wing_t_tip) / (seat_r + 5 - xr), 1);
 }
 
 // Saddle scoop, as a cutter over the whole wing.
@@ -44,8 +61,12 @@ function saddle_z(x, y) = -saddle_depth
 
 module saddle_cut() {
     xs = [for (i = [0:48]) saddle_x[0] + i*(seat_r + 2 - saddle_x[0])/48];
-    ys = [for (j = [0:64]) -2 + j*(seat_d + 4)/64];
-    field_cutter(xs, ys, [for (x = xs) [for (y = ys) saddle_z(x, max(0, y))]], 5);
+    // fine steps over the rounded front edge, then coarse to the back
+    h = bed_round_h(edge_r);
+    ys = concat([-2], [for (j = [0:10]) h*j/10],
+        [for (j = [1:64]) h + j*(seat_d + 4 - h)/64]);
+    field_cutter(xs, ys, [for (x = xs) [for (y = ys)
+        saddle_z(x, max(0, y)) - bed_round_drop(edge_r, y)]], 5);
 }
 
 module wing() {
@@ -57,7 +78,7 @@ module wing() {
                 if (cpl_on) cpl_wing();
             }
             // the rim's underside follows the tapered underside of the wing
-            d_clip(seat_r, seat_cy, seat_d, edge_ch, rim_rt, rim_rb, wing_t_root,
+            d_clip(seat_r, seat_cy, seat_d, edge_r, rim_rt, rim_rb, wing_t_root,
                    -(wing_t_root - wing_t_tip)
                        / (seat_r - ch_half - stop_gap - wing_rib_w),
                    ch_half + stop_gap + wing_rib_w);
@@ -66,5 +87,6 @@ module wing() {
             cylinder(r = wk_bore, h = seat_d + 2);
         hand_slot();
         saddle_cut();
+        wing_front_cut();
     }
 }
