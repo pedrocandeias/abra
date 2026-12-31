@@ -1,7 +1,7 @@
 """Studio renders in Blender. Run by scripts/render_hq.py:
     blender -b -P scripts/blender_scene.py -- job.json
 Lengths are metres here (the STL files are millimetres, scaled on import)."""
-import bpy, bmesh, json, math, sys
+import bpy, bmesh, json, math, os, sys
 from mathutils import Vector
 
 job = json.load(open(sys.argv[sys.argv.index("--") + 1]))
@@ -132,6 +132,22 @@ def mannequin(pose, mat, o=(0, 0, 0)):
     return ob
 
 
+def human(pose, at):
+    """The realistic figure made by scripts/make_human.py, placed as mannequin() is.
+    Returns None when it has not been built."""
+    path = os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))),
+                        "out", "assets", f"human_{pose}.blend")
+    if not os.path.exists(path):
+        return None
+    with bpy.data.libraries.load(path) as (src, dst):
+        dst.collections = ["human"]
+    col = dst.collections[0]
+    bpy.context.scene.collection.children.link(col)
+    for ob in col.objects:
+        ob.location = at
+    return col
+
+
 def light(name, az, el, dist, power, size, target):
     d = Vector((math.sin(az) * math.cos(el), -math.cos(az) * math.cos(el), math.sin(el)))
     L = bpy.data.lights.new(name, "AREA")
@@ -178,7 +194,9 @@ def build(shot):
             for o in obs:
                 o.location = Vector(it["hang_at"]) - grip
     if shot.get("human"):
-        mannequin(shot["human"], material("figure", job["figure_col"], 0.75), shot.get("human_at", (0, 0, 0)))
+        at = shot.get("human_at", (0, 0, 0))
+        if not human(shot["human"], at):
+            mannequin(shot["human"], material("figure", job["figure_col"], 0.75), at)
     if shot.get("bed"):
         bpy.ops.mesh.primitive_plane_add(size=0.256, location=(0, 0, shot["floor_z"] + 0.0005))
         bpy.context.object.data.materials.append(material("bed", "#2b2b2b", 0.5))

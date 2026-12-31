@@ -14,6 +14,18 @@ par = lambda ps: '\n'.join(f'<p>{txt(p)}</p>' for p in ps)
 factos = lambda fs: ''.join(f'<div><dt>{txt(a)}</dt><dd>{txt(b)}</dd></div>' for a, b in fs)
 passos = lambda ps: '\n'.join(f'<li><h3>{txt(a)}</h3><p>{txt(b)}</p></li>' for a, b in ps)
 
+def barras(gr):
+    topo = '<li class="topo-barras">' + ''.join(f'<span>{txt(c)}</span>' for c in gr['colunas']) + '</li>'
+    return topo + ''.join(
+        f'<li title="{html.escape(a)}: {p} %, {html.escape(lim)}"><span>{txt(a)}</span>'
+        f'<span class="pista"><i style="width:{p}%"></i></span><b>{p} %</b><em>{txt(lim)}</em></li>'
+        for a, p, lim in gr['linhas'])
+def mapas(ms):
+    return ''.join(
+        f'<figure{" class=\"larga\"" if m.get("larga") else ""}><div class="quadro">'
+        f'<img src="docs/fem/{m["ficheiro"]}" width="{m["largura"]}" height="{m["altura"]}" loading="lazy" alt="{html.escape(m["alt"])}"></div>'
+        f'<figcaption><h3>{txt(m["titulo"])}</h3><p>{txt(m["texto"])}</p></figcaption></figure>' for m in ms)
+
 for lingua, ficheiro, _, _ in PAGINAS:
     d = json.loads((AQUI / f'textos.{lingua}.json').read_text())
     v = {
@@ -22,6 +34,8 @@ for lingua, ficheiro, _, _ in PAGINAS:
         'passos_abrir': passos(d['abrir']['passos']),
         'passos_construir': passos(d['construir']['passos']),
         'passos_mecanismo': passos(d['mecanismo']['passos']),
+        'barras_simulacao': barras(d['simulacao']['grafico']),
+        'mapas_simulacao': mapas(d['simulacao']['mapas']),
         'factos_impressao': factos(d['impressao']['factos']),
         'factos_medidas': factos(d['medidas']['factos']),
         'ficheiros': ''.join(f'<li><a href="{f["url"]}">{txt(f["texto"])}</a></li>' for f in d['construir']['ficheiros']),
@@ -32,6 +46,6 @@ for lingua, ficheiro, _, _ in PAGINAS:
         if k.endswith('.p'): return par(d[k[:-2]]['paragrafos'])
         o = d
         for x in k.split('.'): o = o[x]
-        return html.escape(o) if re.search(r'alt|descricao|url|pagina|filme', k) else txt(o)
+        return html.escape(o) if re.search(r'alt|descricao|url|pagina|filme|ficheiro', k) else txt(o)
     (AQUI.parent / ficheiro).write_text(re.sub(r'\{\{([\w.]+)\}\}', valor, (AQUI / 'modelo.html').read_text()))
     print('gerado', ficheiro)

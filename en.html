@@ -106,6 +106,47 @@ code{font-size:.95em}
 .aviso{border-left:.4rem solid var(--madeira);padding:.2rem 0 .2rem 1.3rem;margin-top:2rem}
 .aviso p{margin-top:.4rem;max-width:70ch}
 
+/* outdoors */
+.fora{display:grid;grid-template-columns:3fr 2fr;gap:clamp(1rem,2.5vw,2rem);margin-top:clamp(2rem,4vw,3.5rem);align-items:stretch}
+.fora figure{min-width:0;border-radius:.5rem;overflow:hidden}
+.fora img{width:100%;height:100%;object-fit:cover}
+.credito{margin-top:1rem;font-size:.95rem;max-width:70ch}
+
+/* drawing */
+.folhas{display:grid;grid-template-columns:1fr 1fr;gap:clamp(1rem,2.5vw,2rem);margin-top:clamp(2rem,4vw,3.5rem)}
+.folhas a{display:block;border:1px solid var(--linha);border-radius:.3rem;overflow:hidden;background:#fff}
+.folhas a:hover{border-color:var(--laranja-tinta)}
+.botao{display:inline-flex;align-items:center;gap:.6em;margin-top:1.6rem;padding:.8em 1.3em;border-radius:.4rem 2rem 2rem .4rem;background:var(--grafite);color:#fff;font-weight:600;text-decoration:none}
+.botao:hover{background:var(--laranja-tinta)}
+
+/* simulation */
+.barras{list-style:none;padding:0;margin-top:2.5rem;--pista:#1c232614}
+.barras li{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr) 3.2rem 6.5rem;gap:.2rem 1rem;align-items:center;padding:.7rem 0;border-top:1px solid var(--linha)}
+.barras li:last-child{border-bottom:1px solid var(--linha)}
+.barras .pista{height:1rem;background:var(--pista);border-radius:0 4px 4px 0;border-right:2px solid var(--grafite)}
+.barras .pista i{display:block;height:100%;background:var(--laranja);border-radius:0 4px 4px 0}
+.barras li:hover .pista i{background:var(--laranja-tinta)}
+.barras b{font-weight:700;text-align:right;font-variant-numeric:tabular-nums}
+.barras em{font-style:normal;text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
+.barras .topo-barras{border-top:0;font-weight:600;padding-bottom:.4rem}
+.barras .topo-barras span:nth-child(2){text-align:right}
+.barras .topo-barras span:nth-child(n+3){text-align:right}
+.escala-cor{margin-top:clamp(2.5rem,5vw,4rem);max-width:34rem}
+.escala-cor .faixa-cor{height:.9rem;border-radius:4px;background:linear-gradient(to right,#e9e7e2,#ffd2b5 25%,#ff9a63 45%,#ff5a1f 65%,#b83200 85%,#5c1500)}
+.escala-cor .marcas{position:relative;height:1.6rem;font-size:.9rem;font-variant-numeric:tabular-nums}
+.escala-cor .marcas span{position:absolute;top:.25rem;transform:translateX(-50%);white-space:nowrap}
+.escala-cor .marcas span:first-child{transform:none}
+.escala-cor .marcas span:last-child{transform:translateX(-100%)}
+.escala-cor p{font-weight:600;margin-bottom:.5rem}
+.mapas{display:grid;grid-template-columns:1fr 1fr;gap:clamp(2rem,4vw,3.5rem) clamp(1.5rem,3vw,3rem);margin-top:2rem}
+.mapas figure{min-width:0}
+.mapas .quadro{background:var(--branco);border-radius:.5rem;padding:clamp(1rem,2.5vw,2rem);display:grid;place-items:center;aspect-ratio:4/3}
+.mapas img{max-height:100%;width:auto;max-width:100%;object-fit:contain}
+.mapas .larga{grid-column:1/-1}
+.mapas .larga .quadro{aspect-ratio:auto}
+.mapas figcaption{margin-top:.9rem}
+.mapas figcaption p{margin-top:.3rem}
+
 /* build */
 .construir{display:grid;grid-template-columns:7fr 5fr;gap:clamp(2rem,6vw,6rem);margin-top:3rem}
 .construir ol{list-style:none;padding:0;margin:0;counter-reset:c}
@@ -124,6 +165,11 @@ footer .dentro{display:flex;flex-wrap:wrap;gap:1.5rem 3rem;align-items:center}
 footer img{width:9rem}
 
 @media(max-width:860px){
+.barras li{grid-template-columns:1fr 3.2rem 6.5rem}
+.barras li>span:first-child{grid-column:1/-1}
+.barras .topo-barras span:first-child{display:none}
+.mapas{grid-template-columns:1fr}
+.fora,.folhas{grid-template-columns:1fr}
 .palco,.duas,.cabeca,.construir,.escala,.filmes{grid-template-columns:1fr}
 .cabeca{align-items:start}
 .passos{grid-template-columns:1fr 1fr}
@@ -172,6 +218,15 @@ footer img{width:9rem}
 <li><h3>The finger pushes</h3><p>10 degrees from the end, the legs are already half open.</p></li>
 <li><h3>Wing horizontal</h3><p>The legs are open and the finger sits behind the lever.</p></li></ol></figcaption></figure>
 </div></section>
+<section class="faixa branca"><div class="dentro">
+<div class="cabeca"><h2>On a lawn, in the sun</h2><div class="corrido"><p>To see ABRA where it is meant to be used, the model was placed in a photograph of a park. The light is the light measured at that same spot, so the shadows fall as they would there.</p>
+<p>The stool in these images is the digital model. The photograph is real; the stool is not yet.</p></div></div>
+<div class="fora">
+<figure><img src="docs/renders/scene_open.jpg" width="1800" height="1200" loading="lazy" alt="The open stool on the grass of a park, with the shadow cast by the sun."></figure>
+<figure><img src="docs/renders/scene_park.jpg" width="1600" height="2000" loading="lazy" alt="Wide view of a park in autumn: one stool open and another folded, lying on the grass."></figure>
+</div>
+<p class="credito">Photograph and light of the place: “Autumn Park” by Sergej Majboroda, Poly Haven, CC0 licence.</p>
+</div></section>
 <section class="faixa"><div class="dentro escala">
 <div class="corrido"><h2>At the scale of a person</h2>
 <p>The seat is 440 mm off the ground, the height of an ordinary chair. Closed, ABRA is carried in one hand, by its hand slots.</p>
@@ -199,7 +254,24 @@ footer img{width:9rem}
 <p>The legs are cut from round wooden rod 30 mm in diameter. All four are the same length.</p>
 <dl class="factos"><div><dt>Open</dt><dd>320 × 245 × 440 mm</dd></div><div><dt>Closed</dt><dd>597 × 245 × 71 mm</dd></div><div><dt>Seat height</dt><dd>440 mm</dd></div><div><dt>Legs</dt><dd>4 × 399 mm</dd></div><div><dt>Feet on the ground</dt><dd>238 × 110 mm, a parallelogram</dd></div><div><dt>Wood needed</dt><dd>1.6 m of Ø30 mm rod</dd></div></dl></div>
 </div></section>
+<section class="faixa simulacao"><div class="dentro">
+<div class="cabeca"><h2>What the simulation says</h2>
+<div class="corrido"><p>Before printing, the three load-carrying parts were analysed with finite elements: a wing, the spine and a leg carrier. Each analysis puts the weight of a 100 kg person on a different place on the stool.</p>
+<p>The chart shows how much of the strength assumed for PETG each case uses; 100 % would be the limit. The last column gives the weight at which that limit would be reached, with no safety factor.</p></div></div>
+<ol class="barras" aria-label="Share of the assumed strength that each load case uses with a 100 kg person"><li class="topo-barras"><span>Load case</span><span></span><span>Used</span><span>Limit</span></li><li title="Half the weight on the outer rim of a wing: 79 %, ≈ 125 kg"><span>Half the weight on the outer rim of a wing</span><span class="pista"><i style="width:79%"></i></span><b>79 %</b><em>≈ 125 kg</em></li><li title="All the weight on the wings, seen at the spine: 64 %, ≈ 155 kg"><span>All the weight on the wings, seen at the spine</span><span class="pista"><i style="width:64%"></i></span><b>64 %</b><em>≈ 155 kg</em></li><li title="Half the weight in the scoop of a wing: 38 %, ≈ 260 kg"><span>Half the weight in the scoop of a wing</span><span class="pista"><i style="width:38%"></i></span><b>38 %</b><em>≈ 260 kg</em></li><li title="Half the weight on a single leg: 17 %, ≈ 575 kg"><span>Half the weight on a single leg</span><span class="pista"><i style="width:17%"></i></span><b>17 %</b><em>≈ 575 kg</em></li><li title="Each foot pushed forwards with 100 N: 15 %, ≈ 670 N"><span>Each foot pushed forwards with 100 N</span><span class="pista"><i style="width:15%"></i></span><b>15 %</b><em>≈ 670 N</em></li><li title="A quarter of the weight on each leg: 10 %, ≈ 1000 kg"><span>A quarter of the weight on each leg</span><span class="pista"><i style="width:10%"></i></span><b>10 %</b><em>≈ 1000 kg</em></li></ol>
+<div class="escala-cor"><p>Colour of the maps: share of the assumed strength</p><div class="faixa-cor"></div><div class="marcas" aria-hidden="true"><span style="left:0">0</span><span style="left:50%">25 %</span><span style="left:70.7%">50 %</span><span style="left:100%">100 %</span></div></div>
+<div class="mapas"><figure><div class="quadro"><img src="docs/fem/wing_2.png" width="1308" height="984" loading="lazy" alt="Stress map of a wing seen from above and below, with the weight on the outer rim: the darkest areas are next to the hinge and around the hand slot."></div><figcaption><h3>Wing, weight on the outer rim</h3><p>The most demanding case. The wing works as a cantilever: stress gathers next to the hinge and around the hand slot, and the rim drops about 14 mm.</p></figcaption></figure><figure><div class="quadro"><img src="docs/fem/wing_1.png" width="1308" height="984" loading="lazy" alt="Stress map of a wing seen from above and below, with the weight in the scoop: almost all of the wing is in light tones."></div><figcaption><h3>Wing, weight in the scoop</h3><p>Sitting where intended, the weight is closer to the spine. Stress falls to less than half and the rim drops about 3 mm.</p></figcaption></figure><figure class="larga"><div class="quadro"><img src="docs/fem/trestle_2.png" width="1968" height="354" loading="lazy" alt="Stress map of a leg carrier seen from outside and inside: light tones, with a more marked area next to the rear socket."></div><figcaption><h3>Leg carrier, weight on a single leg</h3><p>Seen from outside and inside. Even with half the weight on one leg, the carrier stays far below the limit; stress shows around the loaded socket.</p></figcaption></figure><figure class="larga"><div class="quadro"><img src="docs/fem/chassis_1.png" width="2040" height="270" loading="lazy" alt="Stress map of the spine seen from above and from the side: the darkest areas are the lengths of the wing pins."></div><figcaption><h3>Spine, weight on both wings</h3><p>Seen from above and from the side. Each wing pulls its pin outwards and pushes the skirt inwards; stress gathers in the lengths of pin between the hinge knuckles.</p></figcaption></figure></div>
+<div class="aviso"><h3>How to read these figures</h3><p>This is a calculation, not a test. It assumes solid parts of uniform material with catalogue strengths: 40 MPa in the layer plane, 20 MPa in tension across layers and 15 MPa in shear between layers. The bond between the layers of a printed part can fall short of that. The figures leave out the peaks next to the supports, and neither the moving hinges nor the stool&#x27;s stability are part of the calculation. None of this has yet been confirmed on a printed part.</p></div>
+</div></section>
 <section class="faixa branca"><div class="dentro">
+<div class="cabeca"><h2>Technical drawing</h2><div class="corrido"><p>Four A3 sheets taken straight from the model: the open assembly with its main dimensions, the folded stool and the print pose, the sections through the spine with the three hinges, and the parts list with the cut of the legs.</p>
+<a class="botao" href="docs/drawing/abra-technical-drawing.pdf"><svg viewBox="0 0 16 16" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 2v9M4 7l4 4 4-4M2 14h12"/></svg>Download the PDF</a></div></div>
+<div class="folhas">
+<a href="docs/drawing/abra-technical-drawing.pdf"><img src="docs/drawing/abra-technical-drawing-1.jpg" width="992" height="702" loading="lazy" alt="Sheet 1 of the technical drawing: front, side and top views of the open stool, with dimensions."></a>
+<a href="docs/drawing/abra-technical-drawing.pdf"><img src="docs/drawing/abra-technical-drawing-3.jpg" width="992" height="702" loading="lazy" alt="Sheet 3 of the technical drawing: sections through the spine, open and folded, and a detail of the hinges."></a>
+</div>
+</div></section>
+<section class="faixa"><div class="dentro">
 <div class="cabeca"><h2>Building the first ABRA</h2>
 <div class="corrido"><p>The model was developed in OpenSCAD and its dimensions and clearances can be adjusted. Preparing the first prototype starts with a small test print, to settle the hinges before moving on to the whole stool.</p></div></div>
 <div class="construir">

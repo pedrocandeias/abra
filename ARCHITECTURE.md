@@ -442,6 +442,9 @@ cad/
 scripts/check.py       collisions, sizes, bed fit, body count, overhangs
 scripts/render.sh      stills and the open/close animation, into docs/renders/
 scripts/render_mech.py section views of the mechanism (assembly.scad with cut_y)
+scripts/render_scene.py the stool laid into a real photograph (Poly Haven, CC0; scripts/get_scene_assets.py)
+scripts/fem.py         finite element estimate; scripts/fem_plots.py draws its stress maps into docs/fem/
+scripts/drawing.py     the technical drawing: line views, sections and dimensions from the model, docs/drawing/
 out/                   generated STL and PNG (not committed)
 docs/renders/          generated stills, sequence strip, open_close.mp4, frames/ for the page slider
 ```

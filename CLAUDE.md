@@ -27,6 +27,10 @@ python3 scripts/render_hq.py [stills|anim|all] [--draft]    # Blender renders, d
 scripts/render.sh stills                                    # quick OpenSCAD previews, same names
 python3 scripts/render_mech.py [--draft] [--test]            # section views of the mechanism, ~25 min
 python3 scripts/fem.py                                      # FEM estimate, ~2 min, out/fem/
+python3 scripts/fem_plots.py                                # stress maps of that run, docs/fem/
+python3 scripts/drawing.py [--keep]                         # technical drawing, 4 A3 sheets, docs/drawing/*.pdf
+python3 scripts/get_scene_assets.py                         # once: the photo and HDRI for the next one, into out/assets/
+python3 scripts/render_scene.py [--draft]                   # the stool in a real photograph, docs/renders/scene_*.jpg
 python3 pagina/gerar.py                                     # project page: index.html, en.html
 openscad -o out/open.png -D 'pose="open"' cad/assembly.scad # preview a pose
 openscad -o out/bench_print.stl  cad/print/bench_print.scad # the stool, print pose
@@ -44,8 +48,9 @@ Add `--backend=manifold` for speed. Any parameter can be overridden with
 
 The project page (`index.html`, `en.html`) is generated from `pagina/modelo.html`
 and `pagina/textos.*.json`; edit those and rerun `pagina/gerar.py`. Its sizes are
-copied from `ARCHITECTURE.md` and must follow it. The page does not show the
-simulation figures or the prototype's status; the owner removed them. Its two
+copied from `ARCHITECTURE.md` and must follow it, and so are the simulation figures
+in its "simulation" section, whose stress maps (`docs/fem/`) come from
+`python3 scripts/fem_plots.py` after `scripts/fem.py`. Its two
 typefaces are served from `docs/fonts/`; the page makes no outside requests.
 
 ## Rules for geometry work

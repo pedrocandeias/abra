@@ -106,6 +106,47 @@ code{font-size:.95em}
 .aviso{border-left:.4rem solid var(--madeira);padding:.2rem 0 .2rem 1.3rem;margin-top:2rem}
 .aviso p{margin-top:.4rem;max-width:70ch}
 
+/* outdoors */
+.fora{display:grid;grid-template-columns:3fr 2fr;gap:clamp(1rem,2.5vw,2rem);margin-top:clamp(2rem,4vw,3.5rem);align-items:stretch}
+.fora figure{min-width:0;border-radius:.5rem;overflow:hidden}
+.fora img{width:100%;height:100%;object-fit:cover}
+.credito{margin-top:1rem;font-size:.95rem;max-width:70ch}
+
+/* drawing */
+.folhas{display:grid;grid-template-columns:1fr 1fr;gap:clamp(1rem,2.5vw,2rem);margin-top:clamp(2rem,4vw,3.5rem)}
+.folhas a{display:block;border:1px solid var(--linha);border-radius:.3rem;overflow:hidden;background:#fff}
+.folhas a:hover{border-color:var(--laranja-tinta)}
+.botao{display:inline-flex;align-items:center;gap:.6em;margin-top:1.6rem;padding:.8em 1.3em;border-radius:.4rem 2rem 2rem .4rem;background:var(--grafite);color:#fff;font-weight:600;text-decoration:none}
+.botao:hover{background:var(--laranja-tinta)}
+
+/* simulation */
+.barras{list-style:none;padding:0;margin-top:2.5rem;--pista:#1c232614}
+.barras li{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr) 3.2rem 6.5rem;gap:.2rem 1rem;align-items:center;padding:.7rem 0;border-top:1px solid var(--linha)}
+.barras li:last-child{border-bottom:1px solid var(--linha)}
+.barras .pista{height:1rem;background:var(--pista);border-radius:0 4px 4px 0;border-right:2px solid var(--grafite)}
+.barras .pista i{display:block;height:100%;background:var(--laranja);border-radius:0 4px 4px 0}
+.barras li:hover .pista i{background:var(--laranja-tinta)}
+.barras b{font-weight:700;text-align:right;font-variant-numeric:tabular-nums}
+.barras em{font-style:normal;text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
+.barras .topo-barras{border-top:0;font-weight:600;padding-bottom:.4rem}
+.barras .topo-barras span:nth-child(2){text-align:right}
+.barras .topo-barras span:nth-child(n+3){text-align:right}
+.escala-cor{margin-top:clamp(2.5rem,5vw,4rem);max-width:34rem}
+.escala-cor .faixa-cor{height:.9rem;border-radius:4px;background:linear-gradient(to right,#e9e7e2,#ffd2b5 25%,#ff9a63 45%,#ff5a1f 65%,#b83200 85%,#5c1500)}
+.escala-cor .marcas{position:relative;height:1.6rem;font-size:.9rem;font-variant-numeric:tabular-nums}
+.escala-cor .marcas span{position:absolute;top:.25rem;transform:translateX(-50%);white-space:nowrap}
+.escala-cor .marcas span:first-child{transform:none}
+.escala-cor .marcas span:last-child{transform:translateX(-100%)}
+.escala-cor p{font-weight:600;margin-bottom:.5rem}
+.mapas{display:grid;grid-template-columns:1fr 1fr;gap:clamp(2rem,4vw,3.5rem) clamp(1.5rem,3vw,3rem);margin-top:2rem}
+.mapas figure{min-width:0}
+.mapas .quadro{background:var(--branco);border-radius:.5rem;padding:clamp(1rem,2.5vw,2rem);display:grid;place-items:center;aspect-ratio:4/3}
+.mapas img{max-height:100%;width:auto;max-width:100%;object-fit:contain}
+.mapas .larga{grid-column:1/-1}
+.mapas .larga .quadro{aspect-ratio:auto}
+.mapas figcaption{margin-top:.9rem}
+.mapas figcaption p{margin-top:.3rem}
+
 /* build */
 .construir{display:grid;grid-template-columns:7fr 5fr;gap:clamp(2rem,6vw,6rem);margin-top:3rem}
 .construir ol{list-style:none;padding:0;margin:0;counter-reset:c}
@@ -124,6 +165,11 @@ footer .dentro{display:flex;flex-wrap:wrap;gap:1.5rem 3rem;align-items:center}
 footer img{width:9rem}
 
 @media(max-width:860px){
+.barras li{grid-template-columns:1fr 3.2rem 6.5rem}
+.barras li>span:first-child{grid-column:1/-1}
+.barras .topo-barras span:first-child{display:none}
+.mapas{grid-template-columns:1fr}
+.fora,.folhas{grid-template-columns:1fr}
 .palco,.duas,.cabeca,.construir,.escala,.filmes{grid-template-columns:1fr}
 .cabeca{align-items:start}
 .passos{grid-template-columns:1fr 1fr}
@@ -172,6 +218,15 @@ footer img{width:9rem}
 <li><h3>O dedo empurra</h3><p>A 10 graus do fim, as pernas já vão a meio da abertura.</p></li>
 <li><h3>Aba na horizontal</h3><p>As pernas estão abertas e o dedo fica atrás da alavanca.</p></li></ol></figcaption></figure>
 </div></section>
+<section class="faixa branca"><div class="dentro">
+<div class="cabeca"><h2>Num relvado, ao sol</h2><div class="corrido"><p>Para ver o ABRA no sítio para onde foi pensado, o modelo foi colocado numa fotografia de um parque. A luz é a que foi medida nesse mesmo local, por isso as sombras caem como cairiam ali.</p>
+<p>O banco destas imagens é o modelo digital. A fotografia é real; o banco ainda não.</p></div></div>
+<div class="fora">
+<figure><img src="docs/renders/scene_open.jpg" width="1800" height="1200" loading="lazy" alt="O banco aberto sobre a relva de um parque, com a sombra projetada pelo sol."></figure>
+<figure><img src="docs/renders/scene_park.jpg" width="1600" height="2000" loading="lazy" alt="Vista larga de um parque no outono: um banco aberto e outro fechado, pousado na relva."></figure>
+</div>
+<p class="credito">Fotografia e luz do local: «Autumn Park», de Sergej Majboroda, Poly Haven, licença CC0.</p>
+</div></section>
 <section class="faixa"><div class="dentro escala">
 <div class="corrido"><h2>À escala de uma pessoa</h2>
 <p>O assento fica a 440 mm do chão, a altura de uma cadeira comum. Fechado, o ABRA leva-se numa mão, pelas pegas.</p>
@@ -199,7 +254,24 @@ footer img{width:9rem}
 <p>As pernas são cortadas de varão redondo de madeira com 30 mm de diâmetro. As quatro têm o mesmo comprimento.</p>
 <dl class="factos"><div><dt>Aberto</dt><dd>320 × 245 × 440 mm</dd></div><div><dt>Fechado</dt><dd>597 × 245 × 71 mm</dd></div><div><dt>Altura do assento</dt><dd>440 mm</dd></div><div><dt>Pernas</dt><dd>4 × 399 mm</dd></div><div><dt>Pés no chão</dt><dd>238 × 110 mm, em paralelogramo</dd></div><div><dt>Madeira necessária</dt><dd>1,6 m de varão Ø30 mm</dd></div></dl></div>
 </div></section>
+<section class="faixa simulacao"><div class="dentro">
+<div class="cabeca"><h2>O que diz a simulação</h2>
+<div class="corrido"><p>Antes de imprimir, as três peças que levam carga foram calculadas por elementos finitos: uma aba, a lombada e um suporte das pernas. Cada cálculo aplica o peso de uma pessoa de 100 kg num sítio diferente do banco.</p>
+<p>O gráfico mostra quanto da resistência assumida para o PETG é usado em cada caso; os 100 % seriam o limite. A última coluna indica o peso com que esse limite seria atingido, sem qualquer fator de segurança.</p></div></div>
+<ol class="barras" aria-label="Parte da resistência assumida que cada caso de carga usa com uma pessoa de 100 kg"><li class="topo-barras"><span>Caso de carga</span><span></span><span>Usado</span><span>Limite</span></li><li title="Metade do peso no bordo exterior de uma aba: 79 %, ≈ 125 kg"><span>Metade do peso no bordo exterior de uma aba</span><span class="pista"><i style="width:79%"></i></span><b>79 %</b><em>≈ 125 kg</em></li><li title="Todo o peso nas abas, visto na lombada: 64 %, ≈ 155 kg"><span>Todo o peso nas abas, visto na lombada</span><span class="pista"><i style="width:64%"></i></span><b>64 %</b><em>≈ 155 kg</em></li><li title="Metade do peso na concavidade de uma aba: 38 %, ≈ 260 kg"><span>Metade do peso na concavidade de uma aba</span><span class="pista"><i style="width:38%"></i></span><b>38 %</b><em>≈ 260 kg</em></li><li title="Metade do peso numa só perna: 17 %, ≈ 575 kg"><span>Metade do peso numa só perna</span><span class="pista"><i style="width:17%"></i></span><b>17 %</b><em>≈ 575 kg</em></li><li title="Cada pé empurrado com 100 N para a frente: 15 %, ≈ 670 N"><span>Cada pé empurrado com 100 N para a frente</span><span class="pista"><i style="width:15%"></i></span><b>15 %</b><em>≈ 670 N</em></li><li title="Um quarto do peso em cada perna: 10 %, ≈ 1000 kg"><span>Um quarto do peso em cada perna</span><span class="pista"><i style="width:10%"></i></span><b>10 %</b><em>≈ 1000 kg</em></li></ol>
+<div class="escala-cor"><p>Cor dos mapas: parte da resistência assumida</p><div class="faixa-cor"></div><div class="marcas" aria-hidden="true"><span style="left:0">0</span><span style="left:50%">25 %</span><span style="left:70.7%">50 %</span><span style="left:100%">100 %</span></div></div>
+<div class="mapas"><figure><div class="quadro"><img src="docs/fem/wing_2.png" width="1308" height="984" loading="lazy" alt="Mapa de esforço de uma aba vista de cima e de baixo, com o peso no bordo exterior: as zonas mais escuras ficam junto à dobradiça e à volta da pega."></div><figcaption><h3>Aba, peso no bordo exterior</h3><p>É o caso mais exigente. A aba trabalha em consola: o esforço concentra-se junto à dobradiça e à volta da pega, e o bordo desce cerca de 14 mm.</p></figcaption></figure><figure><div class="quadro"><img src="docs/fem/wing_1.png" width="1308" height="984" loading="lazy" alt="Mapa de esforço de uma aba vista de cima e de baixo, com o peso na concavidade: quase toda a aba fica em tons claros."></div><figcaption><h3>Aba, peso na concavidade</h3><p>Sentado no sítio previsto, o peso fica mais perto da lombada. O esforço baixa para menos de metade e o bordo desce cerca de 3 mm.</p></figcaption></figure><figure class="larga"><div class="quadro"><img src="docs/fem/trestle_2.png" width="1968" height="354" loading="lazy" alt="Mapa de esforço de um suporte das pernas visto por fora e por dentro: tons claros, com uma zona mais marcada junto ao encaixe de trás."></div><figcaption><h3>Suporte das pernas, peso numa só perna</h3><p>Visto por fora e por dentro. Mesmo com metade do peso numa única perna, o suporte fica muito abaixo do limite; o esforço aparece à volta do encaixe carregado.</p></figcaption></figure><figure class="larga"><div class="quadro"><img src="docs/fem/chassis_1.png" width="2040" height="270" loading="lazy" alt="Mapa de esforço da lombada vista de cima e de lado: as zonas mais escuras são os troços dos pinos das abas."></div><figcaption><h3>Lombada, peso nas duas abas</h3><p>Vista de cima e de lado. Cada aba puxa o seu pino para fora e empurra a saia para dentro; o esforço concentra-se nos troços de pino entre os anéis das dobradiças.</p></figcaption></figure></div>
+<div class="aviso"><h3>Como ler estes valores</h3><p>É um cálculo, não um ensaio. Considera peças maciças de material uniforme, com resistências de catálogo: 40 MPa no plano das camadas, 20 MPa em tração entre camadas e 15 MPa em corte entre camadas. A ligação entre camadas de uma peça impressa pode ficar abaixo disto. Os valores deixam de fora os picos junto aos apoios, e nem as dobradiças em movimento nem a estabilidade do banco entram no cálculo. Nada disto foi ainda confirmado numa peça impressa.</p></div>
+</div></section>
 <section class="faixa branca"><div class="dentro">
+<div class="cabeca"><h2>Desenho técnico</h2><div class="corrido"><p>Quatro folhas A3 tiradas diretamente do modelo: o conjunto aberto com as cotas principais, o banco fechado e a posição de impressão, os cortes pela lombada com as três dobradiças, e a lista de peças com o corte das pernas.</p>
+<a class="botao" href="docs/drawing/abra-desenho-tecnico.pdf"><svg viewBox="0 0 16 16" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 2v9M4 7l4 4 4-4M2 14h12"/></svg>Descarregar o PDF</a></div></div>
+<div class="folhas">
+<a href="docs/drawing/abra-desenho-tecnico.pdf"><img src="docs/drawing/abra-desenho-tecnico-1.jpg" width="992" height="702" loading="lazy" alt="Folha 1 do desenho técnico: vistas de frente, lateral e de cima do banco aberto, com cotas."></a>
+<a href="docs/drawing/abra-desenho-tecnico.pdf"><img src="docs/drawing/abra-desenho-tecnico-3.jpg" width="992" height="702" loading="lazy" alt="Folha 3 do desenho técnico: cortes pela lombada, aberto e fechado, e pormenor das dobradiças."></a>
+</div>
+</div></section>
+<section class="faixa"><div class="dentro">
 <div class="cabeca"><h2>Construir o primeiro ABRA</h2>
 <div class="corrido"><p>O modelo foi desenvolvido em OpenSCAD e permite ajustar medidas e folgas. A preparação do primeiro protótipo começa por uma pequena impressão de teste, para acertar as articulações antes de avançar para o conjunto completo.</p></div></div>
 <div class="construir">

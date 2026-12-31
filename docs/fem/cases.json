@@ -1,0 +1,79 @@
+{
+ "ramp": [
+  [
+   0.0,
+   "#e9e7e2"
+  ],
+  [
+   0.25,
+   "#ffd2b5"
+  ],
+  [
+   0.45,
+   "#ff9a63"
+  ],
+  [
+   0.65,
+   "#ff5a1f"
+  ],
+  [
+   0.85,
+   "#b83200"
+  ],
+  [
+   1.0,
+   "#5c1500"
+  ]
+ ],
+ "over": "#1c0700",
+ "cases": [
+  {
+   "file": "wing_1.png",
+   "body": "wing",
+   "case": "half the user on the scoop",
+   "width": 1308,
+   "height": 984,
+   "peak": 38
+  },
+  {
+   "file": "wing_2.png",
+   "body": "wing",
+   "case": "half the user on the outer rim",
+   "width": 1308,
+   "height": 984,
+   "peak": 79
+  },
+  {
+   "file": "chassis_1.png",
+   "body": "chassis",
+   "case": "the user on both wings",
+   "width": 2040,
+   "height": 270,
+   "peak": 64
+  },
+  {
+   "file": "trestle_1.png",
+   "body": "trestle",
+   "case": "a quarter of the user on each leg",
+   "width": 1968,
+   "height": 354,
+   "peak": 11
+  },
+  {
+   "file": "trestle_2.png",
+   "body": "trestle",
+   "case": "all of this side's load on the rear leg, half the user",
+   "width": 1968,
+   "height": 354,
+   "peak": 21
+  },
+  {
+   "file": "trestle_3.png",
+   "body": "trestle",
+   "case": "100 N fore-aft at each foot",
+   "width": 1968,
+   "height": 354,
+   "peak": 16
+  }
+ ]
+}

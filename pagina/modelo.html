@@ -106,6 +106,47 @@ code{font-size:.95em}
 .aviso{border-left:.4rem solid var(--madeira);padding:.2rem 0 .2rem 1.3rem;margin-top:2rem}
 .aviso p{margin-top:.4rem;max-width:70ch}
 
+/* outdoors */
+.fora{display:grid;grid-template-columns:3fr 2fr;gap:clamp(1rem,2.5vw,2rem);margin-top:clamp(2rem,4vw,3.5rem);align-items:stretch}
+.fora figure{min-width:0;border-radius:.5rem;overflow:hidden}
+.fora img{width:100%;height:100%;object-fit:cover}
+.credito{margin-top:1rem;font-size:.95rem;max-width:70ch}
+
+/* drawing */
+.folhas{display:grid;grid-template-columns:1fr 1fr;gap:clamp(1rem,2.5vw,2rem);margin-top:clamp(2rem,4vw,3.5rem)}
+.folhas a{display:block;border:1px solid var(--linha);border-radius:.3rem;overflow:hidden;background:#fff}
+.folhas a:hover{border-color:var(--laranja-tinta)}
+.botao{display:inline-flex;align-items:center;gap:.6em;margin-top:1.6rem;padding:.8em 1.3em;border-radius:.4rem 2rem 2rem .4rem;background:var(--grafite);color:#fff;font-weight:600;text-decoration:none}
+.botao:hover{background:var(--laranja-tinta)}
+
+/* simulation */
+.barras{list-style:none;padding:0;margin-top:2.5rem;--pista:#1c232614}
+.barras li{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr) 3.2rem 6.5rem;gap:.2rem 1rem;align-items:center;padding:.7rem 0;border-top:1px solid var(--linha)}
+.barras li:last-child{border-bottom:1px solid var(--linha)}
+.barras .pista{height:1rem;background:var(--pista);border-radius:0 4px 4px 0;border-right:2px solid var(--grafite)}
+.barras .pista i{display:block;height:100%;background:var(--laranja);border-radius:0 4px 4px 0}
+.barras li:hover .pista i{background:var(--laranja-tinta)}
+.barras b{font-weight:700;text-align:right;font-variant-numeric:tabular-nums}
+.barras em{font-style:normal;text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
+.barras .topo-barras{border-top:0;font-weight:600;padding-bottom:.4rem}
+.barras .topo-barras span:nth-child(2){text-align:right}
+.barras .topo-barras span:nth-child(n+3){text-align:right}
+.escala-cor{margin-top:clamp(2.5rem,5vw,4rem);max-width:34rem}
+.escala-cor .faixa-cor{height:.9rem;border-radius:4px;background:linear-gradient(to right,#e9e7e2,#ffd2b5 25%,#ff9a63 45%,#ff5a1f 65%,#b83200 85%,#5c1500)}
+.escala-cor .marcas{position:relative;height:1.6rem;font-size:.9rem;font-variant-numeric:tabular-nums}
+.escala-cor .marcas span{position:absolute;top:.25rem;transform:translateX(-50%);white-space:nowrap}
+.escala-cor .marcas span:first-child{transform:none}
+.escala-cor .marcas span:last-child{transform:translateX(-100%)}
+.escala-cor p{font-weight:600;margin-bottom:.5rem}
+.mapas{display:grid;grid-template-columns:1fr 1fr;gap:clamp(2rem,4vw,3.5rem) clamp(1.5rem,3vw,3rem);margin-top:2rem}
+.mapas figure{min-width:0}
+.mapas .quadro{background:var(--branco);border-radius:.5rem;padding:clamp(1rem,2.5vw,2rem);display:grid;place-items:center;aspect-ratio:4/3}
+.mapas img{max-height:100%;width:auto;max-width:100%;object-fit:contain}
+.mapas .larga{grid-column:1/-1}
+.mapas .larga .quadro{aspect-ratio:auto}
+.mapas figcaption{margin-top:.9rem}
+.mapas figcaption p{margin-top:.3rem}
+
 /* build */
 .construir{display:grid;grid-template-columns:7fr 5fr;gap:clamp(2rem,6vw,6rem);margin-top:3rem}
 .construir ol{list-style:none;padding:0;margin:0;counter-reset:c}
@@ -124,6 +165,11 @@ footer .dentro{display:flex;flex-wrap:wrap;gap:1.5rem 3rem;align-items:center}
 footer img{width:9rem}
 
 @media(max-width:860px){
+.barras li{grid-template-columns:1fr 3.2rem 6.5rem}
+.barras li>span:first-child{grid-column:1/-1}
+.barras .topo-barras span:first-child{display:none}
+.mapas{grid-template-columns:1fr}
+.fora,.folhas{grid-template-columns:1fr}
 .palco,.duas,.cabeca,.construir,.escala,.filmes{grid-template-columns:1fr}
 .cabeca{align-items:start}
 .passos{grid-template-columns:1fr 1fr}
@@ -165,6 +211,14 @@ footer img{width:9rem}
 <figure class="tira"><img src="docs/renders/mechanism_coupling.png" width="3600" height="900" loading="lazy" alt="{{mecanismo.alt}}">
 <figcaption><ol class="momentos">{{passos_mecanismo}}</ol></figcaption></figure>
 </div></section>
+<section class="faixa branca"><div class="dentro">
+<div class="cabeca"><h2>{{fora.titulo}}</h2><div class="corrido">{{fora.p}}</div></div>
+<div class="fora">
+<figure><img src="docs/renders/scene_open.jpg" width="1800" height="1200" loading="lazy" alt="{{fora.alt_perto}}"></figure>
+<figure><img src="docs/renders/scene_park.jpg" width="1600" height="2000" loading="lazy" alt="{{fora.alt_parque}}"></figure>
+</div>
+<p class="credito">{{fora.credito}}</p>
+</div></section>
 <section class="faixa"><div class="dentro escala">
 <div class="corrido"><h2>{{escala.titulo}}</h2>
 {{escala.p}}</div>
@@ -188,7 +242,23 @@ footer img{width:9rem}
 {{medidas.p}}
 <dl class="factos">{{factos_medidas}}</dl></div>
 </div></section>
+<section class="faixa simulacao"><div class="dentro">
+<div class="cabeca"><h2>{{simulacao.titulo}}</h2>
+<div class="corrido">{{simulacao.p}}</div></div>
+<ol class="barras" aria-label="{{simulacao.grafico.alt}}">{{barras_simulacao}}</ol>
+<div class="escala-cor"><p>{{simulacao.escala}}</p><div class="faixa-cor"></div><div class="marcas" aria-hidden="true"><span style="left:0">0</span><span style="left:50%">25 %</span><span style="left:70.7%">50 %</span><span style="left:100%">100 %</span></div></div>
+<div class="mapas">{{mapas_simulacao}}</div>
+<div class="aviso"><h3>{{simulacao.aviso.titulo}}</h3><p>{{simulacao.aviso.texto}}</p></div>
+</div></section>
 <section class="faixa branca"><div class="dentro">
+<div class="cabeca"><h2>{{desenho.titulo}}</h2><div class="corrido">{{desenho.p}}
+<a class="botao" href="docs/drawing/{{desenho.ficheiro}}.pdf"><svg viewBox="0 0 16 16" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 2v9M4 7l4 4 4-4M2 14h12"/></svg>{{desenho.descarregar}}</a></div></div>
+<div class="folhas">
+<a href="docs/drawing/{{desenho.ficheiro}}.pdf"><img src="docs/drawing/{{desenho.ficheiro}}-1.jpg" width="992" height="702" loading="lazy" alt="{{desenho.alt_1}}"></a>
+<a href="docs/drawing/{{desenho.ficheiro}}.pdf"><img src="docs/drawing/{{desenho.ficheiro}}-3.jpg" width="992" height="702" loading="lazy" alt="{{desenho.alt_3}}"></a>
+</div>
+</div></section>
+<section class="faixa"><div class="dentro">
 <div class="cabeca"><h2>{{construir.titulo}}</h2>
 <div class="corrido"><p>{{construir.introducao}}</p></div></div>
 <div class="construir">

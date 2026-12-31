@@ -242,6 +242,16 @@ def report(name, mesh, labels):
                  tau_at=[round(float(v), 1) for v in mesh.centre[kt]],
                  disp_max=float(d[kd]), disp_at=[round(float(v), 1) for v in mesh.xyz[kd]])
         out.append(r)
+    # fields for scripts/fem_plots.py: per case, each voxel's stress as a share of
+    # the assumed strength it comes closest to, at USER_KG (or at the stated force)
+    util = [np.maximum.reduce([
+        np.sqrt(0.5 * ((s[:, 0]-s[:, 1])**2 + (s[:, 1]-s[:, 2])**2 + (s[:, 2]-s[:, 0])**2)
+                + 3 * (s[:, 3]**2 + s[:, 4]**2 + s[:, 5]**2)) / S_PLANE,
+        np.maximum(s[:, 1], 0) / S_ACROSS,
+        np.sqrt(s[:, 3]**2 + s[:, 5]**2) / S_SHEAR]) for s in S]
+    np.savez_compressed(os.path.join(OUT, name + "_fields.npz"), vox=mesh.vox, lo=mesh.lo,
+                        h=mesh.h, shape=mesh.grid.shape, util=np.array(util, np.float32),
+                        cases=np.array(labels))
     return out
 
 
@@ -371,8 +381,10 @@ def main():
                           S_SHEAR / max(r["tau_p999"], 1e-9))
                 r["user_kg_at_limit"] = USER_KG * lim
                 print(f"    reaches an assumed strength at about {USER_KG * lim:.0f} kg")
-    json.dump(dict(voxel=H, E=E_MPA, nu=NU, user_kg=USER_KG, results=results),
+    json.dump(dict(voxel=H, E=E_MPA, nu=NU, user_kg=USER_KG, results=results,
+                   strengths=dict(plane=S_PLANE, across=S_ACROSS, shear=S_SHEAR)),
               open(os.path.join(OUT, "results.json"), "w"), indent=1)
+    print("stress maps: python3 scripts/fem_plots.py")
 
 
 if __name__ == "__main__":

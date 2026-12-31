@@ -83,6 +83,16 @@
       ]
     ]
   },
+  "fora": {
+    "titulo": "Num relvado, ao sol",
+    "paragrafos": [
+      "Para ver o ABRA no sítio para onde foi pensado, o modelo foi colocado numa fotografia de um parque. A luz é a que foi medida nesse mesmo local, por isso as sombras caem como cairiam ali.",
+      "O banco destas imagens é o modelo digital. A fotografia é real; o banco ainda não."
+    ],
+    "alt_perto": "O banco aberto sobre a relva de um parque, com a sombra projetada pelo sol.",
+    "alt_parque": "Vista larga de um parque no outono: um banco aberto e outro fechado, pousado na relva.",
+    "credito": "Fotografia e luz do local: «Autumn Park», de Sergej Majboroda, Poly Haven, licença CC0."
+  },
   "escala": {
     "titulo": "À escala de uma pessoa",
     "paragrafos": [
@@ -169,6 +179,105 @@
       ]
     ],
     "alt": "O banco fechado: as duas abas juntas em cima, com a pega, e as quatro pernas paralelas numa só fila por baixo."
+  },
+  "simulacao": {
+    "titulo": "O que diz a simulação",
+    "paragrafos": [
+      "Antes de imprimir, as três peças que levam carga foram calculadas por elementos finitos: uma aba, a lombada e um suporte das pernas. Cada cálculo aplica o peso de uma pessoa de 100 kg num sítio diferente do banco.",
+      "O gráfico mostra quanto da resistência assumida para o PETG é usado em cada caso; os 100 % seriam o limite. A última coluna indica o peso com que esse limite seria atingido, sem qualquer fator de segurança."
+    ],
+    "grafico": {
+      "alt": "Parte da resistência assumida que cada caso de carga usa com uma pessoa de 100 kg",
+      "colunas": [
+        "Caso de carga",
+        "",
+        "Usado",
+        "Limite"
+      ],
+      "linhas": [
+        [
+          "Metade do peso no bordo exterior de uma aba",
+          79,
+          "≈ 125 kg"
+        ],
+        [
+          "Todo o peso nas abas, visto na lombada",
+          64,
+          "≈ 155 kg"
+        ],
+        [
+          "Metade do peso na concavidade de uma aba",
+          38,
+          "≈ 260 kg"
+        ],
+        [
+          "Metade do peso numa só perna",
+          17,
+          "≈ 575 kg"
+        ],
+        [
+          "Cada pé empurrado com 100 N para a frente",
+          15,
+          "≈ 670 N"
+        ],
+        [
+          "Um quarto do peso em cada perna",
+          10,
+          "≈ 1000 kg"
+        ]
+      ]
+    },
+    "escala": "Cor dos mapas: parte da resistência assumida",
+    "mapas": [
+      {
+        "ficheiro": "wing_2.png",
+        "largura": 1308,
+        "altura": 984,
+        "titulo": "Aba, peso no bordo exterior",
+        "texto": "É o caso mais exigente. A aba trabalha em consola: o esforço concentra-se junto à dobradiça e à volta da pega, e o bordo desce cerca de 14 mm.",
+        "alt": "Mapa de esforço de uma aba vista de cima e de baixo, com o peso no bordo exterior: as zonas mais escuras ficam junto à dobradiça e à volta da pega."
+      },
+      {
+        "ficheiro": "wing_1.png",
+        "largura": 1308,
+        "altura": 984,
+        "titulo": "Aba, peso na concavidade",
+        "texto": "Sentado no sítio previsto, o peso fica mais perto da lombada. O esforço baixa para menos de metade e o bordo desce cerca de 3 mm.",
+        "alt": "Mapa de esforço de uma aba vista de cima e de baixo, com o peso na concavidade: quase toda a aba fica em tons claros."
+      },
+      {
+        "ficheiro": "trestle_2.png",
+        "largura": 1968,
+        "altura": 354,
+        "titulo": "Suporte das pernas, peso numa só perna",
+        "texto": "Visto por fora e por dentro. Mesmo com metade do peso numa única perna, o suporte fica muito abaixo do limite; o esforço aparece à volta do encaixe carregado.",
+        "alt": "Mapa de esforço de um suporte das pernas visto por fora e por dentro: tons claros, com uma zona mais marcada junto ao encaixe de trás.",
+        "larga": true
+      },
+      {
+        "ficheiro": "chassis_1.png",
+        "largura": 2040,
+        "altura": 270,
+        "titulo": "Lombada, peso nas duas abas",
+        "texto": "Vista de cima e de lado. Cada aba puxa o seu pino para fora e empurra a saia para dentro; o esforço concentra-se nos troços de pino entre os anéis das dobradiças.",
+        "alt": "Mapa de esforço da lombada vista de cima e de lado: as zonas mais escuras são os troços dos pinos das abas.",
+        "larga": true
+      }
+    ],
+    "aviso": {
+      "titulo": "Como ler estes valores",
+      "texto": "É um cálculo, não um ensaio. Considera peças maciças de material uniforme, com resistências de catálogo: 40 MPa no plano das camadas, 20 MPa em tração entre camadas e 15 MPa em corte entre camadas. A ligação entre camadas de uma peça impressa pode ficar abaixo disto. Os valores deixam de fora os picos junto aos apoios, e nem as dobradiças em movimento nem a estabilidade do banco entram no cálculo. Nada disto foi ainda confirmado numa peça impressa."
+    }
+  },
+  "desenho": {
+    "titulo": "Desenho técnico",
+    "paragrafos": [
+      "Quatro folhas A3 tiradas diretamente do modelo: o conjunto aberto com as cotas principais, o banco fechado e a posição de impressão, os cortes pela lombada com as três dobradiças, e a lista de peças com o corte das pernas."
+    ],
+    "descarregar": "Descarregar o PDF",
+    "ficheiro": "abra-desenho-tecnico",
+    "alt_1": "Folha 1 do desenho técnico: vistas de frente, lateral e de cima do banco aberto, com cotas.",
+    "alt_3": "Folha 3 do desenho técnico: cortes pela lombada, aberto e fechado, e pormenor das dobradiças."
   },
   "construir": {
     "titulo": "Construir o primeiro ABRA",
