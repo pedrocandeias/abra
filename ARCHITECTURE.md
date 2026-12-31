@@ -89,7 +89,7 @@ spine when closed, instead of covering the legs.
 | C (chassis) | 1 | Fixed spine, 32 mm wide at the seat, full seat depth. A top bar flush with the seat, a fold groove 9 × 9 mm each side, and two skirts hanging 34 mm below the seat top, with a flange out to X = ±32 along 236 mm. The channel between the skirts is solid down to the pin axis. Owns all three pins. |
 | W1, W2 (wings) | 2 | Seat halves, each most of half the D: 144 mm wide. Wedge section, 14 mm at the root tapering to 10 mm at the tip, with a saddle scoop cut into the top. A stop rib 14.5 mm deep runs under the root, down to just above the flange, and a hand slot goes through each wing. At the bed end the rib carries the coupling finger. |
 | T1, T2 (trestles) | 2 | Leg carriers, 236 mm long, on two knuckles each. A shoulder and root block at the top, a plate hanging from the shoulder, and two socket bosses that reach from the plate across the centre plane, under the pin. T1 has the first and third socket of the row, T2 the second and fourth, so the sockets are not mirrored; the shoulder and plate are. The plate is a D, straight at the front and rounded at the rear, and each boss is joined to it by a 45° wedge on both sides. |
-| Legs | 4 | Ø30 wood rod, all 395 mm. Not printed. |
+| Legs | 4 | Ø30 wood rod, all 399 mm. Not printed. |
 | Feet | 4 | Identical push-fit caps on the leg ends, printed separately. |
 
 The five printed bodies are one print, linked by three captive pins.
@@ -232,16 +232,16 @@ and 15 MPa in shear between layers. None of that has been measured. Figures are
 the 99.9 % stress level, which leaves out the peaks at support edges.
 
 Run of 2026-12-31, 100 kg user, four legs in one row, Ø10 wing pins, C-shaped hand
-slots:
+slots, sockets 45 mm deep:
 
 | Case | In plane | Across layers | Between layers | Deflection | Reaches a limit at |
 |------|---------:|--------------:|---------------:|-----------:|-------------------:|
 | Chassis, the user on both wings (wing pins and skirts loaded, flanges held) | 17.0 MPa | 12.7 | 4.3 | 1.0 mm | ≈ 155 kg |
 | Wing, half the user on the scoop | 15.3 | 4.2 | 2.7 | 3.1 mm | ≈ 260 kg |
 | Wing, half the user on the outer rim | 31.4 | 10.7 | 7.5 | 14.1 mm | ≈ 125 kg |
-| Trestle, a quarter of the user on each leg | 4.0 | 1.8 | 1.1 | 0.3 mm | ≈ 1000 kg |
-| Trestle, half the user on its rear leg alone | 6.8 | 3.7 | 2.0 | 0.6 mm | ≈ 540 kg |
-| Trestle, 100 N fore–aft at each foot | 3.4 | 2.2 | 1.7 | 0.2 mm | ≈ 880 N |
+| Trestle, a quarter of the user on each leg | 4.0 | 2.0 | 1.4 | 0.3 mm | ≈ 1000 kg |
+| Trestle, half the user on its rear leg alone | 7.0 | 3.4 | 2.5 | 0.5 mm | ≈ 575 kg |
+| Trestle, 100 N fore–aft at each foot | 4.6 | 3.0 | 2.2 | 0.2 mm | ≈ 670 N |
 
 Reading: the wing governs when the user sits on its outer rim, at about 125 kg
 with no safety factor, and the wing pins follow at about 155 kg. An earlier run
@@ -343,7 +343,7 @@ Values are in `cad/params.scad`; this table repeats the ones that define the pro
 | `leg_d` | 30 | Round rod, nominal; measure the real diameter |
 | `leg_splay` | 16° | Trestle angle when open |
 | `leg_cant` | 0° | The legs are square to the spine, so they fold parallel |
-| `leg_len` | 395 | Derived from `seat_h` and the foot; 4 legs = 1.6 m of the 2.4 m stock |
+| `leg_len` | 399 | Derived from `seat_h` and the foot; 4 legs = 1.6 m of the 2.4 m stock |
 | `leg_y` | 24, 79, 134, 189 | Socket Y positions: T1, T2, T1, T2 |
 | Feet on ground | ≈ 238 wide × 110 deep, skewed 55 | Parallelogram of foot centres, all inside the seat's depth. |
 | **Open size** | 320 × 245 × 440 | Measured, with feet. |
@@ -376,15 +376,15 @@ small gaps more readily than PLA).
   continuous extrusion, so no body begins in mid-air.
 - Wings at 70° (20° short of fully folded), trestles swung out 6°, so every hinge is
   mid-travel and all three hinge lines are reachable from outside.
-- Measured envelope: 130 × 243 × 245 mm.
+- Measured envelope: 130 × 228 × 245 mm.
   **Required build volume: 140 × 253 × 250 mm or more**, with 5 mm margin.
 - Reference printer: Bambu Lab A1, 256 × 256 × 256 mm, 0.8 mm hotend, PETG. It fits
   with 6 mm to spare in one bed direction and in height. It does not fit a
   220 × 220 bed.
-- The A1 moves the bed in Y. Orient the print so its 243 mm direction lies along the
+- The A1 moves the bed in Y. Orient the print so its 228 mm direction lies along the
   bed's travel, which is the stiff direction of the standing part.
 - Leg sockets print as near-horizontal bores with a flat-topped teardrop roof. The
-  four roofs are the only bridges in the print: 12.7 mm wide, about 3000 mm² in
+  four roofs are the only bridges in the print: 12.7 mm wide, about 2400 mm² in
   total. Each boss is filled in at 45° down to its plate. The first boss starts
   near the bed; the others are higher up. The wedge above each boss narrows as
   it rises, so it needs nothing under it. The screw holes are teardrops, so their roofs need no support.
@@ -392,7 +392,7 @@ small gaps more readily than PLA).
   is cut away around them and closes over them as a tent, at 45° or steeper.
 - `scripts/check.py` confirms from the exported mesh that the print is exactly five
   separate bodies, all standing on the bed, with no other surface past 45°.
-- Solid volume is about 1510 cm³ (1.9 kg of PETG if printed solid). The real mass
+- Solid volume is about 1385 cm³ (1.8 kg of PETG if printed solid). The real mass
   depends on walls and infill and has to come from the slicer.
 - Files: `cad/print/bench_print.scad` (the stool), `cad/print/coupon_hinge.scad`
   (the bottom 80 mm of the spine with all three hinges, 82 × 98 × 80 mm) and
@@ -407,7 +407,10 @@ small gaps more readily than PLA).
 
 - Stock is a round wooden rod, Ø30 × 2400 mm (confirmed). The nominal 30 mm still
   has to be measured with calipers before the socket coupon is printed.
-- Socket depth 56 mm, diameter `leg_d + 2 × socket_clear`.
+- Socket depth 45 mm (1.5 rod diameters; it was 56), and the socket tops sit
+  23 mm below the trestle pin (27 before), which is as close as the two trestles
+  allow without touching. Together that makes the leg carriers 15 mm lower.
+  Sockets are diameter `leg_d + 2 × socket_clear`.
 - Retention: one 4 mm wood screw through a 4.5 mm hole in the trestle plate, crosswise into the leg at mid socket depth. Removable, so a leg can be replaced.
 - Leg ends are cut square. The feet provide the angle.
 

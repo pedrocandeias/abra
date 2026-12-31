@@ -93,9 +93,9 @@ leg_d      = 30;        // wood rod, nominal; measure the real one
 leg_off    = 0;         // leg axis offset from X = 0 when closed: on the centre plane
 leg_y      = [24, 79, 134, 189];   // socket Y of the four legs, front to back
 boss_wall  = 4 * ew;
-boss_top   = 27;        // boss top below A0
+boss_top   = 23;        // boss top below A0
 socket_floor = 4;
-socket_depth = 56;
+socket_depth = 45;
 plate_out  = 25.5;      // trestle plate outer face, X, when closed
 plate_t    = 4 * ew;
 shoulder_t = 9;
