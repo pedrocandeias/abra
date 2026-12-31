@@ -29,6 +29,7 @@ python3 scripts/render_mech.py [--draft] [--test]            # section views of 
 python3 scripts/fem.py                                      # FEM estimate, ~2 min, out/fem/
 python3 scripts/fem_plots.py                                # stress maps of that run, docs/fem/
 python3 scripts/drawing.py [--keep]                         # technical drawing, 4 A3 sheets, docs/drawing/*.pdf
+python3 scripts/get_human_assets.py && blender -b -P scripts/make_human.py   # once: the human figure of the person stills (MakeHuman, CC0), out/assets/
 python3 scripts/get_scene_assets.py                         # once: the photo and HDRI for the next one, into out/assets/
 python3 scripts/render_scene.py [--draft]                   # the stool in a real photograph, docs/renders/scene_*.jpg
 python3 pagina/gerar.py                                     # project page: index.html, en.html

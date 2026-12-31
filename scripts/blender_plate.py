@@ -53,8 +53,12 @@ def plate(shot):
             low = min((o.matrix_world @ Vector(c)).z for o in obs for c in o.bound_box)
             for o in obs:
                 o.location.z += floor - low
-    if shot.get("human") and "human" in globals():
-        human(shot["human"], shot.get("human_at", (0, 0, 0)))
+    if shot.get("human"):   # the figure sits on the first stool and turns with it
+        col = human(shot["human"], (0, 0, 0))
+        if col:
+            m = Matrix.Rotation(math.radians(shot["items"][0].get("turn", 0)), 4, "Z")
+            for o in col.objects:
+                o.matrix_world = m @ o.matrix_world
 
     bpy.ops.mesh.primitive_plane_add(size=60, location=(0, 0, floor))
     bpy.context.object.is_shadow_catcher = True

@@ -87,17 +87,17 @@
     "titulo": "On a lawn, in the sun",
     "paragrafos": [
       "To see ABRA where it is meant to be used, the model was placed in a photograph of a park. The light is the light measured at that same spot, so the shadows fall as they would there.",
-      "The stool in these images is the digital model. The photograph is real; the stool is not yet."
+      "The stool and the figure in these images are digital models. The photograph is real; the stool is not yet."
     ],
     "alt_perto": "The open stool on the grass of a park, with the shadow cast by the sun.",
-    "alt_parque": "Wide view of a park in autumn: one stool open and another folded, lying on the grass.",
+    "alt_parque": "Wide view of a park in autumn: a figure sitting on the stool and another stool folded, lying on the grass.",
     "credito": "Photograph and light of the place: “Autumn Park” by Sergej Majboroda, Poly Haven, CC0 licence."
   },
   "escala": {
     "titulo": "At the scale of a person",
     "paragrafos": [
       "The seat is 440 mm off the ground, the height of an ordinary chair. Closed, ABRA is carried in one hand, by its hand slots.",
-      "The figure is a 1.75 m mannequin, included in the images only to give the scale."
+      "The figure is a 3D model of a 1.75 m person, included in the images only to give the scale."
     ],
     "sentado": "Open",
     "transporte": "Closed",

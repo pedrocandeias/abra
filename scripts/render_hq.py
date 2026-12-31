@@ -5,8 +5,9 @@
 
 Each pose is exported from the one model as three STL files (printed part, legs,
 feet), rendered with Cycles on a transparent film, and laid over the page background.
-The human figure is a plain mannequin built in scripts/blender_scene.py; it is there
-for scale and is not part of the design."""
+The human figure is the one built by scripts/make_human.py (after
+scripts/get_human_assets.py), or a plain mannequin when that has not been run; it
+is there for scale and is not part of the design."""
 import json, os, re, shutil, subprocess, sys
 from PIL import Image
 

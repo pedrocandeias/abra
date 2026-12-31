@@ -25,11 +25,12 @@ def shots():
     return [
         # close: the open stool on the lawn
         dict(base, name="scene_open", res=[1800, 1200], subject=[0, 0.12, 0], dist=3.6,
-             crop=[0.5, 0.855, 0.29], items=[{"files": op, "turn": 150}]),
-        # wide: the park, one stool open and one folded on the grass
-        dict(base, name="scene_park", res=[1600, 2000], subject=[0, 0.12, 0], dist=3.9,
-             side=0.25, crop=[0.47, 0.6, 0.42],
-             items=[{"files": op, "turn": 145},
+             crop=[0.5, 0.85, 0.29], items=[{"files": op, "turn": 150}]),
+        # wide: the park, someone sitting, and a second stool folded on the grass.
+        # The figure is scripts/make_human.py's, if it has been built.
+        dict(base, name="scene_park", res=[1600, 2000], subject=[0, 0.12, 0], dist=4.3,
+             side=0.25, crop=[0.47, 0.6, 0.42], human="sit",
+             items=[{"files": op, "turn": 100},
                     {"files": cl, "turn": 20, "tip": 90, "at": [-0.85, 0.25, 0], "drop": True}]),
     ]
 
