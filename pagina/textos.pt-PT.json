@@ -101,8 +101,8 @@
     ],
     "sentado": "Aberto",
     "transporte": "Fechado",
-    "alt_sentado": "Manequim sentado no banco aberto, com os pés assentes no chão e os joelhos a 90 graus.",
-    "alt_transporte": "Manequim de pé a segurar o banco fechado pela pega, com o braço estendido ao lado do corpo."
+    "alt_sentado": "Figura de uma pessoa sentada no banco aberto, com os pés assentes no chão e os joelhos a 90 graus.",
+    "alt_transporte": "Figura de uma pessoa de pé a segurar o banco fechado pela pega, com o braço estendido ao lado do corpo."
   },
   "assento": {
     "titulo": "A forma do assento",

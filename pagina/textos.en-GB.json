@@ -101,8 +101,8 @@
     ],
     "sentado": "Open",
     "transporte": "Closed",
-    "alt_sentado": "Mannequin sitting on the open stool, feet flat on the ground and knees at 90 degrees.",
-    "alt_transporte": "Mannequin standing and holding the closed stool by its hand slot, arm straight at its side."
+    "alt_sentado": "Figure of a person sitting on the open stool, feet flat on the ground and knees at 90 degrees.",
+    "alt_transporte": "Figure of a person standing and holding the closed stool by its hand slot, arm straight at its side."
   },
   "assento": {
     "titulo": "The shape of the seat",
