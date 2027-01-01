@@ -6,15 +6,20 @@ include <lib/hinge.scad>
 
 $fn = 64;
 
-a0_st = stations(a0_seq, concat([kn_first], [for (i = [1 : len(a0_seq) - 1]) a0_lens[i]]),
-                 hinge_clear_ax);
-wk_st = stations(wk_seq, concat([kn_first], [for (i = [1 : len(wk_seq) - 1]) wk_lens[i]]),
-                 hinge_clear_ax);
+a0_st = stations(a0_seq,
+    thrust_lens(concat([kn_first], [for (i = [1 : len(a0_seq) - 1]) a0_lens[i]]),
+                a0_thrust, hinge_clear_ax, thrust_ax),
+    thrust_gaps(len(a0_seq), a0_thrust, hinge_clear_ax, thrust_ax));
+wk_st = stations(wk_seq,
+    thrust_lens(concat([kn_first], [for (i = [1 : len(wk_seq) - 1]) wk_lens[i]]),
+                wk_thrust, hinge_clear_ax, thrust_ax),
+    thrust_gaps(len(wk_seq), wk_thrust, hinge_clear_ax, thrust_ax));
 
 include <parts/chassis.scad>
 include <parts/wing.scad>
 include <parts/trestle.scad>
 include <parts/coupling.scad>
+include <parts/lock.scad>
 
 // Bodies by index: 0 C, 1 W1, 2 W2, 3 T1, 4 T2, 5-8 the legs from front to back
 // (on T1, T2, T1, T2), 9-12 their feet.

@@ -8,9 +8,18 @@
 
 function _cum(v, i) = i <= 0 ? 0 : v[i-1] + _cum(v, i-1);
 
-// stations(seq, lens, gap) -> list of [body, y0, y1, starts_on_bed]
-function stations(seq, lens, gap) = [for (i = [0 : len(seq) - 1])
-    let (y0 = _cum(lens, i) + i*gap) [seq[i], y0, y0 + lens[i], i == 0]];
+// stations(seq, lens, gaps) -> list of [body, y0, y1, starts_on_bed]
+// gaps[i] is the gap above station i.
+function stations(seq, lens, gaps) = [for (i = [0 : len(seq) - 1])
+    let (y0 = _cum(lens, i) + _cum(gaps, i)) [seq[i], y0, y0 + lens[i], i == 0]];
+
+// Lengths and gaps of a hinge with one thrust station per moving body: the gaps
+// below and above the stations listed in `thrust` are gt instead of g, and those
+// stations are longer by the difference, so every other station stays where it is.
+function thrust_lens(lens, thrust, g, gt) = [for (i = [0 : len(lens) - 1])
+    lens[i] + (len(search(i, thrust)) > 0 ? 2*(g - gt) : 0)];
+function thrust_gaps(n, thrust, g, gt) = [for (i = [0 : n - 2])
+    len(search(i, thrust)) > 0 || len(search(i + 1, thrust)) > 0 ? gt : g];
 
 // Extrude the 2D child section from y0 to y1 and cut its underside to a plane
 // that rises at 45 degrees away from direction dir (degrees, in the XZ section,

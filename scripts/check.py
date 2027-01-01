@@ -25,10 +25,11 @@ def param(name):
 S, U = param("leg_splay"), param("wing_up")
 PW, PT = param("print_wing_a"), param("print_trestle_a")
 # (wing angle, trestle angle): open, closed, print, and in-between states. With the
-# wings nearly down the coupling sets the trestle angle (-1); with them up the
-# trestles are free.
+# wings nearly down the coupling sets the trestle angle (-1); in between the
+# trestles are free; with the wings nearly up the lock limits how far the trestles
+# can be open (-2: at that limit).
 POSES = [(0, -1), (U, 0), (PW, PT), (5, -1), (10, -1), (15, -1), (19, -1), (22, 0),
-         (U, S), (U / 2, S / 2), (25, S), (10, S)]
+         (70, S), (U / 2, S / 2), (25, S), (10, S), (75, -2), (80, -2), (85, -2), (U, -2)]
 # a leg sits inside its own trestle's socket by design,
 # and a foot is a push fit on its own leg
 SKIP = {(3, 5), (4, 6), (3, 7), (4, 8), (5, 9), (6, 10), (7, 11), (8, 12)}
@@ -124,7 +125,7 @@ def main():
             if (a, b) == (wa, ta) and (v < 0 or v > 0.5):
                 hits.append(f"{NAMES[i]} x {NAMES[j]}: "
                             + ("render error" if v < 0 else f"{v:.0f}"))
-        print(f"  wings {wa:>4.0f} deg, trestles " + (f"{ta:>4.0f} deg" if ta >= 0 else " coupled") + ": "
+        print(f"  wings {wa:>4.0f} deg, trestles " + (f"{ta:>4.0f} deg" if ta >= 0 else " coupled" if ta > -1.5 else "at lock") + ": "
               + ("clear" if not hits else "; ".join(hits)))
         ok = ok and not hits
 

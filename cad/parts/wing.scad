@@ -76,6 +76,7 @@ module wing() {
                 along_y(seat_d) wing_full_2d();
                 knuckles(wk_st, "W", wing_ax, 0, wk_cut) wing_wk_2d();
                 if (cpl_on) cpl_wing();
+                if (lock_on) lock_wing();
             }
             // the rim's underside follows the tapered underside of the wing
             d_clip(seat_r, seat_cy, seat_d, edge_r, rim_rt, rim_rb, wing_t_root,

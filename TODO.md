@@ -46,10 +46,15 @@ Requirement IDs (R1–R14) refer to `ARCHITECTURE.md`.
         locks them when folded;
       - the parts slide slightly against each other (horizontally, as reported;
         direction to be confirmed).
-- [ ] Coupling: take up the lost motion so the carriers reach their stops without
-      load (first mini print).
-- [ ] Lock the carriers when the stool is closed (first mini print; part of R10).
-- [ ] Reduce the sliding between the parts once its direction is confirmed.
+      Confirmed later: the sliding is along the spine.
+- [x] Model changes for the three faults (2027-01-01, not printed): the lever wall
+      follows the coupling finger at `cpl_gap` 0.2 instead of 0.5; a tooth on each
+      wing and a fin on each trestle lock the carriers when folded (`lock_on`); one
+      thrust knuckle per body with a one-layer gap (`thrust_ax`).
+- [ ] Print `bench_mini` again and record, for each of the three: do the carriers
+      reach their stops without load, do they stay put when folded and shaken, is
+      the sliding gone, and did the thrust knuckles come free.
+- [ ] If the carriers still stop short: a sprung lever that pushes past the stop.
 - [ ] Print the coupon in PETG on the A1 at 0.3, 0.4, 0.5, 0.6 mm radial clearance
       (`-D hinge_clear_r=...`); record which free cleanly and how they feel.
 - [ ] Socket coupon for the real rod, with the screw hole.

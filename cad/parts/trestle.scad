@@ -122,6 +122,7 @@ module trestle(who) {
             union() {
                 translate([0, 0, a0_z]) along_y(trestle_len) trestle_full_2d();
                 if (cpl_on) translate([0, 0, a0_z]) along_y(cpl_len) cpl_fork_2d();
+                if (lock_on) lock_fin();
                 knuckles(a0_st, who, [0, a0_z], t_neck_ang, a0_cut)
                     translate([0, a0_z]) trestle_a0_2d();
                 for (y = t_ys(who)) boss_body(y);

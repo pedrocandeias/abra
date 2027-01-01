@@ -272,6 +272,17 @@ Reinforcements made because of earlier runs:
 Load holds every joint against its stop, so the locks only hold position when the
 stool is lifted or bumped. None of them carries seat load.
 
+- **Folded lock** (`lock_on`, `parts/lock.scad`; modelled, not yet printed): the
+  last knuckle of each wing, at the rear end of the spine, carries a tooth, and
+  each trestle carries a fin beside it. With the wings up the tooth stands in the
+  fin's way and the trestle cannot open more than about 1°. Over the last 20° of
+  the wings' travel the tooth pushes the fin, and so the legs, home. With the
+  wings below about 70° the trestles are free, as in the print pose. The lock is
+  not self-locking: a push on the legs tries to open the wings (through a 12 mm
+  arm), so it holds for as long as the wings are held together, by the hand in
+  the slots today and by the wing latches later. The legs can no longer be opened
+  by hand while the wings are up.
+
 - **Wing latches**: a snap between each wing's stop rib and the skirt, engaging when
   the wing reaches flat. Released by a thumb tab. This is the deliberate action
   needed to close.
@@ -362,6 +373,8 @@ depth would need a second fold line with a hinge ridge across the seat; see sect
 | Minimum detail | 2.0 | No text, ribs or slots finer than this. |
 | `hinge_clear_r` | 0.5 | Radial pin clearance. Coupon sweeps 0.3–0.7. |
 | `hinge_clear_ax` | 0.8 | Axial gap between knuckles = 2 layers. |
+| `thrust_ax` | 0.4 | Axial gap below and above the one thrust knuckle of each wing and trestle = 1 layer. It alone sets the play along the spine: 0.8 per body, down from 1.6. |
+| `cpl_gap` | 0.2 | Gap between the coupling finger and the lever wall it pushes (was the 0.5 running clearance). |
 | `socket_clear` | 0.3 | Radial, on measured dowel diameter. |
 | Pin / knuckle | Ø12 / Ø20 | |
 | Max overhang | 45° | Knuckle ends are 45° cone-in-cone; horizontal bores are teardrop. |
@@ -390,6 +403,9 @@ small gaps more readily than PLA).
   it rises, so it needs nothing under it. The screw holes are teardrops, so their roofs need no support.
 - The coupling finger and lever stand on the bed and are 7.2 mm tall. The chassis
   is cut away around them and closes over them as a tent, at 45° or steeper.
+- The lock fins start 211 mm up, growing out of the trestle shoulders at 45°; the
+  teeth are part of the last wing knuckles. The chassis is cut away around both,
+  open to the rear edge.
 - `scripts/check.py` confirms from the exported mesh that the print is exactly five
   separate bodies, all standing on the bed, with no other surface past 45°.
 - Solid volume is about 1385 cm³ (1.8 kg of PETG if printed solid). The real mass
@@ -433,7 +449,7 @@ cad/
   params.scad          single source of truth for every dimension and clearance
   lib/                 util, hinge (stations and sloped knuckles)
   model.scad           includes everything and defines the posable bodies
-  parts/               chassis, wing, trestle (with socket, leg and foot), coupling
+  parts/               chassis, wing, trestle (with socket, leg and foot), coupling, lock
   checks/collide.scad  intersection of two bodies at a pose
   checks/coupling.scad section through the coupling at a wing angle, for clearances
   print/               bench_print, bench_mini, coupon_hinge, foot
@@ -480,7 +496,10 @@ First print (2027-01-01, `bench_mini.stl`, half scale, 0.4 mm nozzle, no legs): 
 assembly printed in place and the hinges came free. Three faults were observed: the
 coupling leaves the carriers short of their stops until the seat is loaded; the
 carriers swing freely when the stool is folded and shaken; and the parts slide
-slightly against each other. None is fixed yet; see `TODO.md`.
+slightly against each other, along the spine. The model has since been changed
+for all three (`cpl_gap`, the folded lock, `thrust_ax`); none of the changes has
+been printed, so none is known to work. The pin clearances still add lost motion
+to the coupling that `cpl_gap` does not remove.
 
 00. The feet stand on a parallelogram, not a rectangle, and forward of the middle
    of the seat: on the centre line the support runs from Y = 52 to 162 of 245.
@@ -495,8 +514,10 @@ slightly against each other. None is fixed yet; see `TODO.md`.
 3. No latches or detents yet, so nothing holds the stool open when it is lifted.
 4. The closed pack is about 600 mm long. Check that it carries acceptably.
 5. Seat depth 245 mm is under the 320 mm target. Needs a sit test.
-6. With the wings up nothing holds the trestles; with the wings flat only the
-   coupling finger keeps a trestle from folding inward.
+6. With the wings up only the folded lock holds the trestles, and only while the
+   wings are held together; with the wings flat only the coupling finger keeps a
+   trestle from folding inward. The one-layer gap at the thrust knuckles
+   (`thrust_ax`) may fuse; set it to `hinge_clear_ax` if it does.
 7. Tall, thin 245 mm print on a moving bed: wobble and layer shift near the top;
    may need reduced acceleration on the upper layers. Z margin on the A1 is 6 mm.
 8. Socket bores put hoop stress across layers, and each roof is a 12.7 mm bridge.

@@ -16,10 +16,12 @@ mechanism change) and rerun `pagina/gerar.py`. Pushing `main` publishes the page
 ## Status
 
 Printable model in `cad/`: real hinges with captive pins, leg sockets, hand slots,
-feet, a wing-to-trestle coupling (`cpl_on`), print files and a hinge coupon. Latches
+feet, a wing-to-trestle coupling (`cpl_on`), a lock for the folded trestles
+(`lock_on`), print files and a hinge coupon. Wing latches
 and detents are not modelled, and
 only `bench_mini` has been printed (2027-01-01: hinges free; faults listed in
-`TODO.md`), so clearances are uncalibrated. `cad/params.scad` is the
+`TODO.md`; the model changes made for them are unprinted), so clearances are
+uncalibrated. `cad/params.scad` is the
 source of truth for dimensions; keep `ARCHITECTURE.md` in step with it.
 
 ## Tooling
@@ -63,7 +65,7 @@ typefaces are served from `docs/fonts/`; the page makes no outside requests.
 ## Rules for geometry work
 
 1. **No literal dimensions in parts.** Every dimension and clearance lives in
-   `cad/params.scad`. Clearances (`hinge_clear_r`, `hinge_clear_ax`, `socket_clear`)
+   `cad/params.scad`. Clearances (`hinge_clear_r`, `hinge_clear_ax`, `thrust_ax`, `socket_clear`)
    must stay user-adjustable.
 2. **Design to the nozzle.** Wall thicknesses are whole multiples of the extrusion
    width `ew` (0.9), axial features whole multiples of the layer height `lh` (0.4).

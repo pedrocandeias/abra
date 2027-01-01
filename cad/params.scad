@@ -17,10 +17,16 @@ bed_margin = 5;         // kept free on every side
 mini_scale    = 0.5;
 mini_clear_r  = 0.3;    // radial hinge clearance of the small print
 mini_clear_ax = 0.4;    // axial hinge clearance of the small print: two 0.2 mm layers
+mini_thrust_ax = 0.2;   // and at the thrust knuckles: one layer
 
 // --- Clearances (calibrate with the coupon) ---
 hinge_clear_r  = 0.5;   // radial: pin to bore, knuckle to neighbouring body
 hinge_clear_ax = 2 * lh;// axial: knuckle to knuckle
+// Each wing and each trestle has one thrust knuckle, with this smaller gap below
+// and above it. It alone sets how far the body can slide along the spine (twice
+// this); every other knuckle keeps hinge_clear_ax. Set it to hinge_clear_ax to
+// have no thrust knuckles.
+thrust_ax      = lh;
 socket_clear   = 0.3;   // radial, leg to socket
 
 stop_gap       = 0.2;   // modelled gap at faces that touch in use
@@ -117,6 +123,7 @@ cpl_len   = 18 * lh;    // height of the finger and the lever above the bed (alo
 cpl_pin_d = 4.5;        // thickness of the finger; its tip is a pin of this diameter
 cpl_lead  = 3.4;        // degrees short of the line A2-A0 where the tip rests when open
 cpl_prong = 2.5;        // lever wall beside the tip's path
+cpl_gap   = stop_gap;   // gap between the tip and that wall while it pushes
 cpl_reach = 14;         // lever outer radius from A0
 cpl_rib_dir  = 282;     // direction from the wing axis where the finger meets the stop rib
 cpl_win_lead = 18;      // the chassis window opens this many degrees ahead of the tip
@@ -124,6 +131,15 @@ cpl_win_end  = 278;     // and ends at this direction from the wing axis
 cpl_tent     = [14, 9]; // height over which the lever and finger windows close to a point
 cpl_tent_c   = [11.5, 2];   // point the lever window closes to, from A0
 cpl_foot_arc = [240, 300];  // sector of the pin's foot, under the hinge pin
+
+// --- Lock for the folded stool (parts/lock.scad), at the rear end of the spine ---
+lock_on   = true;
+lock_a    = [128, 143]; // the tooth's sector round the wing axis, wing open (0 = +X)
+lock_r    = 12.5;       // tooth tip, from the wing axis
+lock_top  = 0.5;        // the open tooth stays this far below the seat top
+lock_fin_a   = 22;      // angular width of the fin's head, seen from the wing axis
+lock_fin_len = 25;      // length of the fin along the spine, with its 45 degree start
+lock_gap  = stop_gap;   // gap between tooth and fin when locked
 
 // --- Hand slot through each wing (aligned when closed) ---
 // A C that follows the seat's arc, centred on the seat's depth.
@@ -170,6 +186,7 @@ a0_slope_C = a0_s0_C + a0_r;
 a0_seq  = [cpl_on ? "P" : "C", "T1", "C", "T2", "C", "T1", "C", "T2", "C"];
 a0_full = (a0_len - kn_first - 4*a0_slope_T - 4*a0_slope_C - 8*hinge_clear_ax) / 8;
 a0_lens = [for (b = a0_seq) b == "C" ? a0_slope_C + a0_full : a0_slope_T + a0_full];
+a0_thrust = [1, 3];     // thrust stations: the first knuckle of T1 and of T2
 
 wk_r    = wing_kn_d/2;
 wk_cut  = wk_r + hinge_clear_r;
@@ -179,6 +196,7 @@ cpl_arm_r = wk_cut + cpl_pin_d/2;        // pin axis from the wing axis
 wk_seq  = ["C", "W", "C", "W", "C", "W", "C", "W", "C", "W"];
 wk_full = (wing_hinge_len - kn_first - 9*wk_slope - 9*hinge_clear_ax) / 9;
 wk_lens = [for (b = wk_seq) wk_slope + wk_full];
+wk_thrust = [1];        // thrust station: the first wing knuckle
 
 // --- Sanity ---
 assert(plate_t >= 3*ew && skirt_w >= 3*ew, "structural walls >= 3 x ew");

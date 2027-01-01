@@ -17,6 +17,8 @@ cpl_wa_e = cpl_solve(0, 60, 40);
 function cpl_ta(wa) = wa >= cpl_wa_e ? 0 : cpl_psi(wa) - cpl_psi(cpl_wa_e);
 
 cpl_hw = cpl_pin_d/2 + hinge_clear_r;    // half width of the slot
+// how far ahead of the finger the trestle must be for the running clearance to apply
+cpl_free = asin((hinge_clear_r - cpl_gap) / cpl_dist(0)) + 0.5;
 
 // Lever on the trestle that the pin pushes: a wall on the leading side of the
 // pin, a root beside the hinge pin, and a column down to the trestle shoulder.
@@ -37,8 +39,14 @@ module cpl_fork_2d() {
                         square([skirt_w - 1, 1.5]);
                 }
             }
+            // The finger's path while it drives: the lever's wall follows it
+            // with no more than cpl_gap, since the two never print face to face
+            // and any gap here is travel the legs lose.
+            for (wa = [0 : 0.5 : cpl_wa_e + 0.5])
+                rotate(-cpl_ta(wa)) translate([0, -a0_z]) cpl_finger_2d(wa, cpl_gap);
+            // Everywhere else the finger can be, with the trestle ahead of it
             for (ta = [0 : 2 : leg_splay], wa = [0 : 2 : wing_up])
-                if (cpl_ta(wa) <= ta + 0.01)
+                if (cpl_ta(wa) + cpl_free <= ta + 0.01)
                     rotate(-ta) translate([0, -a0_z]) cpl_finger_2d(wa, hinge_clear_r);
             circle(r = a0_bore);
         }

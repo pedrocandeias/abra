@@ -83,6 +83,7 @@ module chassis() {
     difference() {
         chassis_solid();
         if (cpl_on) for (s = [-1, 1]) scale([s, 1, 1]) cpl_window();
+        if (lock_on) for (s = [-1, 1]) scale([s, 1, 1]) lock_window();
     }
     // with the coupling the first A0 station has no chassis knuckle, only a foot
     // under the pin, clear of both forks
