@@ -36,8 +36,20 @@ Requirement IDs (R1–R14) refer to `ARCHITECTURE.md`.
 - [x] `lib/hinge.scad`: stations along the axis, knuckles with 45° undersides,
       captive pins, parametric radial and axial clearance.
 - [x] `print/coupon_hinge.scad`: bottom 80 mm of the spine with all three hinges.
-- [ ] Print `bench_mini.stl` (half scale, 0.4 mm nozzle) and try the mechanism: do the
-      hinges free, do the wings open the legs, do the sockets nest when folded.
+- [x] Print `bench_mini.stl` (half scale, 0.4 mm nozzle) and try the mechanism.
+      Printed 2027-01-01 (white, no legs fitted). Observed by the author:
+      - the five bodies printed in place and all three hinges came free; wings and
+        carriers fold and open;
+      - opening the wings does not bring the carriers fully to their stops: they
+        only settle when weight is put on the seat;
+      - closed, held by the hand slots and shaken, the carriers swing: nothing
+        locks them when folded;
+      - the parts slide slightly against each other (horizontally, as reported;
+        direction to be confirmed).
+- [ ] Coupling: take up the lost motion so the carriers reach their stops without
+      load (first mini print).
+- [ ] Lock the carriers when the stool is closed (first mini print; part of R10).
+- [ ] Reduce the sliding between the parts once its direction is confirmed.
 - [ ] Print the coupon in PETG on the A1 at 0.3, 0.4, 0.5, 0.6 mm radial clearance
       (`-D hinge_clear_r=...`); record which free cleanly and how they feel.
 - [ ] Socket coupon for the real rod, with the screw hole.

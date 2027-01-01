@@ -476,6 +476,12 @@ Rules that keep the model honest:
 
 ## 10. Open risks
 
+First print (2027-01-01, `bench_mini.stl`, half scale, 0.4 mm nozzle, no legs): the
+assembly printed in place and the hinges came free. Three faults were observed: the
+coupling leaves the carriers short of their stops until the seat is loaded; the
+carriers swing freely when the stool is folded and shaken; and the parts slide
+slightly against each other. None is fixed yet; see `TODO.md`.
+
 00. The feet stand on a parallelogram, not a rectangle, and forward of the middle
    of the seat: on the centre line the support runs from Y = 52 to 162 of 245.
    Tipping backward is the first thing to check in a sit test.
