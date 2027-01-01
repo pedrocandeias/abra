@@ -2,7 +2,7 @@
   "idioma": "pt-PT",
   "pagina": {
     "titulo": "ABRA · Leva o teu lugar",
-    "descricao": "Leva o teu lugar. O ABRA é um banco portátil para festas e festivais, com assento articulado impresso em 3D e quatro pernas de madeira."
+    "descricao": "O ABRA é um banco portátil para festas e eventos. Fechado, fica plano e ocupa pouco espaço em casa ou no porta-bagagens do carro."
   },
   "navegacao": {
     "ficheiros": "Ficheiros para começar",
@@ -12,7 +12,7 @@
   },
   "abertura": {
     "titulo": "ABRA",
-    "texto": "A conversa está boa e ainda não apetece ir embora. O ABRA é um banco para levar contigo, abrir quando queres sentar e fechar quando é altura de seguir.",
+    "texto": "O ABRA é um banco portátil para festas, festivais e eventos ao ar livre. Fechado, fica plano e ocupa pouco espaço, tanto em casa como no porta-bagagens do carro.",
     "alt": "Modelo digital do ABRA, com assento cor de laranja em duas abas e quatro pernas de madeira, nas várias posições de abertura e fecho.",
     "slider": "Experimenta abrir e fechar o ABRA",
     "tocar": "Reproduzir a animação",
@@ -36,7 +36,7 @@
         "Perto do fim, cada aba empurra o seu par de pernas para fora. O próprio assento aciona a abertura."
       ],
       [
-        "Fica mais um pouco",
+        "Pausa para sentar",
         "O assento fica aberto, com as abas apoiadas nos batentes e duas pernas de cada lado."
       ]
     ]
@@ -79,9 +79,9 @@
     ]
   },
   "fora": {
-    "titulo": "Uma tarde sem pressa",
+    "titulo": "Para os dias ao ar livre",
     "paragrafos": [
-      "Uma tarde no parque pode começar com um piquenique e acabar numa conversa sem horas. Leva o ABRA contigo e abre o assento quando encontrares o sítio onde te apetece ficar."
+      "Num festival ou num evento ao ar livre, nem sempre há onde sentar. O ABRA foi pensado para esses dias: levas o teu banco e abres o assento quando precisas de uma pausa."
     ],
     "alt_perto": "O banco aberto sobre a relva de um parque, com a sombra projetada pelo sol.",
     "alt_parque": "Vista larga de um parque no outono, com uma figura sentada no banco, na relva.",
@@ -122,13 +122,13 @@
     "alt": "O banco na posição de impressão, de pé sobre a mesa da impressora, com as abas entreabertas."
   },
   "medidas": {
-    "titulo": "Quando é hora de ir",
+    "titulo": "Fácil de levar e de guardar",
     "paragrafos": [
-      "Na hora de seguir, o ABRA volta a ocupar menos espaço: as abas juntam-se, as quatro pernas alinham-se e as pegas ficam prontas para o transporte. Fechado, mede cerca de 60 cm de comprimento e 7,1 cm de espessura.",
-      "Quando o voltas a abrir, o assento fica a 44 cm do chão. Nas imagens, a figura digital de 1,75 m ajuda a imaginar a escala do banco junto ao corpo."
+      "Com as abas fechadas e as quatro pernas alinhadas, o ABRA fica plano. Os 7,1 cm de espessura ajudam a encontrar-lhe lugar em casa e a acomodá-lo no porta-bagagens, junto da restante bagagem.",
+      "As pegas ficam juntas para o levares pela mão. Aberto, o assento fica a 44 cm do chão; a figura digital de 1,75 m ajuda a perceber as proporções."
     ],
     "fechado": {
-      "titulo": "Fechado, para levar",
+      "titulo": "Fechado, para levar e guardar",
       "factos": [
         [
           "Comprimento",
@@ -146,7 +146,7 @@
       "alt": "Figura digital de uma pessoa de pé a segurar o banco fechado pela pega, com o braço estendido ao lado do corpo."
     },
     "aberto": {
-      "titulo": "Aberto, para ficar",
+      "titulo": "Aberto, para sentar",
       "factos": [
         [
           "Assento",
@@ -165,9 +165,9 @@
     }
   },
   "simulacao": {
-    "titulo": "A caminho do primeiro protótipo",
+    "titulo": "Da simulação aos testes",
     "paragrafos": [
-      "Antes de imprimir, a simulação ajuda a perceber onde o desenho pede mais atenção. A análise por elementos finitos considera uma aba, a lombada e um suporte das pernas em diferentes situações de carga.",
+      "A simulação ajuda a perceber onde o desenho pede mais atenção antes dos ensaios de carga. A análise por elementos finitos considera uma aba, a lombada e um suporte das pernas em diferentes situações de carga.",
       "Os cenários de peso usam uma pessoa de 100 kg como referência; o caso de empurrão aplica 100 N a cada pé. As barras indicam a parcela da resistência assumida para o PETG usada em cada cenário, com o limite nos 100 %. A última coluna mostra o limite estimado, sem fator de segurança."
     ],
     "grafico": {
@@ -251,7 +251,7 @@
     "aviso": {
       "titulo": "Resultados para orientar o protótipo",
       "paragrafos": [
-        "Estes resultados ajudam a escolher o que testar no primeiro exemplar. Foram calculados para peças maciças, com propriedades uniformes e resistências de catálogo: 40 MPa no plano das camadas, 20 MPa em tração entre camadas e 15 MPa em corte entre camadas.",
+        "Estes resultados ajudam a escolher o que testar no protótipo à escala real. Foram calculados para peças maciças, com propriedades uniformes e resistências de catálogo: 40 MPa no plano das camadas, 20 MPa em tração entre camadas e 15 MPa em corte entre camadas.",
         "A ligação entre camadas poderá ser mais fraca na impressão real. O modelo exclui os picos junto aos apoios, o funcionamento das dobradiças em movimento e a estabilidade do banco. A capacidade de carga do ABRA terá de ser verificada com ensaios físicos."
       ]
     }
@@ -328,7 +328,7 @@
     ],
     "cuidados": {
       "titulo": "Primeiro, põe o protótipo à prova",
-      "texto": "Antes de o levares para a festa, o primeiro exemplar terá de passar pelos ensaios de funcionamento e carga. Começa com pesos, sem ninguém sentado no banco."
+      "texto": "Antes de o levares para a festa, o exemplar à escala real terá de passar pelos ensaios de funcionamento e carga. Começa com pesos, sem ninguém sentado no banco."
     },
     "ficheiros": [
       {

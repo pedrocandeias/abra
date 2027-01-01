@@ -2,7 +2,7 @@
   "idioma": "en-GB",
   "pagina": {
     "titulo": "ABRA · Bring your own seat",
-    "descricao": "Bring your own seat. ABRA is a portable stool for parties and festivals, with a hinged 3D-printed seat and four wooden legs."
+    "descricao": "ABRA is a portable stool for parties and events. Closed, it lies flat and takes up little room at home or in the boot of the car."
   },
   "navegacao": {
     "ficheiros": "Files to get started",
@@ -12,7 +12,7 @@
   },
   "abertura": {
     "titulo": "ABRA",
-    "texto": "The conversation is good and nobody feels like leaving yet. ABRA is a stool to take with you, open when you want to sit and close when it is time to move on.",
+    "texto": "ABRA is a portable stool for parties, festivals and outdoor events. Closed, it lies flat and takes up little room, at home or in the boot of the car.",
     "alt": "Digital model of ABRA, with an orange seat in two wings and four wooden legs, in the various positions of opening and closing.",
     "slider": "Try opening and closing ABRA",
     "tocar": "Play the animation",
@@ -36,7 +36,7 @@
         "Near the end, each wing pushes its pair of legs outwards. The seat itself drives the opening."
       ],
       [
-        "Stay a little longer",
+        "A break to sit down",
         "The seat stays open, with the wings resting on their stops and two legs on each side."
       ]
     ]
@@ -79,9 +79,9 @@
     ]
   },
   "fora": {
-    "titulo": "An unhurried afternoon",
+    "titulo": "For days outdoors",
     "paragrafos": [
-      "An afternoon in the park can start with a picnic and end in a conversation that loses track of time. Take ABRA with you and open the seat when you find the spot where you feel like staying."
+      "At a festival or an outdoor event there is not always somewhere to sit. ABRA was designed for those days: you bring your own stool and open the seat when you need a break."
     ],
     "alt_perto": "The open stool on the grass of a park, with the shadow cast by the sun.",
     "alt_parque": "Wide view of a park in autumn, with a figure sitting on the stool, on the grass.",
@@ -122,13 +122,13 @@
     "alt": "The stool in its print position, standing on the printer bed with the wings half open."
   },
   "medidas": {
-    "titulo": "When it is time to go",
+    "titulo": "Easy to carry and to store",
     "paragrafos": [
-      "When it is time to move on, ABRA takes up less room again: the wings come together, the four legs line up and the hand slots are ready for carrying. Closed, it measures about 60 cm in length and 7.1 cm in thickness.",
-      "When you open it again, the seat is 44 cm off the ground. In the images, the 1.75 m digital figure helps to picture the scale of the stool next to the body."
+      "With the wings closed and the four legs lined up, ABRA lies flat. At 7.1 cm thick, it is easy to find a place for it at home and to fit it in the boot, next to the rest of the luggage.",
+      "The hand slots sit together so you can carry it in one hand. Open, the seat is 44 cm off the ground; the 1.75 m digital figure helps to see the proportions."
     ],
     "fechado": {
-      "titulo": "Closed, to carry",
+      "titulo": "Closed, to carry and store",
       "factos": [
         [
           "Length",
@@ -146,7 +146,7 @@
       "alt": "Digital figure of a person standing and holding the closed stool by its hand slot, arm straight at its side."
     },
     "aberto": {
-      "titulo": "Open, to stay",
+      "titulo": "Open, to sit",
       "factos": [
         [
           "Seat",
@@ -165,9 +165,9 @@
     }
   },
   "simulacao": {
-    "titulo": "On the way to the first prototype",
+    "titulo": "From simulation to tests",
     "paragrafos": [
-      "Before printing, simulation helps to see where the design needs most attention. The finite element analysis looks at a wing, the spine and a leg carrier in different load situations.",
+      "Simulation helps to see where the design needs most attention before the load tests. The finite element analysis looks at a wing, the spine and a leg carrier in different load situations.",
       "The weight scenarios use a 100 kg person as the reference; the push case applies 100 N to each foot. The bars show the share of the strength assumed for PETG used in each scenario, with the limit at 100 %. The last column shows the estimated limit, with no safety factor."
     ],
     "grafico": {
@@ -251,7 +251,7 @@
     "aviso": {
       "titulo": "Results to guide the prototype",
       "paragrafos": [
-        "These results help to choose what to test on the first one. They were calculated for solid parts with uniform properties and catalogue strengths: 40 MPa in the layer plane, 20 MPa in tension across layers and 15 MPa in shear between layers.",
+        "These results help to choose what to test on the full-scale prototype. They were calculated for solid parts with uniform properties and catalogue strengths: 40 MPa in the layer plane, 20 MPa in tension across layers and 15 MPa in shear between layers.",
         "The bond between layers may be weaker in a real print. The model leaves out the peaks next to the supports, the working of the moving hinges and the stability of the stool. ABRA's load capacity will have to be verified by physical tests."
       ]
     }
@@ -328,7 +328,7 @@
     ],
     "cuidados": {
       "titulo": "First, put the prototype to the test",
-      "texto": "Before you take it to the party, the first one will have to pass its function and load tests. Start with weights, with nobody sitting on the stool."
+      "texto": "Before you take it to the party, the full-scale one will have to pass its function and load tests. Start with weights, with nobody sitting on the stool."
     },
     "ficheiros": [
       {
