@@ -38,7 +38,7 @@ code{font-size:.95em}
 .cabeca{display:grid;grid-template-columns:5fr 6fr;gap:clamp(1.5rem,5vw,5rem);align-items:end}
 .cabeca .corrido p:first-child{margin-top:0}
 .duas{display:grid;grid-template-columns:1fr 1fr;gap:clamp(2rem,5vw,5rem);align-items:center}
-.duas>*,.cabeca>*,.construir>*,.escala>*,.filmes>*{min-width:0}
+.duas>*,.cabeca>*,.construir>*,.filmes>*{min-width:0}
 /* the seat is a D: flat in front, round behind. Still images borrow it. */
 .d{border-radius:.5rem clamp(3rem,9vw,7rem) clamp(3rem,9vw,7rem) .5rem;overflow:hidden;background:var(--papel)}
 .d.esq{border-radius:clamp(3rem,9vw,7rem) .5rem .5rem clamp(3rem,9vw,7rem)}
@@ -72,8 +72,7 @@ code{font-size:.95em}
 
 /* opening */
 .abrir{background:var(--grafite);color:#eef2f1}
-.abrir .filme{width:100%;max-width:26rem;justify-self:end;border-radius:.5rem;background:var(--papel)}
-.abrir .tira{margin-top:clamp(2.5rem,5vw,4rem);border-radius:.5rem;overflow:hidden;background:var(--papel)}
+.abrir .tira{border-radius:.5rem;overflow:hidden;background:var(--papel)}
 .passos{display:grid;grid-template-columns:repeat(4,1fr);gap:1.5rem clamp(1rem,3vw,3rem);list-style:none;padding:0;margin-top:2rem;counter-reset:p}
 .passos li{counter-increment:p}
 .passos li::before{content:counter(p);display:block;font:700 clamp(2.8rem,5.5vw,4.4rem)/1 var(--titulo);font-stretch:125%;color:var(--laranja);margin-bottom:.6rem}
@@ -92,9 +91,12 @@ code{font-size:.95em}
 .momentos{display:grid;grid-template-columns:repeat(3,1fr);gap:1rem clamp(1rem,3vw,3rem);list-style:none;padding:0}
 
 /* scale */
-.escala{display:grid;grid-template-columns:5fr 4fr 4fr;gap:clamp(1.5rem,4vw,4rem);align-items:center}
-.escala img{border-radius:.5rem}
-.escala figcaption{margin-top:.8rem;font:600 1.3rem/1 var(--titulo);font-stretch:108%}
+.pares{display:grid;grid-template-columns:1fr 1fr;gap:clamp(1.5rem,4vw,4rem);margin-top:clamp(2rem,4vw,3.5rem)}
+.pares>*{min-width:0}
+.pares img{width:100%;aspect-ratio:5/6;object-fit:cover;object-position:50% 40%;border-radius:.5rem clamp(3rem,9vw,7rem) .5rem .5rem;background:var(--papel)}
+.pares figure:first-child img{border-radius:clamp(3rem,9vw,7rem) .5rem .5rem .5rem}
+.pares h3{margin-top:1.4rem;font-size:clamp(1.5rem,2.4vw,2rem)}
+.pares .factos{margin-top:.9rem}
 
 /* facts */
 .factos{margin-top:2rem}
@@ -170,12 +172,11 @@ footer img{width:9rem}
 .barras .topo-barras span:first-child{display:none}
 .mapas{grid-template-columns:1fr}
 .fora,.folhas{grid-template-columns:1fr}
-.palco,.duas,.cabeca,.construir,.escala,.filmes{grid-template-columns:1fr}
+.palco,.duas,.cabeca,.construir,.pares,.filmes{grid-template-columns:1fr}
 .cabeca{align-items:start}
 .passos{grid-template-columns:1fr 1fr}
 .momentos{grid-template-columns:1fr}
 .abertura{min-height:0}
-.abrir .filme{justify-self:start}
 .comando{grid-template-columns:auto 1fr auto}
 .comando button{grid-row:2;grid-column:1/-1;justify-self:start}
 }
@@ -195,10 +196,6 @@ footer img{width:9rem}
 </header>
 <main>
 <section class="faixa abrir"><div class="dentro">
-<div class="duas"><div class="corrido"><h2>A seat in two wings</h2>
-<p>The two wings of the seat open sideways, turning about a central part, the spine. Over the last part of the movement, each wing pushes its pair of legs outwards. When the wings reach horizontal, resting on their stops, the legs are already open.</p>
-<p>To close, the wings come back together above the spine and, with the stool lifted, the legs fold in under their own weight. All four end up parallel, in a single row below the spine, with their feet level.</p></div>
-<video class="filme" src="docs/renders/open_close.mp4" width="800" height="900" controls muted loop playsinline preload="metadata" aria-label="Animation of the stool opening and closing"></video></div>
 <figure class="tira"><img src="docs/renders/sequence.png" width="2800" height="1000" loading="lazy" alt="Four moments of opening: stool closed, wings coming down, wings almost horizontal with the legs opening, and stool open."></figure>
 <ol class="passos"><li><h3>To carry</h3><p>With the wings together and the legs folded into a single row, you hold the two hand slots to carry the stool.</p></li>
 <li><h3>Lower the wings</h3><p>Lower each wing to its side. The legs stay folded.</p></li>
@@ -223,22 +220,9 @@ footer img{width:9rem}
 <p>The stool and the figure in these images are digital models. The photograph is real; the stool is not yet.</p></div></div>
 <div class="fora">
 <figure><img src="docs/renders/scene_open.jpg" width="1800" height="1200" loading="lazy" alt="The open stool on the grass of a park, with the shadow cast by the sun."></figure>
-<figure><img src="docs/renders/scene_park.jpg" width="1600" height="2000" loading="lazy" alt="Wide view of a park in autumn: a figure sitting on the stool and another stool folded, lying on the grass."></figure>
+<figure><img src="docs/renders/scene_park.jpg" width="1600" height="2000" loading="lazy" alt="Wide view of a park in autumn, with a figure sitting on the stool, on the grass."></figure>
 </div>
 <p class="credito">Photograph and light of the place: “Autumn Park” by Sergej Majboroda, Poly Haven, CC0 licence.</p>
-</div></section>
-<section class="faixa"><div class="dentro escala">
-<div class="corrido"><h2>At the scale of a person</h2>
-<p>The seat is 440 mm off the ground, the height of an ordinary chair. Closed, ABRA is carried in one hand, by its hand slots.</p>
-<p>The figure is a 3D model of a 1.75 m person, included in the images only to give the scale.</p></div>
-<figure><img src="docs/renders/person_sitting.png" width="1200" height="1600" loading="lazy" alt="Figure of a person sitting on the open stool, feet flat on the ground and knees at 90 degrees."><figcaption>Open</figcaption></figure>
-<figure><img src="docs/renders/person_carrying.png" width="1200" height="1600" loading="lazy" alt="Figure of a person standing and holding the closed stool by its hand slot, arm straight at its side."><figcaption>Closed</figcaption></figure>
-</div></section>
-<section class="faixa branca"><div class="dentro duas">
-<figure class="d esq"><img src="docs/renders/seat.png" width="1600" height="1200" loading="lazy" alt="The seat seen from above and behind: two wings with an oval hand slot in each, separated by the spine with its hinges."></figure>
-<div class="corrido"><h2>The shape of the seat</h2>
-<p>Seen from above, the seat draws a D, 320 mm wide and 245 mm deep. The straight side is in front of the sitter.</p>
-<p>Each wing has a 5 mm scoop, deepest where the body rests and open at the front for the thighs. The edges are rounded above and below, while the spine forms a ridge down the middle. The hand slots are part of the seat&#x27;s own design.</p></div>
 </div></section>
 <section class="faixa"><div class="dentro duas">
 <div class="corrido"><h2>Off the printer, already hinged</h2>
@@ -247,12 +231,13 @@ footer img{width:9rem}
 <dl class="factos"><div><dt>Hinged parts</dt><dd>5, in one print</dd></div><div><dt>Captive pins</dt><dd>3</dd></div><div><dt>Planned print volume</dt><dd>130 × 228 × 245 mm</dd></div><div><dt>Reference printer</dt><dd>Bambu Lab A1</dd></div><div><dt>Material and nozzle</dt><dd>PETG, 0.8 mm</dd></div><div><dt>Supports planned</dt><dd>None</dd></div></dl></div>
 <figure class="d"><img src="docs/renders/print.png" width="1600" height="1200" loading="lazy" alt="The stool in its print position, standing on the printer bed with the wings half open."></figure>
 </div></section>
-<section class="faixa medidas"><div class="dentro duas">
-<figure class="d esq"><img src="docs/renders/closed.png" width="1600" height="1200" loading="lazy" alt="The stool closed: the two wings together on top, with the hand slot, and the four parallel legs in a single row below."></figure>
-<div class="corrido"><h2>To carry in one hand</h2>
-<p>Closed, ABRA is about 60 cm long and 7.1 cm thick, with its four legs lined up in a single row. The two hand slots line up at the top so you can carry the stool in one hand.</p>
-<p>The legs are cut from round wooden rod 30 mm in diameter. All four are the same length.</p>
-<dl class="factos"><div><dt>Open</dt><dd>320 × 245 × 440 mm</dd></div><div><dt>Closed</dt><dd>597 × 245 × 71 mm</dd></div><div><dt>Seat height</dt><dd>440 mm</dd></div><div><dt>Legs</dt><dd>4 × 399 mm</dd></div><div><dt>Feet on the ground</dt><dd>238 × 110 mm, a parallelogram</dd></div><div><dt>Wood needed</dt><dd>1.6 m of Ø30 mm rod</dd></div></dl></div>
+<section class="faixa medidas"><div class="dentro">
+<div class="cabeca"><h2>To carry in one hand</h2><div class="corrido"><p>Closed, ABRA is a narrow board: the two wings together on top, the four legs in a single row below. The hand slots of the two wings line up, and that is where you hold it.</p>
+<p>Open, the seat is at the height of an ordinary chair. The figure is a 3D model of a 1.75 m person, included only to give the scale.</p></div></div>
+<div class="pares">
+<figure><img src="docs/renders/person_carrying.png" width="1200" height="1600" loading="lazy" alt="Figure of a person standing and holding the closed stool by its hand slot, arm straight at its side."><figcaption><h3>Closed</h3><dl class="factos"><div><dt>Length</dt><dd>597 mm</dd></div><div><dt>Width</dt><dd>245 mm</dd></div><div><dt>Thickness</dt><dd>71 mm</dd></div></dl></figcaption></figure>
+<figure><img src="docs/renders/person_sitting.png" width="1200" height="1600" loading="lazy" alt="Figure of a person sitting on the open stool, feet flat on the ground and knees at 90 degrees."><figcaption><h3>Open</h3><dl class="factos"><div><dt>Seat</dt><dd>320 × 245 mm</dd></div><div><dt>Seat height</dt><dd>440 mm</dd></div><div><dt>Feet on the ground</dt><dd>238 × 110 mm</dd></div></dl></figcaption></figure>
+</div>
 </div></section>
 <section class="faixa simulacao"><div class="dentro">
 <div class="cabeca"><h2>What the simulation says</h2>

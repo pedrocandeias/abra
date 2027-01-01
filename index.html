@@ -38,7 +38,7 @@ code{font-size:.95em}
 .cabeca{display:grid;grid-template-columns:5fr 6fr;gap:clamp(1.5rem,5vw,5rem);align-items:end}
 .cabeca .corrido p:first-child{margin-top:0}
 .duas{display:grid;grid-template-columns:1fr 1fr;gap:clamp(2rem,5vw,5rem);align-items:center}
-.duas>*,.cabeca>*,.construir>*,.escala>*,.filmes>*{min-width:0}
+.duas>*,.cabeca>*,.construir>*,.filmes>*{min-width:0}
 /* the seat is a D: flat in front, round behind. Still images borrow it. */
 .d{border-radius:.5rem clamp(3rem,9vw,7rem) clamp(3rem,9vw,7rem) .5rem;overflow:hidden;background:var(--papel)}
 .d.esq{border-radius:clamp(3rem,9vw,7rem) .5rem .5rem clamp(3rem,9vw,7rem)}
@@ -72,8 +72,7 @@ code{font-size:.95em}
 
 /* opening */
 .abrir{background:var(--grafite);color:#eef2f1}
-.abrir .filme{width:100%;max-width:26rem;justify-self:end;border-radius:.5rem;background:var(--papel)}
-.abrir .tira{margin-top:clamp(2.5rem,5vw,4rem);border-radius:.5rem;overflow:hidden;background:var(--papel)}
+.abrir .tira{border-radius:.5rem;overflow:hidden;background:var(--papel)}
 .passos{display:grid;grid-template-columns:repeat(4,1fr);gap:1.5rem clamp(1rem,3vw,3rem);list-style:none;padding:0;margin-top:2rem;counter-reset:p}
 .passos li{counter-increment:p}
 .passos li::before{content:counter(p);display:block;font:700 clamp(2.8rem,5.5vw,4.4rem)/1 var(--titulo);font-stretch:125%;color:var(--laranja);margin-bottom:.6rem}
@@ -92,9 +91,12 @@ code{font-size:.95em}
 .momentos{display:grid;grid-template-columns:repeat(3,1fr);gap:1rem clamp(1rem,3vw,3rem);list-style:none;padding:0}
 
 /* scale */
-.escala{display:grid;grid-template-columns:5fr 4fr 4fr;gap:clamp(1.5rem,4vw,4rem);align-items:center}
-.escala img{border-radius:.5rem}
-.escala figcaption{margin-top:.8rem;font:600 1.3rem/1 var(--titulo);font-stretch:108%}
+.pares{display:grid;grid-template-columns:1fr 1fr;gap:clamp(1.5rem,4vw,4rem);margin-top:clamp(2rem,4vw,3.5rem)}
+.pares>*{min-width:0}
+.pares img{width:100%;aspect-ratio:5/6;object-fit:cover;object-position:50% 40%;border-radius:.5rem clamp(3rem,9vw,7rem) .5rem .5rem;background:var(--papel)}
+.pares figure:first-child img{border-radius:clamp(3rem,9vw,7rem) .5rem .5rem .5rem}
+.pares h3{margin-top:1.4rem;font-size:clamp(1.5rem,2.4vw,2rem)}
+.pares .factos{margin-top:.9rem}
 
 /* facts */
 .factos{margin-top:2rem}
@@ -170,12 +172,11 @@ footer img{width:9rem}
 .barras .topo-barras span:first-child{display:none}
 .mapas{grid-template-columns:1fr}
 .fora,.folhas{grid-template-columns:1fr}
-.palco,.duas,.cabeca,.construir,.escala,.filmes{grid-template-columns:1fr}
+.palco,.duas,.cabeca,.construir,.pares,.filmes{grid-template-columns:1fr}
 .cabeca{align-items:start}
 .passos{grid-template-columns:1fr 1fr}
 .momentos{grid-template-columns:1fr}
 .abertura{min-height:0}
-.abrir .filme{justify-self:start}
 .comando{grid-template-columns:auto 1fr auto}
 .comando button{grid-row:2;grid-column:1/-1;justify-self:start}
 }
@@ -195,10 +196,6 @@ footer img{width:9rem}
 </header>
 <main>
 <section class="faixa abrir"><div class="dentro">
-<div class="duas"><div class="corrido"><h2>Um assento em duas abas</h2>
-<p>As duas abas do assento abrem para os lados, rodando em torno de uma peça central, a lombada. Na parte final do movimento, cada aba empurra o seu par de pernas para fora. Quando as abas chegam à horizontal, apoiadas nos batentes, as pernas já estão abertas.</p>
-<p>Ao fechar, as abas voltam a juntar-se por cima da lombada e, com o banco levantado, as pernas recolhem pelo próprio peso. Ficam as quatro paralelas, numa só fila por baixo da lombada, com os pés ao mesmo nível.</p></div>
-<video class="filme" src="docs/renders/open_close.mp4" width="800" height="900" controls muted loop playsinline preload="metadata" aria-label="Animação do banco a abrir e a fechar"></video></div>
 <figure class="tira"><img src="docs/renders/sequence.png" width="2800" height="1000" loading="lazy" alt="Quatro momentos da abertura: banco fechado, abas a descer, abas quase na horizontal com as pernas a abrir, e banco aberto."></figure>
 <ol class="passos"><li><h3>Para transportar</h3><p>Com as abas juntas e as pernas recolhidas numa só fila, agarras nas duas pegas para levar o banco.</p></li>
 <li><h3>Baixa as abas</h3><p>Baixa cada aba para o seu lado. As pernas continuam recolhidas.</p></li>
@@ -223,22 +220,9 @@ footer img{width:9rem}
 <p>O banco e a figura destas imagens são modelos digitais. A fotografia é real; o banco ainda não.</p></div></div>
 <div class="fora">
 <figure><img src="docs/renders/scene_open.jpg" width="1800" height="1200" loading="lazy" alt="O banco aberto sobre a relva de um parque, com a sombra projetada pelo sol."></figure>
-<figure><img src="docs/renders/scene_park.jpg" width="1600" height="2000" loading="lazy" alt="Vista larga de um parque no outono: uma figura sentada no banco e outro banco fechado, pousado na relva."></figure>
+<figure><img src="docs/renders/scene_park.jpg" width="1600" height="2000" loading="lazy" alt="Vista larga de um parque no outono, com uma figura sentada no banco, na relva."></figure>
 </div>
 <p class="credito">Fotografia e luz do local: «Autumn Park», de Sergej Majboroda, Poly Haven, licença CC0.</p>
-</div></section>
-<section class="faixa"><div class="dentro escala">
-<div class="corrido"><h2>À escala de uma pessoa</h2>
-<p>O assento fica a 440 mm do chão, a altura de uma cadeira comum. Fechado, o ABRA leva-se numa mão, pelas pegas.</p>
-<p>A figura é um modelo 3D de uma pessoa de 1,75 m, incluído nas imagens apenas para dar a escala.</p></div>
-<figure><img src="docs/renders/person_sitting.png" width="1200" height="1600" loading="lazy" alt="Figura de uma pessoa sentada no banco aberto, com os pés assentes no chão e os joelhos a 90 graus."><figcaption>Aberto</figcaption></figure>
-<figure><img src="docs/renders/person_carrying.png" width="1200" height="1600" loading="lazy" alt="Figura de uma pessoa de pé a segurar o banco fechado pela pega, com o braço estendido ao lado do corpo."><figcaption>Fechado</figcaption></figure>
-</div></section>
-<section class="faixa branca"><div class="dentro duas">
-<figure class="d esq"><img src="docs/renders/seat.png" width="1600" height="1200" loading="lazy" alt="O assento visto de cima e de trás: duas abas com uma pega oval em cada uma, separadas pela lombada com as dobradiças."></figure>
-<div class="corrido"><h2>A forma do assento</h2>
-<p>Visto de cima, o assento desenha um D, com 320 mm de largura e 245 mm de profundidade. O lado reto fica à frente de quem se senta.</p>
-<p>Cada aba tem uma concavidade de 5 mm, mais funda na zona de apoio e aberta à frente para acomodar as coxas. Os bordos são arredondados por cima e por baixo, enquanto a lombada forma uma crista ao centro. As pegas fazem parte do próprio desenho do assento.</p></div>
 </div></section>
 <section class="faixa"><div class="dentro duas">
 <div class="corrido"><h2>Da impressora, já articulado</h2>
@@ -247,12 +231,13 @@ footer img{width:9rem}
 <dl class="factos"><div><dt>Peças articuladas</dt><dd>5, numa impressão</dd></div><div><dt>Pinos cativos</dt><dd>3</dd></div><div><dt>Volume de impressão previsto</dt><dd>130 × 228 × 245 mm</dd></div><div><dt>Impressora de referência</dt><dd>Bambu Lab A1</dd></div><div><dt>Material e nozzle</dt><dd>PETG, 0,8 mm</dd></div><div><dt>Suportes previstos</dt><dd>Nenhum</dd></div></dl></div>
 <figure class="d"><img src="docs/renders/print.png" width="1600" height="1200" loading="lazy" alt="O banco na posição de impressão, de pé sobre a mesa da impressora, com as abas entreabertas."></figure>
 </div></section>
-<section class="faixa medidas"><div class="dentro duas">
-<figure class="d esq"><img src="docs/renders/closed.png" width="1600" height="1200" loading="lazy" alt="O banco fechado: as duas abas juntas em cima, com a pega, e as quatro pernas paralelas numa só fila por baixo."></figure>
-<div class="corrido"><h2>Para levar pela mão</h2>
-<p>Fechado, o ABRA tem cerca de 60 cm de comprimento e 7,1 cm de espessura, com as quatro pernas alinhadas numa só fila. As duas pegas alinham-se no topo para poderes levar o banco pela mão.</p>
-<p>As pernas são cortadas de varão redondo de madeira com 30 mm de diâmetro. As quatro têm o mesmo comprimento.</p>
-<dl class="factos"><div><dt>Aberto</dt><dd>320 × 245 × 440 mm</dd></div><div><dt>Fechado</dt><dd>597 × 245 × 71 mm</dd></div><div><dt>Altura do assento</dt><dd>440 mm</dd></div><div><dt>Pernas</dt><dd>4 × 399 mm</dd></div><div><dt>Pés no chão</dt><dd>238 × 110 mm, em paralelogramo</dd></div><div><dt>Madeira necessária</dt><dd>1,6 m de varão Ø30 mm</dd></div></dl></div>
+<section class="faixa medidas"><div class="dentro">
+<div class="cabeca"><h2>Para levar pela mão</h2><div class="corrido"><p>Fechado, o ABRA é uma prancha estreita: as duas abas juntas em cima, as quatro pernas numa só fila por baixo. As pegas das duas abas ficam alinhadas, e é por aí que se agarra.</p>
+<p>Aberto, o assento fica à altura de uma cadeira comum. A figura é um modelo 3D de uma pessoa de 1,75 m, incluído apenas para dar a escala.</p></div></div>
+<div class="pares">
+<figure><img src="docs/renders/person_carrying.png" width="1200" height="1600" loading="lazy" alt="Figura de uma pessoa de pé a segurar o banco fechado pela pega, com o braço estendido ao lado do corpo."><figcaption><h3>Fechado</h3><dl class="factos"><div><dt>Comprimento</dt><dd>597 mm</dd></div><div><dt>Largura</dt><dd>245 mm</dd></div><div><dt>Espessura</dt><dd>71 mm</dd></div></dl></figcaption></figure>
+<figure><img src="docs/renders/person_sitting.png" width="1200" height="1600" loading="lazy" alt="Figura de uma pessoa sentada no banco aberto, com os pés assentes no chão e os joelhos a 90 graus."><figcaption><h3>Aberto</h3><dl class="factos"><div><dt>Assento</dt><dd>320 × 245 mm</dd></div><div><dt>Altura do assento</dt><dd>440 mm</dd></div><div><dt>Pés no chão</dt><dd>238 × 110 mm</dd></div></dl></figcaption></figure>
+</div>
 </div></section>
 <section class="faixa simulacao"><div class="dentro">
 <div class="cabeca"><h2>O que diz a simulação</h2>

@@ -20,12 +20,6 @@
     "aberto": "Open"
   },
   "abrir": {
-    "titulo": "A seat in two wings",
-    "paragrafos": [
-      "The two wings of the seat open sideways, turning about a central part, the spine. Over the last part of the movement, each wing pushes its pair of legs outwards. When the wings reach horizontal, resting on their stops, the legs are already open.",
-      "To close, the wings come back together above the spine and, with the stool lifted, the legs fold in under their own weight. All four end up parallel, in a single row below the spine, with their feet level."
-    ],
-    "filme": "Animation of the stool opening and closing",
     "alt": "Four moments of opening: stool closed, wings coming down, wings almost horizontal with the legs opening, and stool open.",
     "passos": [
       [
@@ -90,27 +84,8 @@
       "The stool and the figure in these images are digital models. The photograph is real; the stool is not yet."
     ],
     "alt_perto": "The open stool on the grass of a park, with the shadow cast by the sun.",
-    "alt_parque": "Wide view of a park in autumn: a figure sitting on the stool and another stool folded, lying on the grass.",
+    "alt_parque": "Wide view of a park in autumn, with a figure sitting on the stool, on the grass.",
     "credito": "Photograph and light of the place: “Autumn Park” by Sergej Majboroda, Poly Haven, CC0 licence."
-  },
-  "escala": {
-    "titulo": "At the scale of a person",
-    "paragrafos": [
-      "The seat is 440 mm off the ground, the height of an ordinary chair. Closed, ABRA is carried in one hand, by its hand slots.",
-      "The figure is a 3D model of a 1.75 m person, included in the images only to give the scale."
-    ],
-    "sentado": "Open",
-    "transporte": "Closed",
-    "alt_sentado": "Figure of a person sitting on the open stool, feet flat on the ground and knees at 90 degrees.",
-    "alt_transporte": "Figure of a person standing and holding the closed stool by its hand slot, arm straight at its side."
-  },
-  "assento": {
-    "titulo": "The shape of the seat",
-    "paragrafos": [
-      "Seen from above, the seat draws a D, 320 mm wide and 245 mm deep. The straight side is in front of the sitter.",
-      "Each wing has a 5 mm scoop, deepest where the body rests and open at the front for the thighs. The edges are rounded above and below, while the spine forms a ridge down the middle. The hand slots are part of the seat's own design."
-    ],
-    "alt": "The seat seen from above and behind: two wings with an oval hand slot in each, separated by the spine with its hinges."
   },
   "impressao": {
     "titulo": "Off the printer, already hinged",
@@ -149,36 +124,45 @@
   "medidas": {
     "titulo": "To carry in one hand",
     "paragrafos": [
-      "Closed, ABRA is about 60 cm long and 7.1 cm thick, with its four legs lined up in a single row. The two hand slots line up at the top so you can carry the stool in one hand.",
-      "The legs are cut from round wooden rod 30 mm in diameter. All four are the same length."
+      "Closed, ABRA is a narrow board: the two wings together on top, the four legs in a single row below. The hand slots of the two wings line up, and that is where you hold it.",
+      "Open, the seat is at the height of an ordinary chair. The figure is a 3D model of a 1.75 m person, included only to give the scale."
     ],
-    "factos": [
-      [
-        "Open",
-        "320 × 245 × 440 mm"
+    "fechado": {
+      "titulo": "Closed",
+      "factos": [
+        [
+          "Length",
+          "597 mm"
+        ],
+        [
+          "Width",
+          "245 mm"
+        ],
+        [
+          "Thickness",
+          "71 mm"
+        ]
       ],
-      [
-        "Closed",
-        "597 × 245 × 71 mm"
+      "alt": "Figure of a person standing and holding the closed stool by its hand slot, arm straight at its side."
+    },
+    "aberto": {
+      "titulo": "Open",
+      "factos": [
+        [
+          "Seat",
+          "320 × 245 mm"
+        ],
+        [
+          "Seat height",
+          "440 mm"
+        ],
+        [
+          "Feet on the ground",
+          "238 × 110 mm"
+        ]
       ],
-      [
-        "Seat height",
-        "440 mm"
-      ],
-      [
-        "Legs",
-        "4 × 399 mm"
-      ],
-      [
-        "Feet on the ground",
-        "238 × 110 mm, a parallelogram"
-      ],
-      [
-        "Wood needed",
-        "1.6 m of Ø30 mm rod"
-      ]
-    ],
-    "alt": "The stool closed: the two wings together on top, with the hand slot, and the four parallel legs in a single row below."
+      "alt": "Figure of a person sitting on the open stool, feet flat on the ground and knees at 90 degrees."
+    }
   },
   "simulacao": {
     "titulo": "What the simulation says",

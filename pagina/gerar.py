@@ -37,7 +37,8 @@ for lingua, ficheiro, _, _ in PAGINAS:
         'barras_simulacao': barras(d['simulacao']['grafico']),
         'mapas_simulacao': mapas(d['simulacao']['mapas']),
         'factos_impressao': factos(d['impressao']['factos']),
-        'factos_medidas': factos(d['medidas']['factos']),
+        'factos_fechado': factos(d['medidas']['fechado']['factos']),
+        'factos_aberto': factos(d['medidas']['aberto']['factos']),
         'ficheiros': ''.join(f'<li><a href="{f["url"]}">{txt(f["texto"])}</a></li>' for f in d['construir']['ficheiros']),
     }
     def valor(m):

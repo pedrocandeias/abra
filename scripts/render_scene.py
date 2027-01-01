@@ -26,12 +26,11 @@ def shots():
         # close: the open stool on the lawn
         dict(base, name="scene_open", res=[1800, 1200], subject=[0, 0.12, 0], dist=3.6,
              crop=[0.5, 0.85, 0.29], items=[{"files": op, "turn": 150}]),
-        # wide: the park, someone sitting, and a second stool folded on the grass.
+        # wide: the park and someone sitting on the stool.
         # The figure is scripts/make_human.py's, if it has been built.
         dict(base, name="scene_park", res=[1600, 2000], subject=[0, 0.12, 0], dist=4.3,
              side=0.25, crop=[0.47, 0.6, 0.42], human="sit",
-             items=[{"files": op, "turn": 100},
-                    {"files": cl, "turn": 20, "tip": 90, "at": [-0.85, 0.25, 0], "drop": True}]),
+             items=[{"files": op, "turn": 100}]),
     ]
 
 
@@ -40,6 +39,8 @@ def main():
     if not os.path.exists(HDRI):
         sys.exit("run python3 scripts/get_scene_assets.py first")
     todo = shots()
+    if "--only" in sys.argv:
+        todo = [t for t in todo if t["name"] in sys.argv[sys.argv.index("--only") + 1:]]
     for s in todo:
         s["out"] = os.path.join(R.WORK, "raw", s["name"] + ".png")
         with Image.open(s["photo"]) as im:
