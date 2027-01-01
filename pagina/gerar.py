@@ -35,6 +35,7 @@ for lingua, ficheiro, _, _ in PAGINAS:
         'passos_abrir': passos(d['abrir']['passos']),
         'passos_construir': passos(d['construir']['passos']),
         'passos_mecanismo': passos(d['mecanismo']['passos']),
+        'passos_prototipo': passos(d['prototipo']['afinar']),
         'barras_simulacao': barras(d['simulacao']['grafico']),
         'mapas_simulacao': mapas(d['simulacao']['mapas']),
         'factos_impressao': factos(d['impressao']['factos']),

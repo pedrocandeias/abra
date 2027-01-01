@@ -18,7 +18,7 @@
     "tocar": "Play the animation",
     "fechado": "Closed",
     "aberto": "Open",
-    "estado": "Project in development · first prototype not yet printed."
+    "estado": "Project in development · first prototype printed at half scale."
   },
   "abrir": {
     "alt": "Four moments of opening: stool closed, wings coming down, wings almost horizontal with the legs opening, and stool open.",
@@ -255,6 +255,37 @@
         "The bond between layers may be weaker in a real print. The model leaves out the peaks next to the supports, the working of the moving hinges and the stability of the stool. ABRA's load capacity will have to be verified by physical tests."
       ]
     }
+  },
+  "prototipo": {
+    "titulo": "The first ABRA is off the printer",
+    "paragrafos": [
+      "The first prototype was printed on 1 January 2027, at half scale and with a 0.4 mm nozzle, to put the mechanism to the test before spending the plastic of the whole stool.",
+      "The five parts came out joined to each other and the three hinges came free. The wings open, the leg carriers follow and the assembly closes. The test also showed what still needs tuning."
+    ],
+    "filme": "Video of the half-scale prototype: the two wings are opened by hand and the leg carriers open underneath.",
+    "legendas": {
+      "filme": "The wings open and the carriers follow.",
+      "um": "On the print bed, just as it came out.",
+      "dois": "The five parts, printed upright.",
+      "tres": "The hinges of the spine, already free."
+    },
+    "alt_1": "White half-scale prototype standing on the printer bed, seen from the front, with the two wings ajar and the spine in the centre.",
+    "alt_2": "Half-scale prototype seen from the side, with one wing in the foreground and the hinges of the spine behind.",
+    "alt_3": "Half-scale prototype seen from behind, with the leg carriers next to the spine.",
+    "afinar": [
+      [
+        "Opening all the way",
+        "With no weight on the seat, the leg carriers stop a few degrees short of their stops. The play that adds up in the hinges has to be taken up."
+      ],
+      [
+        "Holding when closed",
+        "Closed and shaken by the hand slot, the carriers swing. A lock is needed to hold them in that position."
+      ],
+      [
+        "Less play along the spine",
+        "The parts slide slightly back and forth along the spine. The gap between the hinge knuckles will be reduced."
+      ]
+    ]
   },
   "desenho": {
     "titulo": "ABRA, in detail",

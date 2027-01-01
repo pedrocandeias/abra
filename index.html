@@ -121,6 +121,14 @@ code{font-size:.95em}
 .botao{display:inline-flex;align-items:center;gap:.6em;margin-top:1.6rem;padding:.8em 1.3em;border-radius:.4rem 2rem 2rem .4rem;background:var(--grafite);color:#fff;font-weight:600;text-decoration:none}
 .botao:hover{background:var(--laranja-tinta)}
 
+/* prototype */
+.prova{display:grid;grid-template-columns:repeat(4,1fr);gap:clamp(.8rem,2vw,1.5rem);margin-top:clamp(2rem,4vw,3.5rem)}
+.prova>*{min-width:0}
+.prova img,.prova video{width:100%;aspect-ratio:3/4;object-fit:cover;border-radius:.5rem;background:var(--papel)}
+.prova figcaption{margin-top:.6rem;font-size:.95rem}
+.afinar{margin-top:clamp(2rem,4vw,3rem);display:grid;grid-template-columns:repeat(3,1fr);gap:1.5rem clamp(1rem,3vw,3rem);list-style:none;padding:0}
+.afinar p{margin-top:.3rem}
+
 /* simulation */
 .barras{list-style:none;padding:0;margin-top:2.5rem;--pista:#1c232614}
 .barras li{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr) 3.2rem 6.5rem;gap:.2rem 1rem;align-items:center;padding:.7rem 0;border-top:1px solid var(--linha)}
@@ -171,7 +179,8 @@ footer img{width:9rem}
 .barras li>span:first-child{grid-column:1/-1}
 .barras .topo-barras span:first-child{display:none}
 .mapas{grid-template-columns:1fr}
-.fora,.folhas{grid-template-columns:1fr}
+.fora,.folhas,.afinar{grid-template-columns:1fr}
+.prova{grid-template-columns:1fr 1fr}
 .palco,.duas,.cabeca,.construir,.pares,.filmes{grid-template-columns:1fr}
 .cabeca{align-items:start}
 .passos{grid-template-columns:1fr 1fr}
@@ -189,7 +198,7 @@ footer img{width:9rem}
 <div class="texto">
 <h1><svg class="logo" id="logo" viewBox="0 0 422 110" role="img" aria-label="ABRA"><g transform="translate(10,0)"><line class="pe" x1="25" y1="22" x2="0" y2="100"/><line class="pd" x1="61" y1="22" x2="86" y2="100"/><line class="assento" x1="35" y1="10" x2="51" y2="10"/><line class="assento ae" x1="35" y1="10" x2="4" y2="10"/><line class="assento ad" x1="51" y1="10" x2="82" y2="10"/></g><path transform="translate(132,0)" d="M0 10 V100 M0 10 H36 a22 22 0 0 1 0 44 H0 M36 54 H40 a23 23 0 0 1 0 46 H0"/><path transform="translate(233,0)" d="M0 10 V100 M0 10 H36 a22 22 0 0 1 0 44 H0 M30 54 L58 100"/><g transform="translate(326,0)"><line class="pe" x1="25" y1="22" x2="0" y2="100"/><line class="pd" x1="61" y1="22" x2="86" y2="100"/><line class="assento" x1="35" y1="10" x2="51" y2="10"/><line class="assento ae" x1="35" y1="10" x2="4" y2="10"/><line class="assento ad" x1="51" y1="10" x2="82" y2="10"/></g></svg></h1>
 <p class="lema">A conversa está boa e ainda não apetece ir embora. O ABRA é um banco para levar contigo, abrir quando queres sentar e fechar quando é altura de seguir.</p>
-<p class="credito">Projeto em desenvolvimento · primeiro protótipo por imprimir.</p>
+<p class="credito">Projeto em desenvolvimento · primeiro protótipo impresso a meia escala.</p>
 </div>
 <figure><img id="banco" src="docs/renders/frames/f39.jpg" width="1200" height="1350" alt="Modelo digital do ABRA, com assento cor de laranja em duas abas e quatro pernas de madeira, nas várias posições de abertura e fecho."></figure>
 </div>
@@ -250,6 +259,19 @@ footer img{width:9rem}
 <p>A ligação entre camadas poderá ser mais fraca na impressão real. O modelo exclui os picos junto aos apoios, o funcionamento das dobradiças em movimento e a estabilidade do banco. A capacidade de carga do ABRA terá de ser verificada com ensaios físicos.</p></div>
 </div></section>
 <section class="faixa branca"><div class="dentro">
+<div class="cabeca"><h2>O primeiro ABRA saiu da impressora</h2><div class="corrido"><p>O primeiro protótipo foi impresso a 1 de janeiro de 2027, a meia escala e com nozzle de 0,4 mm, para pôr o mecanismo à prova antes de gastar o plástico do banco inteiro.</p>
+<p>As cinco peças saíram ligadas entre si e as três dobradiças soltaram-se. As abas abrem, os suportes das pernas acompanham e o conjunto fecha. O teste mostrou também o que ainda é preciso afinar.</p></div></div>
+<div class="prova">
+<figure><video src="docs/prototype/mini_open.mp4" width="720" height="960" controls muted loop playsinline preload="metadata" aria-label="Vídeo do protótipo a meia escala: as duas abas são abertas à mão e os suportes das pernas abrem por baixo."></video><figcaption>As abas abrem e os suportes acompanham.</figcaption></figure>
+<figure><img src="docs/prototype/mini_2.jpg" width="900" height="1200" loading="lazy" alt="Protótipo branco a meia escala, de pé na mesa da impressora, visto de frente, com as duas abas entreabertas e a lombada ao centro."><figcaption>Na mesa de impressão, tal como saiu.</figcaption></figure>
+<figure><img src="docs/prototype/mini_1.jpg" width="900" height="1200" loading="lazy" alt="Protótipo a meia escala visto de lado, com uma aba em primeiro plano e as dobradiças da lombada atrás."><figcaption>As cinco peças, impressas de pé.</figcaption></figure>
+<figure><img src="docs/prototype/mini_3.jpg" width="900" height="1200" loading="lazy" alt="Protótipo a meia escala visto de trás, com os suportes das pernas junto à lombada."><figcaption>As dobradiças da lombada, já soltas.</figcaption></figure>
+</div>
+<ul class="afinar"><li><h3>Abrir até ao fim</h3><p>Sem peso no assento, os suportes das pernas ficam a alguns graus do batente. A folga acumulada nas dobradiças tem de ser compensada.</p></li>
+<li><h3>Prender quando fechado</h3><p>Fechado e abanado pela pega, os suportes oscilam. Falta um bloqueio que os segure nessa posição.</p></li>
+<li><h3>Menos folga na lombada</h3><p>As peças deslizam ligeiramente para a frente e para trás, ao longo da lombada. A folga entre os anéis vai ser reduzida.</p></li></ul>
+</div></section>
+<section class="faixa"><div class="dentro">
 <div class="cabeca"><h2>O ABRA, ao pormenor</h2><div class="corrido"><p>Se quiseres olhar mais de perto ou preparar a construção, o desenho técnico reúne o projeto em quatro folhas A3. Encontras as medidas do banco aberto e fechado, a posição de impressão, os cortes das articulações e a lista de peças com os comprimentos das pernas.</p>
 <a class="botao" href="docs/drawing/abra-desenho-tecnico.pdf"><svg viewBox="0 0 16 16" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 2v9M4 7l4 4 4-4M2 14h12"/></svg>Descarregar o desenho técnico</a></div></div>
 <div class="folhas">
@@ -257,7 +279,7 @@ footer img{width:9rem}
 <a href="docs/drawing/abra-desenho-tecnico.pdf"><img src="docs/drawing/abra-desenho-tecnico-3.jpg" width="992" height="702" loading="lazy" alt="Folha 3 do desenho técnico: cortes pela lombada, aberto e fechado, e pormenor das dobradiças."></a>
 </div>
 </div></section>
-<section class="faixa"><div class="dentro">
+<section class="faixa branca"><div class="dentro">
 <div class="cabeca"><h2>Faz o teu ABRA</h2>
 <div class="corrido"><p>O projeto está disponível em OpenSCAD, com medidas e folgas ajustáveis. Para começares, imprime uma pequena peça de teste das dobradiças e experimenta o movimento. É o primeiro passo antes de avançar para o conjunto completo.</p></div></div>
 <div class="construir">

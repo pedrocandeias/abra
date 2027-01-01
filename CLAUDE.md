@@ -13,7 +13,8 @@ four natural wood legs. Reference printer: Bambu Lab A1 (256 × 256 × 256 mm).
 Printable model in `cad/`: real hinges with captive pins, leg sockets, hand slots,
 feet, a wing-to-trestle coupling (`cpl_on`), print files and a hinge coupon. Latches
 and detents are not modelled, and
-nothing has been printed, so clearances are uncalibrated. `cad/params.scad` is the
+only `bench_mini` has been printed (2027-01-01: hinges free; faults listed in
+`TODO.md`), so clearances are uncalibrated. `cad/params.scad` is the
 source of truth for dimensions; keep `ARCHITECTURE.md` in step with it.
 
 ## Tooling

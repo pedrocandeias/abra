@@ -121,6 +121,14 @@ code{font-size:.95em}
 .botao{display:inline-flex;align-items:center;gap:.6em;margin-top:1.6rem;padding:.8em 1.3em;border-radius:.4rem 2rem 2rem .4rem;background:var(--grafite);color:#fff;font-weight:600;text-decoration:none}
 .botao:hover{background:var(--laranja-tinta)}
 
+/* prototype */
+.prova{display:grid;grid-template-columns:repeat(4,1fr);gap:clamp(.8rem,2vw,1.5rem);margin-top:clamp(2rem,4vw,3.5rem)}
+.prova>*{min-width:0}
+.prova img,.prova video{width:100%;aspect-ratio:3/4;object-fit:cover;border-radius:.5rem;background:var(--papel)}
+.prova figcaption{margin-top:.6rem;font-size:.95rem}
+.afinar{margin-top:clamp(2rem,4vw,3rem);display:grid;grid-template-columns:repeat(3,1fr);gap:1.5rem clamp(1rem,3vw,3rem);list-style:none;padding:0}
+.afinar p{margin-top:.3rem}
+
 /* simulation */
 .barras{list-style:none;padding:0;margin-top:2.5rem;--pista:#1c232614}
 .barras li{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr) 3.2rem 6.5rem;gap:.2rem 1rem;align-items:center;padding:.7rem 0;border-top:1px solid var(--linha)}
@@ -171,7 +179,8 @@ footer img{width:9rem}
 .barras li>span:first-child{grid-column:1/-1}
 .barras .topo-barras span:first-child{display:none}
 .mapas{grid-template-columns:1fr}
-.fora,.folhas{grid-template-columns:1fr}
+.fora,.folhas,.afinar{grid-template-columns:1fr}
+.prova{grid-template-columns:1fr 1fr}
 .palco,.duas,.cabeca,.construir,.pares,.filmes{grid-template-columns:1fr}
 .cabeca{align-items:start}
 .passos{grid-template-columns:1fr 1fr}
@@ -240,6 +249,16 @@ footer img{width:9rem}
 <div class="aviso"><h3>{{simulacao.aviso.titulo}}</h3>{{simulacao.aviso.p}}</div>
 </div></section>
 <section class="faixa branca"><div class="dentro">
+<div class="cabeca"><h2>{{prototipo.titulo}}</h2><div class="corrido">{{prototipo.p}}</div></div>
+<div class="prova">
+<figure><video src="docs/prototype/mini_open.mp4" width="720" height="960" controls muted loop playsinline preload="metadata" aria-label="{{prototipo.filme}}"></video><figcaption>{{prototipo.legendas.filme}}</figcaption></figure>
+<figure><img src="docs/prototype/mini_2.jpg" width="900" height="1200" loading="lazy" alt="{{prototipo.alt_1}}"><figcaption>{{prototipo.legendas.um}}</figcaption></figure>
+<figure><img src="docs/prototype/mini_1.jpg" width="900" height="1200" loading="lazy" alt="{{prototipo.alt_2}}"><figcaption>{{prototipo.legendas.dois}}</figcaption></figure>
+<figure><img src="docs/prototype/mini_3.jpg" width="900" height="1200" loading="lazy" alt="{{prototipo.alt_3}}"><figcaption>{{prototipo.legendas.tres}}</figcaption></figure>
+</div>
+<ul class="afinar">{{passos_prototipo}}</ul>
+</div></section>
+<section class="faixa"><div class="dentro">
 <div class="cabeca"><h2>{{desenho.titulo}}</h2><div class="corrido">{{desenho.p}}
 <a class="botao" href="docs/drawing/{{desenho.ficheiro}}.pdf"><svg viewBox="0 0 16 16" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 2v9M4 7l4 4 4-4M2 14h12"/></svg>{{desenho.descarregar}}</a></div></div>
 <div class="folhas">
@@ -247,7 +266,7 @@ footer img{width:9rem}
 <a href="docs/drawing/{{desenho.ficheiro}}.pdf"><img src="docs/drawing/{{desenho.ficheiro}}-3.jpg" width="992" height="702" loading="lazy" alt="{{desenho.alt_3}}"></a>
 </div>
 </div></section>
-<section class="faixa"><div class="dentro">
+<section class="faixa branca"><div class="dentro">
 <div class="cabeca"><h2>{{construir.titulo}}</h2>
 <div class="corrido"><p>{{construir.introducao}}</p></div></div>
 <div class="construir">

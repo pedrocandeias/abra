@@ -18,7 +18,7 @@
     "tocar": "Reproduzir a animação",
     "fechado": "Fechado",
     "aberto": "Aberto",
-    "estado": "Projeto em desenvolvimento · primeiro protótipo por imprimir."
+    "estado": "Projeto em desenvolvimento · primeiro protótipo impresso a meia escala."
   },
   "abrir": {
     "alt": "Quatro momentos da abertura: banco fechado, abas a descer, abas quase na horizontal com as pernas a abrir, e banco aberto.",
@@ -255,6 +255,37 @@
         "A ligação entre camadas poderá ser mais fraca na impressão real. O modelo exclui os picos junto aos apoios, o funcionamento das dobradiças em movimento e a estabilidade do banco. A capacidade de carga do ABRA terá de ser verificada com ensaios físicos."
       ]
     }
+  },
+  "prototipo": {
+    "titulo": "O primeiro ABRA saiu da impressora",
+    "paragrafos": [
+      "O primeiro protótipo foi impresso a 1 de janeiro de 2027, a meia escala e com nozzle de 0,4 mm, para pôr o mecanismo à prova antes de gastar o plástico do banco inteiro.",
+      "As cinco peças saíram ligadas entre si e as três dobradiças soltaram-se. As abas abrem, os suportes das pernas acompanham e o conjunto fecha. O teste mostrou também o que ainda é preciso afinar."
+    ],
+    "filme": "Vídeo do protótipo a meia escala: as duas abas são abertas à mão e os suportes das pernas abrem por baixo.",
+    "legendas": {
+      "filme": "As abas abrem e os suportes acompanham.",
+      "um": "Na mesa de impressão, tal como saiu.",
+      "dois": "As cinco peças, impressas de pé.",
+      "tres": "As dobradiças da lombada, já soltas."
+    },
+    "alt_1": "Protótipo branco a meia escala, de pé na mesa da impressora, visto de frente, com as duas abas entreabertas e a lombada ao centro.",
+    "alt_2": "Protótipo a meia escala visto de lado, com uma aba em primeiro plano e as dobradiças da lombada atrás.",
+    "alt_3": "Protótipo a meia escala visto de trás, com os suportes das pernas junto à lombada.",
+    "afinar": [
+      [
+        "Abrir até ao fim",
+        "Sem peso no assento, os suportes das pernas ficam a alguns graus do batente. A folga acumulada nas dobradiças tem de ser compensada."
+      ],
+      [
+        "Prender quando fechado",
+        "Fechado e abanado pela pega, os suportes oscilam. Falta um bloqueio que os segure nessa posição."
+      ],
+      [
+        "Menos folga na lombada",
+        "As peças deslizam ligeiramente para a frente e para trás, ao longo da lombada. A folga entre os anéis vai ser reduzida."
+      ]
+    ]
   },
   "desenho": {
     "titulo": "O ABRA, ao pormenor",
