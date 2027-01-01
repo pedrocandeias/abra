@@ -174,6 +174,7 @@ code{font-size:.95em}
 footer{background:var(--grafite-fundo);color:#d5dedb}
 footer .dentro{display:flex;flex-wrap:wrap;gap:1.5rem 3rem;align-items:center}
 footer img{width:9rem}
+footer p+p{margin-top:.3rem;font-size:.95rem}
 
 @media(max-width:860px){
 .barras li{grid-template-columns:1fr 3.2rem 6.5rem}
@@ -281,7 +282,9 @@ footer img{width:9rem}
 </main>
 <footer class="faixa"><div class="dentro">
 <img src="docs/logo/abra-claro.svg" width="422" height="110" alt="">
-<p>{{rodape.autoria}}</p>
+<div><p>{{rodape.autoria}}</p>
+<p><a href="https://github.com/pedrocandeias/abra">{{rodape.codigo}}</a>. {{rodape.licenca_antes}}<a rel="license" href="{{rodape.licenca_url}}">CC BY 4.0</a>{{rodape.licenca_depois}}</p>
+<p>{{rodape.versao}} {{versao}}{{rodape.de}}{{data}}.</p></div>
 </div></footer>
 <script>
 (function(){

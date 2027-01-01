@@ -8,6 +8,11 @@ four natural wood legs. Reference printer: Bambu Lab A1 (256 × 256 × 256 mm).
   repo layout. Read it before changing geometry.
 - `TODO.md`: milestones and next steps.
 
+The project is public under CC BY 4.0 (`LICENSE`). `VERSION` holds the version shown in
+the page footer; raise it when a change is worth telling apart (a new print file, a
+mechanism change) and rerun `pagina/gerar.py`. Pushing `main` publishes the page
+(GitHub Pages, https://pedrocandeias.github.io/abra/).
+
 ## Status
 
 Printable model in `cad/`: real hinges with captive pins, leg sockets, hand slots,

@@ -354,6 +354,12 @@
     ]
   },
   "rodape": {
-    "autoria": "ABRA, a project by Pedro Candeias."
+    "autoria": "ABRA, a project by Pedro Candeias.",
+    "codigo": "Code and model on GitHub",
+    "licenca_antes": "",
+    "licenca_depois": " licence.",
+    "licenca_url": "https://creativecommons.org/licenses/by/4.0/deed.en",
+    "versao": "Version",
+    "de": ", "
   }
 }

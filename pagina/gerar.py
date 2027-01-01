@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Gera index.html e en.html a partir de modelo.html e dos textos em JSON.
 Uso: python3 pagina/gerar.py"""
-import html, json, re
+import datetime, html, json, re
 from pathlib import Path
 AQUI = Path(__file__).resolve().parent
 SITE = 'https://pedrocandeias.github.io/abra/'
@@ -30,6 +30,7 @@ def mapas(ms):
 for lingua, ficheiro, _, _ in PAGINAS:
     d = json.loads((AQUI / f'textos.{lingua}.json').read_text())
     v = {
+        'versao': (AQUI.parent / 'VERSION').read_text().strip(), 'data': datetime.date.today().isoformat(),
         'site': SITE, 'canonico': SITE + ('' if ficheiro == 'index.html' else ficheiro),
         'idiomas': ''.join(f'<a href="{f}" lang="{l}" hreflang="{l}" aria-label="{n}"{" aria-current=\"page\"" if l == lingua else ""}>{s}</a>' for l, f, s, n in PAGINAS),
         'passos_abrir': passos(d['abrir']['passos']),

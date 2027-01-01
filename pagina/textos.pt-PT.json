@@ -354,6 +354,12 @@
     ]
   },
   "rodape": {
-    "autoria": "ABRA, um projeto de Pedro Candeias."
+    "autoria": "ABRA, um projeto de Pedro Candeias.",
+    "codigo": "Código e modelo no GitHub",
+    "licenca_antes": "Licença ",
+    "licenca_depois": ".",
+    "licenca_url": "https://creativecommons.org/licenses/by/4.0/deed.pt",
+    "versao": "Versão",
+    "de": " de "
   }
 }

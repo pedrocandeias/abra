@@ -174,6 +174,7 @@ code{font-size:.95em}
 footer{background:var(--grafite-fundo);color:#d5dedb}
 footer .dentro{display:flex;flex-wrap:wrap;gap:1.5rem 3rem;align-items:center}
 footer img{width:9rem}
+footer p+p{margin-top:.3rem;font-size:.95rem}
 
 @media(max-width:860px){
 .barras li{grid-template-columns:1fr 3.2rem 6.5rem}
@@ -299,7 +300,9 @@ footer img{width:9rem}
 </main>
 <footer class="faixa"><div class="dentro">
 <img src="docs/logo/abra-claro.svg" width="422" height="110" alt="">
-<p>ABRA, a project by Pedro Candeias.</p>
+<div><p>ABRA, a project by Pedro Candeias.</p>
+<p><a href="https://github.com/pedrocandeias/abra">Code and model on GitHub</a>. <a rel="license" href="https://creativecommons.org/licenses/by/4.0/deed.en">CC BY 4.0</a> licence.</p>
+<p>Version 0.1.0, 2027-01-01.</p></div>
 </div></footer>
 <script>
 (function(){
