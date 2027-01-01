@@ -189,6 +189,7 @@ footer img{width:9rem}
 <div class="texto">
 <h1><svg class="logo" id="logo" viewBox="0 0 422 110" role="img" aria-label="{{abertura.titulo}}"><g transform="translate(10,0)"><line class="pe" x1="25" y1="22" x2="0" y2="100"/><line class="pd" x1="61" y1="22" x2="86" y2="100"/><line class="assento" x1="35" y1="10" x2="51" y2="10"/><line class="assento ae" x1="35" y1="10" x2="4" y2="10"/><line class="assento ad" x1="51" y1="10" x2="82" y2="10"/></g><path transform="translate(132,0)" d="M0 10 V100 M0 10 H36 a22 22 0 0 1 0 44 H0 M36 54 H40 a23 23 0 0 1 0 46 H0"/><path transform="translate(233,0)" d="M0 10 V100 M0 10 H36 a22 22 0 0 1 0 44 H0 M30 54 L58 100"/><g transform="translate(326,0)"><line class="pe" x1="25" y1="22" x2="0" y2="100"/><line class="pd" x1="61" y1="22" x2="86" y2="100"/><line class="assento" x1="35" y1="10" x2="51" y2="10"/><line class="assento ae" x1="35" y1="10" x2="4" y2="10"/><line class="assento ad" x1="51" y1="10" x2="82" y2="10"/></g></svg></h1>
 <p class="lema">{{abertura.texto}}</p>
+<p class="credito">{{abertura.estado}}</p>
 </div>
 <figure><img id="banco" src="docs/renders/frames/f39.jpg" width="1200" height="1350" alt="{{abertura.alt}}"></figure>
 </div>
@@ -236,7 +237,7 @@ footer img{width:9rem}
 <ol class="barras" aria-label="{{simulacao.grafico.alt}}">{{barras_simulacao}}</ol>
 <div class="escala-cor"><p>{{simulacao.escala}}</p><div class="faixa-cor"></div><div class="marcas" aria-hidden="true"><span style="left:0">0</span><span style="left:50%">25 %</span><span style="left:70.7%">50 %</span><span style="left:100%">100 %</span></div></div>
 <div class="mapas">{{mapas_simulacao}}</div>
-<div class="aviso"><h3>{{simulacao.aviso.titulo}}</h3><p>{{simulacao.aviso.texto}}</p></div>
+<div class="aviso"><h3>{{simulacao.aviso.titulo}}</h3>{{simulacao.aviso.p}}</div>
 </div></section>
 <section class="faixa branca"><div class="dentro">
 <div class="cabeca"><h2>{{desenho.titulo}}</h2><div class="corrido">{{desenho.p}}

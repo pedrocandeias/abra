@@ -9,6 +9,7 @@ PAGINAS = (('pt-PT', 'index.html', 'PT', 'Português'), ('en-GB', 'en.html', 'EN
 
 def txt(s):
     s = html.escape(s)
+    s = re.sub(r'\*([^*]+)\*', r'<em>\1</em>', s)
     return re.sub(r'`([^`]+)`', r'<code>\1</code>', s)
 par = lambda ps: '\n'.join(f'<p>{txt(p)}</p>' for p in ps)
 factos = lambda fs: ''.join(f'<div><dt>{txt(a)}</dt><dd>{txt(b)}</dd></div>' for a, b in fs)
@@ -44,8 +45,10 @@ for lingua, ficheiro, _, _ in PAGINAS:
     def valor(m):
         k = m[1]
         if k in v: return v[k]
-        if k.endswith('.p'): return par(d[k[:-2]]['paragrafos'])
         o = d
+        if k.endswith('.p'):
+            for x in k[:-2].split('.'): o = o[x]
+            return par(o['paragrafos'])
         for x in k.split('.'): o = o[x]
         return html.escape(o) if re.search(r'alt|descricao|url|pagina|filme|ficheiro', k) else txt(o)
     (AQUI.parent / ficheiro).write_text(re.sub(r'\{\{([\w.]+)\}\}', valor, (AQUI / 'modelo.html').read_text()))

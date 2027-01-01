@@ -1,50 +1,51 @@
 {
   "idioma": "en-GB",
   "pagina": {
-    "titulo": "ABRA · A stool to take to the party",
-    "descricao": "ABRA is a portable stool for parties and festivals, with a hinged 3D-printed seat and four wooden legs. A project by Pedro Candeias."
+    "titulo": "ABRA · Bring your own seat",
+    "descricao": "Bring your own seat. ABRA is a portable stool for parties and festivals, with a hinged 3D-printed seat and four wooden legs."
   },
   "navegacao": {
-    "ficheiros": "Project files",
+    "ficheiros": "Files to get started",
     "projetos": "All projects",
     "projetos_url": "https://pedrocandeias.github.io/en.html",
     "idioma": "Language"
   },
   "abertura": {
     "titulo": "ABRA",
-    "texto": "Sometimes having somewhere to sit is all it takes to stay a little longer. ABRA is a portable stool for parties and festivals, with a 3D-printed seat and four wooden legs.",
-    "alt": "Digital model of ABRA open: an orange D-shaped seat with a hand slot in each wing, on four wooden legs with black feet.",
-    "slider": "Drag to open and close the stool",
+    "texto": "The conversation is good and nobody feels like leaving yet. ABRA is a stool to take with you, open when you want to sit and close when it is time to move on.",
+    "alt": "Digital model of ABRA, with an orange seat in two wings and four wooden legs, in the various positions of opening and closing.",
+    "slider": "Try opening and closing ABRA",
     "tocar": "Play the animation",
     "fechado": "Closed",
-    "aberto": "Open"
+    "aberto": "Open",
+    "estado": "Project in development · first prototype not yet printed."
   },
   "abrir": {
     "alt": "Four moments of opening: stool closed, wings coming down, wings almost horizontal with the legs opening, and stool open.",
     "passos": [
       [
-        "To carry",
-        "With the wings together and the legs folded into a single row, you hold the two hand slots to carry the stool."
+        "Pick it up and go",
+        "Closed, ABRA brings its wings together and lines up its four legs. The two hand slots sit side by side so you can carry it in one hand."
       ],
       [
-        "Lower the wings",
-        "Lower each wing to its side. The legs stay folded."
+        "Open the wings",
+        "Lower one wing to each side. In this first part of the movement the legs stay folded."
       ],
       [
-        "The legs open",
-        "Over the last 20 degrees, each wing pushes its pair of legs outwards."
+        "The legs follow",
+        "Near the end, each wing pushes its pair of legs outwards. The seat itself drives the opening."
       ],
       [
-        "Stool open",
-        "With the wings horizontal, resting on their stops, the legs are open, two on each side."
+        "Stay a little longer",
+        "The seat stays open, with the wings resting on their stops and two legs on each side."
       ]
     ]
   },
   "mecanismo": {
-    "titulo": "The mechanism from the inside",
+    "titulo": "You open the wings. The legs follow.",
     "paragrafos": [
-      "With the stool cut in half you can see how the parts connect. The spine has three pins: one for each wing and, lower down, one for the two leg carriers. In these images each part has its own colour, to tell them apart; the stool is printed in a single colour.",
-      "Under each wing there is a finger that curls round the hinge. Over the last 20 degrees of the movement, that finger meets a lever on the carrier and pushes the legs outwards. This mechanism has not yet been tested on a printed part."
+      "Over the last 20 degrees of opening, an extension under each wing curls round the hinge and meets the lever linked to the legs. As the seat reaches horizontal, that contact pushes the two pairs of legs outwards.",
+      "The section images give a glimpse of this link. In the centre is the spine, with one pin for each wing and another, lower down, shared by the leg carriers. The colours help to follow each part; the hinged assembly was designed to be printed in a single colour."
     ],
     "legenda": {
       "lombada": "Spine",
@@ -52,46 +53,45 @@
       "suportes": "Leg carriers"
     },
     "zoom": {
-      "titulo": "The wings open the legs",
-      "texto": "Section near the front of the stool, at the height of the finger and the lever.",
-      "filme": "Close-up section animation: the finger under each wing pushes the lever on the leg carrier."
+      "titulo": "The contact that opens the legs",
+      "texto": "This detail shows how the extension of the wing pushes the lever on the carrier.",
+      "filme": "Close-up section animation: the extension of each wing pushes the lever on the leg carrier."
     },
     "geral": {
-      "titulo": "The whole stool, in section",
-      "texto": "The wings come down onto their stops and the carriers swing until they rest under the spine.",
+      "titulo": "Everything in motion",
+      "texto": "Follow the path of the wings and the carriers until they reach the stops that set the open position.",
       "filme": "Section animation of the whole stool opening and closing."
     },
-    "alt": "Three moments of the mechanism in section: wing still raised, finger pushing the lever, and wing horizontal with the legs open.",
+    "alt": "Three moments of the mechanism in section: wing still raised, the extension of the wing pushing the lever, and seat horizontal with the legs open.",
     "passos": [
       [
-        "Wing coming down",
-        "The finger has not reached the lever yet and the legs are still folded."
+        "The seat starts to open",
+        "The wings come down and the legs stay folded, next to the spine."
       ],
       [
-        "The finger pushes",
-        "10 degrees from the end, the legs are already half open."
+        "The legs start to move",
+        "10 degrees from the end, the legs are already half open, pushed by the contact between the wing and the lever."
       ],
       [
-        "Wing horizontal",
-        "The legs are open and the finger sits behind the lever."
+        "The seat reaches horizontal",
+        "The legs are open and the extension of the wing ends its movement behind the lever."
       ]
     ]
   },
   "fora": {
-    "titulo": "On a lawn, in the sun",
+    "titulo": "An unhurried afternoon",
     "paragrafos": [
-      "To see ABRA where it is meant to be used, the model was placed in a photograph of a park. The light is the light measured at that same spot, so the shadows fall as they would there.",
-      "The stool and the figure in these images are digital models. The photograph is real; the stool is not yet."
+      "An afternoon in the park can start with a picnic and end in a conversation that loses track of time. Take ABRA with you and open the seat when you find the spot where you feel like staying."
     ],
     "alt_perto": "The open stool on the grass of a park, with the shadow cast by the sun.",
     "alt_parque": "Wide view of a park in autumn, with a figure sitting on the stool, on the grass.",
-    "credito": "Photograph and light of the place: “Autumn Park” by Sergej Majboroda, Poly Haven, CC0 licence."
+    "credito": "Concept visualisation: ABRA and the human figure are digital models placed in a real photograph, with the lighting of that setting. Photograph and lighting: “Autumn Park” by Sergej Majboroda, Poly Haven, CC0 licence."
   },
   "impressao": {
-    "titulo": "Off the printer, already hinged",
+    "titulo": "Five parts, one print",
     "paragrafos": [
-      "The seat, the hinges and the leg carriers were designed to come off the printer already joined to each other. In this print-in-place design the pins are held inside the joints, so none of that needs assembling. At the end, the wooden legs and the feet are added.",
-      "In the position planned for printing, the stool stands upright on the front edge of the seat, with its hinge axes vertical. This orientation was chosen to do without supports."
+      "The assembly was designed to come off the printer with its hinges in place. That is the idea of *print-in-place*: the five parts are printed in one go, already joined by the hinge pins. Afterwards, the four wooden legs and the feet are added.",
+      "To keep the print simple, the assembly stands upright, with the front edge of the seat on the bed and the hinge axes vertical. This orientation was chosen to do without supports."
     ],
     "factos": [
       [
@@ -122,13 +122,13 @@
     "alt": "The stool in its print position, standing on the printer bed with the wings half open."
   },
   "medidas": {
-    "titulo": "To carry in one hand",
+    "titulo": "When it is time to go",
     "paragrafos": [
-      "Closed, ABRA is a narrow board: the two wings together on top, the four legs in a single row below. The hand slots of the two wings line up, and that is where you hold it.",
-      "Open, the seat is at the height of an ordinary chair. The figure is a 3D model of a 1.75 m person, included only to give the scale."
+      "When it is time to move on, ABRA takes up less room again: the wings come together, the four legs line up and the hand slots are ready for carrying. Closed, it measures about 60 cm in length and 7.1 cm in thickness.",
+      "When you open it again, the seat is 44 cm off the ground. In the images, the 1.75 m digital figure helps to picture the scale of the stool next to the body."
     ],
     "fechado": {
-      "titulo": "Closed",
+      "titulo": "Closed, to carry",
       "factos": [
         [
           "Length",
@@ -143,10 +143,10 @@
           "71 mm"
         ]
       ],
-      "alt": "Figure of a person standing and holding the closed stool by its hand slot, arm straight at its side."
+      "alt": "Digital figure of a person standing and holding the closed stool by its hand slot, arm straight at its side."
     },
     "aberto": {
-      "titulo": "Open",
+      "titulo": "Open, to stay",
       "factos": [
         [
           "Seat",
@@ -161,22 +161,22 @@
           "238 × 110 mm"
         ]
       ],
-      "alt": "Figure of a person sitting on the open stool, feet flat on the ground and knees at 90 degrees."
+      "alt": "Digital figure of a person sitting on the open stool, feet flat on the ground and knees at 90 degrees."
     }
   },
   "simulacao": {
-    "titulo": "What the simulation says",
+    "titulo": "On the way to the first prototype",
     "paragrafos": [
-      "Before printing, the three load-carrying parts were analysed with finite elements: a wing, the spine and a leg carrier. Each analysis puts the weight of a 100 kg person on a different place on the stool.",
-      "The chart shows how much of the strength assumed for PETG each case uses; 100 % would be the limit. The last column gives the weight at which that limit would be reached, with no safety factor."
+      "Before printing, simulation helps to see where the design needs most attention. The finite element analysis looks at a wing, the spine and a leg carrier in different load situations.",
+      "The weight scenarios use a 100 kg person as the reference; the push case applies 100 N to each foot. The bars show the share of the strength assumed for PETG used in each scenario, with the limit at 100 %. The last column shows the estimated limit, with no safety factor."
     ],
     "grafico": {
-      "alt": "Share of the assumed strength that each load case uses with a 100 kg person",
+      "alt": "Strength used in the simulated scenarios: a 100 kg reference in the weight cases and 100 N per foot in the horizontal push",
       "colunas": [
-        "Load case",
+        "Simulated situation",
         "",
         "Used",
-        "Limit"
+        "Estimated limit"
       ],
       "linhas": [
         [
@@ -211,30 +211,30 @@
         ]
       ]
     },
-    "escala": "Colour of the maps: share of the assumed strength",
+    "escala": "Strength used in each area of the part",
     "mapas": [
       {
         "ficheiro": "wing_2.png",
         "largura": 1308,
         "altura": 984,
-        "titulo": "Wing, weight on the outer rim",
-        "texto": "The most demanding case. The wing works as a cantilever: stress gathers next to the hinge and around the hand slot, and the rim drops about 14 mm.",
+        "titulo": "When the weight is on the rim",
+        "texto": "This is the most demanding scenario in the simulation. With the load away from the spine, stress gathers next to the hinge and around the hand slot; the rim drops about 14 mm in the model.",
         "alt": "Stress map of a wing seen from above and below, with the weight on the outer rim: the darkest areas are next to the hinge and around the hand slot."
       },
       {
         "ficheiro": "wing_1.png",
         "largura": 1308,
         "altura": 984,
-        "titulo": "Wing, weight in the scoop",
-        "texto": "Sitting where intended, the weight is closer to the spine. Stress falls to less than half and the rim drops about 3 mm.",
+        "titulo": "Weight closer to the spine",
+        "texto": "In the scoop of the wing, the weight is closer to the spine. In this scenario, stress stays below half the assumed strength and the rim drops about 3 mm in the simulation.",
         "alt": "Stress map of a wing seen from above and below, with the weight in the scoop: almost all of the wing is in light tones."
       },
       {
         "ficheiro": "trestle_2.png",
         "largura": 1968,
         "altura": 354,
-        "titulo": "Leg carrier, weight on a single leg",
-        "texto": "Seen from outside and inside. Even with half the weight on one leg, the carrier stays far below the limit; stress shows around the loaded socket.",
+        "titulo": "One support taking more weight",
+        "texto": "Half the weight was applied to a single leg to see how the carrier responds. Stress gathers around that socket and reaches 17 % of the assumed strength in the model.",
         "alt": "Stress map of a leg carrier seen from outside and inside: light tones, with a more marked area next to the rear socket.",
         "larga": true
       },
@@ -242,84 +242,87 @@
         "ficheiro": "chassis_1.png",
         "largura": 2040,
         "altura": 270,
-        "titulo": "Spine, weight on both wings",
-        "texto": "Seen from above and from the side. Each wing pulls its pin outwards and pushes the skirt inwards; stress gathers in the lengths of pin between the hinge knuckles.",
+        "titulo": "The part that joins the seat",
+        "texto": "The spine takes the load of both wings. In the model, the most stressed areas are the lengths of pin between the hinge knuckles.",
         "alt": "Stress map of the spine seen from above and from the side: the darkest areas are the lengths of the wing pins.",
         "larga": true
       }
     ],
     "aviso": {
-      "titulo": "How to read these figures",
-      "texto": "This is a calculation, not a test. It assumes solid parts of uniform material with catalogue strengths: 40 MPa in the layer plane, 20 MPa in tension across layers and 15 MPa in shear between layers. The bond between the layers of a printed part can fall short of that. The figures leave out the peaks next to the supports, and neither the moving hinges nor the stool's stability are part of the calculation. None of this has yet been confirmed on a printed part."
+      "titulo": "Results to guide the prototype",
+      "paragrafos": [
+        "These results help to choose what to test on the first one. They were calculated for solid parts with uniform properties and catalogue strengths: 40 MPa in the layer plane, 20 MPa in tension across layers and 15 MPa in shear between layers.",
+        "The bond between layers may be weaker in a real print. The model leaves out the peaks next to the supports, the working of the moving hinges and the stability of the stool. ABRA's load capacity will have to be verified by physical tests."
+      ]
     }
   },
   "desenho": {
-    "titulo": "Technical drawing",
+    "titulo": "ABRA, in detail",
     "paragrafos": [
-      "Four A3 sheets taken straight from the model: the open assembly with its main dimensions, the folded stool and the print pose, the sections through the spine with the three hinges, and the parts list with the cut of the legs."
+      "If you want to look more closely or get ready to build, the technical drawing gathers the project on four A3 sheets. You will find the dimensions of the stool open and closed, the print position, the sections through the hinges and the parts list with the lengths of the legs."
     ],
-    "descarregar": "Download the PDF",
+    "descarregar": "Download the technical drawing",
     "ficheiro": "abra-technical-drawing",
     "alt_1": "Sheet 1 of the technical drawing: front, side and top views of the open stool, with dimensions.",
     "alt_3": "Sheet 3 of the technical drawing: sections through the spine, open and folded, and a detail of the hinges."
   },
   "construir": {
-    "titulo": "Building the first ABRA",
-    "introducao": "The model was developed in OpenSCAD and its dimensions and clearances can be adjusted. Preparing the first prototype starts with a small test print, to settle the hinges before moving on to the whole stool.",
+    "titulo": "Make your own ABRA",
+    "introducao": "The project is available in OpenSCAD, with adjustable dimensions and clearances. To begin, print a small test piece of the hinges and try the movement. It is the first step before moving on to the whole assembly.",
     "passos": [
       [
-        "Start with the hinges",
-        "Print the 80 mm coupon of the spine, which includes all three hinges. It is a way to check the clearances and the freedom of movement on a small part."
+        "Start with a small part",
+        "The coupon has 80 mm of spine and includes all three hinges. Print it first to see how the hinges come out and whether they move freely."
       ],
       [
-        "Settle the clearances",
-        "If the hinges stick or come out too loose, adjust `hinge_clear_r` in `cad/params.scad` and print the coupon again."
+        "Tune the movement",
+        "If the hinges stick or come out too loose, adjust `hinge_clear_r` in `cad/params.scad`. Go back to the coupon until you find the right clearance for your printer."
       ],
       [
-        "Print the stool",
-        "The planned setup uses PETG and a 0.8 mm nozzle, with no supports. Check that you have room for the stool's 245 mm of height."
+        "Move on to the assembly",
+        "The print is planned in PETG, with a 0.8 mm nozzle and no supports. The model is 245 mm tall; check the room available on your printer."
       ],
       [
-        "Prepare the feet",
-        "Print the four feet separately; they are all the same. They push onto the ends of the wooden legs."
+        "Prepare the four feet",
+        "They are all the same and are printed separately. They push onto the ends of the wooden legs."
       ],
       [
-        "Cut the legs",
-        "Prepare four legs of 399 mm, in round rod 30 mm in diameter, cut square."
+        "Cut the wood",
+        "Use round rod 30 mm in diameter and cut four legs of 399 mm, cut square."
       ],
       [
-        "Put it together",
-        "Push each leg into its socket, fix it with a 4 mm wood screw and fit the feet."
+        "Put your ABRA together",
+        "Place the legs in their sockets, fix each one with a 4 mm wood screw and fit the feet."
       ]
     ],
     "cuidados": {
-      "titulo": "Test before use",
-      "texto": "The first one will serve to test the print, the hinges and the assembly. Load tests should start with weights, with nobody sitting on the stool."
+      "titulo": "First, put the prototype to the test",
+      "texto": "Before you take it to the party, the first one will have to pass its function and load tests. Start with weights, with nobody sitting on the stool."
     },
     "ficheiros": [
       {
-        "texto": "Stool in its print position (OpenSCAD)",
+        "texto": "Model for printing (OpenSCAD)",
         "url": "cad/print/bench_print.scad"
       },
       {
-        "texto": "Hinge coupon (OpenSCAD)",
+        "texto": "Hinge test piece (OpenSCAD)",
         "url": "cad/print/coupon_hinge.scad"
       },
       {
-        "texto": "Foot (OpenSCAD)",
+        "texto": "Foot for the wooden legs (OpenSCAD)",
         "url": "cad/print/foot.scad"
       },
       {
-        "texto": "Parameters: dimensions and clearances",
+        "texto": "Dimensions and clearances of the model",
         "url": "cad/params.scad"
       },
       {
-        "texto": "The mechanism in detail",
+        "texto": "Explore the mechanism",
         "url": "ARCHITECTURE.md"
       }
     ]
   },
   "rodape": {
-    "autoria": "ABRA by Pedro Candeias."
+    "autoria": "ABRA, a project by Pedro Candeias."
   }
 }
