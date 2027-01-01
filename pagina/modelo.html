@@ -52,7 +52,8 @@ code{font-size:.95em}
 .idiomas a{padding:.45em .9em;border-radius:2rem;font-weight:600;line-height:1.2;text-decoration:none}
 .idiomas a[aria-current]{background:var(--grafite);color:#fff}
 .palco{display:grid;grid-template-columns:minmax(0,6fr) minmax(0,5fr);align-items:center;gap:clamp(1rem,3vw,3rem)}
-.logo{display:block;width:min(100%,44rem);height:auto;overflow:visible;margin-top:clamp(1.5rem,5vw,3rem)}
+.logo{display:block;width:min(100%,44rem);height:auto;overflow:visible;margin-top:clamp(1rem,2.5vw,1.75rem)}
+.palco>div{padding-bottom:clamp(0rem,9vh,6rem)}
 .logo line,.logo path{fill:none;stroke-width:16;stroke-linecap:round;stroke-linejoin:round;stroke:var(--grafite)}
 .logo .assento{stroke:var(--laranja)}
 .lema{font-size:clamp(1.15rem,1.6vw,1.4rem);line-height:1.45;margin-top:clamp(1.5rem,3vw,2.5rem);max-width:32ch}
@@ -186,6 +187,8 @@ footer img{width:9rem}
 .passos{grid-template-columns:1fr 1fr}
 .momentos{grid-template-columns:1fr}
 .abertura{min-height:0}
+.palco>div{padding-bottom:0}
+.logo{margin-top:1.75rem}
 .comando{grid-template-columns:auto 1fr auto}
 .comando button{grid-row:2;grid-column:1/-1;justify-self:start}
 }
